@@ -1,0 +1,205 @@
+# Parry
+
+Parry is a device-class motion-safety guard for **QNX 8.0**. It sits between a robot controller and its actuator path, reads each three-joint command, predicts overshoot and collision risk with a small C model, and returns **pass**, **limit**, or **veto** with a reason and timing data.
+
+The engineering argument is **why real-time, not just AI**: a learned guard is useful only when its decision path is inspectable and its timing is evaluated under load. The `100 µs` figure in the source is a **design budget**, not a measured guarantee or a safety certification.
+
+## Verification status
+
+- The web app, labelled replay, localhost bridge, native simulator, model trainer, and host benchmark are implemented.
+- Host TCP telemetry and scenario control have been exercised through the full chain: simulator → bridge → Next.js API → SSE/control.
+- **QNX SDP 8.0 is not installed in this workspace.** No `qcc` build, QNX boot, or QNX measurement has been produced.
+- QNX OS 8.0 **does not support adaptive partitioning**. QNX SDP 8.0 uses **io-sock**, not io-pkt. This repository does not claim APS or io-pkt evidence on QNX 8.0.
+- Fixture values are synthetic and always labelled **REPLAY**. Host loopback results are never presented as QNX results.
+
+## Architecture
+
+```text
+Controller → /dev/parry → guard policy → backend/plant
+                         ├─ pass: original bytes
+                         ├─ limit: exact clamped command
+                         └─ veto: no forwarded command
+
+Target or host publisher → TCP 9700 → Node bridge :8787 → SSE → Next.js console
+Control POST → Next.js /api/control → bridge → TCP 9701 → local scenario/stress
+```
+
+### QNX and native source
+
+- `qnx/parry/resmgr.c` — QNX-only resource manager using `resmgr_attach`, `io_write`, `devctl`, `slog2`, and optional `SCHED_SPORADIC`.
+- `qnx/parry/guard.c` — portable pass/limit/veto policy with byte-identical raw passthrough and exact clamping.
+- `qnx/model/model.c` — fixed-size C inference; no target ML runtime.
+- `model/train.py` — deterministic offline NumPy trainer and C weight/vector exporter.
+- `qnx/sim/` — three-DOF plant, scenarios, telemetry and stress runtime.
+- `qnx/telemetry/` — JSONL framing, BSD-socket telemetry and control.
+- `qnx/bench/latency.c` — raw-sample guard and scenario benchmark.
+- `qnx/build/qnx-x86_64.mk` — qcc target build, including the devctl client.
+
+### Web and bridge
+
+- `bridge/` — Node 20+ stdlib TCP/JSONL parser, localhost HTTP/SSE bridge and validated control forwarding.
+- `app/api/stream` — proxies a live bridge or emits the separately bundled, dated REPLAY stream.
+- `app/api/control` — validates control input and fails closed when the local target is unavailable.
+- `app/console` — gate band, decision feed, evidence drawer/sheet, histogram, partitions and scenario controls.
+- `app/benchmarks` — reads only `bench/results.json`; unmeasured targets stay pending.
+- `app/docs` — build/run, `/dev/parry` API, integration, benchmarks and codelab links.
+- `components/scene` — real Blender → GLB → React Three Fiber scene with scroll scrub and poster fallback.
+
+A public deployment cannot reach a developer's `127.0.0.1` bridge. Hosted pages therefore demonstrate the UI with **REPLAY**, not a live QNX target.
+
+## Quick start
+
+Prerequisites for host checks: Node.js 20+, npm, a C11 compiler, Make, and Python 3 with NumPy.
+
+```bash
+git clone https://github.com/dr4ken-soul/Parry.git
+cd Parry
+npm ci
+cp .env.example .env
+```
+
+Run the web and native checks:
+
+```bash
+npm run typecheck
+npm test
+python3 -m unittest discover -s model/tests -p 'test_*.py'
+npm run test:qnx-host
+make -C qnx sanitize
+npm run lint
+npm run build
+```
+
+Train and export the model, then rerun the native tests:
+
+```bash
+npm run model:train
+python3 -m unittest discover -s model/tests -p 'test_*.py'
+make -C qnx test-host
+```
+
+Produce the actual native Linux baseline:
+
+```bash
+npm run bench:host
+cat bench/results.json
+```
+
+The benchmark's `workload` field identifies `qnx/parry/guard.c+qnx/model/model.c`. It is not JavaScript arithmetic and it is not a QNX result.
+
+## Run the web app and bridge
+
+```bash
+# Terminal 1
+npm run bridge
+
+# Terminal 2
+npm run dev
+```
+
+Open `http://localhost:3000/console`. Without a target, the expected state is **REPLAY**, with `fixture_only: true` and `run_date=2026-12-09`.
+
+Inspect the bridge directly:
+
+```bash
+curl --fail --silent http://127.0.0.1:8787/health
+curl --no-buffer --max-time 3 http://127.0.0.1:8787/stream
+```
+
+The standalone bridge reads `BRIDGE_HOST`, `BRIDGE_PORT`, `QNX_TARGET_HOST`, `QNX_TELEMETRY_PORT`, and `QNX_CONTROL_PORT`. `PARRY_BRIDGE_PORT` remains supported as an alias. `BRIDGE_URL` tells the Next.js routes where to proxy.
+
+## Run a host loopback target
+
+This verifies the real transport path without claiming a QNX boot:
+
+```bash
+make -C qnx all
+./qnx/build/host/parry_sim \
+  --listen --bind 127.0.0.1 --steps 10000 --period-ms 5
+```
+
+With the bridge and web app running, live decisions use `fixture_only: false`. Scenario and stress controls return `202` only when the target accepts them. This is **host loopback evidence**, not QNX evidence.
+
+## QNX target build
+
+Install and license QNX SDP 8.0, prepare an x86_64 QEMU image, then source the SDP environment:
+
+```bash
+export QNX_SDP_ROOT="$HOME/qnx800"
+export QNX_QEMU_IMAGE=/absolute/path/to/qnx-x86_64-image
+. "$QNX_SDP_ROOT/qnxsdp-env.sh"
+command -v qcc
+make -C qnx qnx
+```
+
+The target build produces the resource manager, simulator, latency harness, APS stress source, and devctl client under `qnx/build/qnx-x86_64/`. If `qcc` or `QNX_TARGET` is absent, the build stops with a named prerequisite error.
+
+Use QNX's Quick Start Target Image flow to prove a minimal QNX boot before running Parry. QNX SDP 8.0 networking uses `io-sock`; configure the image using its documented io-sock flow.
+
+The complete tutorial is in [`codelab/README.md`](codelab/README.md), including the golden devctl test and backend-byte capture.
+
+## Verification record
+
+The current source has been checked with:
+
+- **25 Vitest tests** across contracts, stream state, bridge, benchmark statistics, and contrast.
+- **57 native C tests** across guard, model, simulation, JSONL, control, timing, and networking.
+- **3 Python model tests**.
+- **25 Playwright checks** across replay, live keyboard control, direct routes, evidence deep-links, filtering, pointer affordances, 360px overflow, the mobile evidence sheet, scenario start/stop, stress toggles, and runtime errors.
+- Next.js production typecheck and build.
+- Actual host loopback telemetry and `202` scenario/stress control through both the bridge and Next.js.
+- A native C guard/model benchmark with 10,000 guard samples and all four scenarios.
+- A real 106.4-second, 1920×1080 application recording at `artifacts/parry-demo.mp4`; see [`DEMO.md`](DEMO.md).
+
+The real 3D assets are also present:
+
+- `assets/a5-machine-line.glb` — 31 meshes and 6 materials, exported from Blender.
+- `assets/a6-machine-line-poster.jpg` — 1920×1080 Cycles render.
+- `blender/machine-line.blend` — editable source.
+- `assets/a7-social-card-1200x630.jpg` — derived social card.
+
+No QNX target result is implied by this list. Run `make -C qnx qnx` and the codelab's target procedure after installing SDP 8.0.
+
+## QNX evidence and compatibility
+
+| Mechanism | Source / status |
+| --- | --- |
+| Resource manager | `resmgr_attach()` in `qnx/parry/resmgr.c`; target build pending qcc |
+| I/O and devctl | `iofunc_func_init()`, `io_write`, `PARRY_DEVCTL_GUARD`, `PARRY_DEVCTL_GET_STATS` |
+| Message passing | QNX resmgr dispatch path; no invented hand-written MsgSend/MsgReceive claim |
+| Timing | `ClockCycles()` on QNX; `clock_gettime(CLOCK_MONOTONIC)` on Linux |
+| Scheduling | Optional `SCHED_SPORADIC` configuration in the resource manager |
+| Adaptive partitioning | **Unsupported by QNX OS 8.0; no APS evidence claimed** |
+| Logging | `slog2_register()` and decision logging in the target resource manager |
+| Networking | BSD sockets for SDP 8.0's **io-sock** stack; no io-pkt claim |
+| Toolchain/target | qcc and QEMU x86_64 build files; actual build/boot pending SDP installation |
+
+Primary references:
+
+- [`resmgr_attach()`](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.lib_ref/topic/r/resmgr_attach.html)
+- [Resource-manager devctl handler](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.getting_started/topic/s1_resmgr_devctl_simple.html)
+- [`ClockCycles()`](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.lib_ref/topic/c/clockcycles.html)
+- [Scheduling policies](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.prog/topic/overview_SCHEDS.html)
+- [QNX 8.0 APS support note](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.ide.userguide/topic/target_navigator.html)
+- [`slog2_register()`](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.lib_ref/topic/s/slog2_register.html)
+- [SDP 8.0 io-sock overview](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.io_sock/topic/overview.html)
+
+## Assets and provenance
+
+The user-supplied A1–A4 imagery and Parry brand files live in `assets/` with the canonical names from `FRONTEND_SPEC.md`. They are atmosphere, illustration, or brand assets—not product proof. The product does not regenerate or substitute them.
+
+A5/A6 are original Blender outputs authored for this project. A7 is a derived social card. Favicon files are simple resizes of the supplied mark. Third-party packages, fonts, QNX SDP, QEMU, and user-supplied imagery retain their own terms.
+
+## Submission notes
+
+- Intended category: **Low-level Software**.
+- Required codelab: [`codelab/README.md`](codelab/README.md), titled **Build a device-class safety guard on QNX 8.0**.
+- Demo artifact: [`artifacts/parry-demo.mp4`](artifacts/parry-demo.mp4), 106.4 seconds and silent. Reproduction and verification are in [`DEMO.md`](DEMO.md). Public YouTube upload is still pending account authorization.
+- Before submission, install QNX SDP 8.0 and capture a real qcc build, QNX boot, devctl run, target telemetry and latency artifact, or label those items pending.
+- Do not claim adaptive partitioning or io-pkt on QNX 8.0.
+- A replay veto is a UI demonstration, not a live safety demonstration. Do not use fixture latency as a QNX histogram.
+- Keep the MIT licence visible and use no copyrighted music in the demo.
+
+## License
+
+Project source and original documentation are provided under the [MIT License](LICENSE). Third-party dependencies, external tools, and user-supplied assets remain subject to their own terms.

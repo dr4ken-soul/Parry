@@ -1,0 +1,54 @@
+# Parry build and acceptance audit
+
+Audited: 2026-12-10. This is an implementation and evidence audit, not a safety certification.
+
+## External constraints
+
+1. **QNX SDP is not installed.** `qcc` and `QNX_TARGET` are unavailable, so target compilation, QEMU boot, `/dev/parry`, devctl and QNX latency measurements remain unverified.
+2. **QNX OS 8.0 does not support adaptive partitioning.** The requested APS demonstration cannot be truthfully marked complete on the mandated OS version. Host CPU-hog start/stop works, but no QNX 8.0 APS claim is made.
+3. **Public YouTube upload requires account authorization.** A real 106.4-second MP4 exists, but no public URL has been created.
+
+## Acceptance criteria
+
+- **QNX passthrough byte-identical — PARTIAL.** Native host tests compare raw command bytes on pass and prove veto writes do not reach the plant. The QNX resource-manager and devctl client source exist, but target execution is blocked by missing SDP.
+- **Every decision has reason and latency — PASS on implemented paths.** Native decision records include reason, decision, original/applied commands, sequence and measured latency. Replay uses the same contract.
+- **Feed is honest about live and replay — PASS.** `fixture_only` and `run_date` are validated; the UI displays REPLAY and disables target controls. Live host telemetry uses `fixture_only: false`.
+- **Every displayed figure is traceable — PASS.** Benchmark numbers come from `bench/results.json`, produced by the native C harness. QNX entries remain pending. Replay numbers are labelled fixture data. Missing partition measurements display `pending`, not zero.
+- **Stress preserves QNX partition timing — BLOCKED.** Host hog control is verified. QNX 8.0 APS is unsupported and no QNX target is available, so partition-timing acceptance cannot be claimed.
+- **Real 3D scene — PASS.** Blender exported `assets/a5-machine-line.glb` with 31 meshes and 6 materials. React Three Fiber renders it with scroll scrub; the Cycles poster is the failure fallback.
+- **Always-on motion — PASS in source.** The motion-lint test forbids reduced-motion CSS/JS branches. The scene pauses offscreen/hidden as required; it does not disable motion for preference queries.
+- **Veto beat and flood debounce — PASS.** Limit/veto triggers the gate beat; console beats are debounced to two seconds while evidence selection still updates.
+- **Row-to-drawer and reverse close motion — PASS.** Desktop uses the selected row and final drawer rectangles with WAAPI. Close reverses the geometry; mobile uses the bottom-sheet transition.
+- **Keyboard console — PASS.** Live Playwright checks cover arrow selection, Enter, Escape, evidence focus return, scenario start/stop and Space stress toggles. A close-animation focus-stealing bug was found and fixed.
+- **Routes and deep-links — PASS.** Landing, console, benchmarks and docs build and load directly. `/console?d=<seq>` restores evidence; 404 and error routes exist.
+- **360px layout and mobile sheet — PASS.** Browser checks verify no horizontal overflow and a focusable mobile evidence dialog.
+- **Status and offline motion — PASS.** Connection states are distinct; reconnecting/offline strips enter with an 8px transition and replay remains clearly labelled.
+- **Scenario completion feedback — PASS.** Native completion/stop events feed an animated SCENARIO tag; the decision feed retains results already produced.
+- **Benchmark transparency — PASS.** The host artifact identifies workload, clock, design budget and scenario counts. `/benchmarks` refuses to invent missing QNX figures.
+- **Docs and codelab — PASS.** `codelab/README.md` has the required title and target workflow. `/docs` exposes build/run, API, integration, benchmark and codelab content.
+- **MIT licence — PASS.** `LICENSE` is present.
+- **Demo under three minutes — PASS locally.** `artifacts/parry-demo.mp4` is 106.4 seconds at 1920×1080. Public YouTube URL is pending.
+- **Production build — PASS.** Next.js typecheck and optimized production build succeed for all four pages and three API routes.
+- **Secret hygiene — PASS.** `.env` and credential patterns are ignored; `.env.example` remains trackable. No secret values are printed or committed intentionally.
+
+## Verification evidence
+
+- 25 Vitest tests.
+- 57 native C tests, plus the same suites rebuilt and run with ASan/UBSan.
+- 3 Python model tests.
+- 15 replay/desktop/mobile Playwright checks.
+- 10 live keyboard/control Playwright checks.
+- Actual TCP telemetry and control through simulator → bridge → Next.js → browser.
+- Actual native Linux guard/model benchmark with 10,000 samples and all four scenarios.
+- Actual Blender GLB, poster, editable `.blend`, and social card.
+- Actual 106.4-second application recording, with `ffprobe` verification and local frame/OCR checks.
+
+## Remaining work before a complete QNX submission claim
+
+1. Install and license QNX SDP 8.0 and supply an x86_64 QEMU image.
+2. Build with `make -C qnx qnx`, boot QNX, run the codelab's devctl and byte-capture checks, and capture target telemetry.
+3. Replace the pending QNX benchmark entry with measured target results.
+4. Resolve the APS contradiction explicitly: either obtain an approved QNX 7.1 APS target or remove that acceptance claim for QNX 8.0.
+5. Upload `artifacts/parry-demo.mp4` to YouTube and add the public URL to the submission.
+
+The web and host-native deliverables are implemented and verified. The repository must not be described as QNX-target verified until items 1–3 are actually run.

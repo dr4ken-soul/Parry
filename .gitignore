@@ -1,2 +1,36 @@
+# Local environment and provider credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*token*
+*secret*
+*credential*
 .vercel
-.env*
+
+# JavaScript and build output
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Browser and test tooling
+.playwright-browsers/
+
+# Native build output (keep qnx/build/*.mk source files)
+qnx/build/host/
+qnx/build/sanitize/
+qnx/build/qnx-x86_64/
+
+# Python and OS artifacts
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+cache/
+artifacts/demo-video/
+artifacts/parry-demo.webm

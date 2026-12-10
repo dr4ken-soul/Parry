@@ -1,0 +1,9 @@
+{
+  "samples": 4096,
+  "epochs": 1200,
+  "seed": 7,
+  "learning_rate": 0.01,
+  "initial_mse": 0.5458728168352334,
+  "final_mse": 0.0021625191107408643,
+  "note": "Offline training loss only; not a latency benchmark or safety certification."
+}

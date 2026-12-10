@@ -1,0 +1,45 @@
+{
+  "name": "parry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:qnx-host": "make -C qnx test-host",
+    "test:browser": "node scripts/browser-smoke.mjs",
+    "test:browser-live": "node scripts/browser-live.mjs",
+    "demo:record": "node scripts/record-demo.mjs",
+    "demo:encode": "ffmpeg -y -i artifacts/parry-demo.webm -an -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -movflags +faststart artifacts/parry-demo.mp4",
+    "bridge": "node bridge/server.mjs",
+    "model:train": "python3 model/train.py",
+    "bench:host": "node bench/run-host.mjs",
+    "scene:build": "blender --background --python blender/build_scene.py",
+    "lint": "node scripts/lint.mjs",
+    "verify": "npm run typecheck && npm test && npm run test:qnx-host && make -C qnx sanitize && npm run lint && npm run build"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "playwright": "1.65.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
