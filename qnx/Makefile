@@ -14,7 +14,7 @@ SAN_OBJECTS := $(CORE_SOURCES:%.c=$(SAN_BUILD)/%.o)
 SAN_TEST_BINS := $(TESTS:%=$(SAN_BUILD)/tests/%)
 
 .PHONY: all test-host host-test sanitize qnx train clean
-all: $(BUILD)/parry_sim $(BUILD)/parry_latency
+all: $(BUILD)/parry_sim $(BUILD)/parry_latency $(BUILD)/parry_sched_stress
 
 qnx:
 	$(MAKE) -f build/qnx-x86_64.mk all
@@ -33,6 +33,9 @@ $(BUILD)/parry_sim: $(BUILD)/sim/main.o $(BUILD)/sim/stress.o $(BUILD)/parry/aps
 	$(CC) $(CFLAGS) $^ $(LDLIBS) -o $@
 
 $(BUILD)/parry_latency: $(BUILD)/bench/latency.o $(BUILD)/sim/stress.o $(BUILD)/parry/aps.o $(CORE_OBJECTS)
+	$(CC) $(CFLAGS) $^ $(LDLIBS) -o $@
+
+$(BUILD)/parry_sched_stress: $(BUILD)/bench/sched_stress.o $(CORE_OBJECTS)
 	$(CC) $(CFLAGS) $^ $(LDLIBS) -o $@
 
 $(BUILD)/%.o: %.c

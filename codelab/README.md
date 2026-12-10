@@ -30,7 +30,13 @@ Install these host prerequisites:
 - Python 3.10+ with NumPy for the offline trainer
 - Blender for the optional 3D asset rebuild
 
-Start QNX Software Center, sign in with your licensed myQNX account, and install SDP 8.0. Confirm the installation before building Parry:
+Start QNX Software Center, sign in with your licensed myQNX account, and install SDP 8.0. For an unattended Linux installation, the repository also provides `scripts/qnx-setup.sh`. It requires `MYQNX_USER`, `MYQNX_PASSWORD`, `QNX_QSC_INSTALLER_URL`, and `QNX_QSC_SHA256` in ignored `.env`; it verifies the installer checksum before executing it and then builds Parry with qcc. Running it accepts the QNX installer EULA, so read that licence first.
+
+```bash
+npm run qnx:setup
+```
+
+Confirm the installation before building Parry:
 
 ```bash
 export QNX_SDP_ROOT="$HOME/qnx800"
@@ -140,6 +146,7 @@ qnx/build/qnx-x86_64/parry_resmgr
 qnx/build/qnx-x86_64/parry_sim
 qnx/build/qnx-x86_64/parry_latency
 qnx/build/qnx-x86_64/parry_aps_stress
+qnx/build/qnx-x86_64/parry_sched_stress
 qnx/build/qnx-x86_64/parry_qnx_devctl_test
 ```
 
@@ -274,9 +281,25 @@ Copy the QNX result into the comparison artifact deliberately. Do not merge host
 
 The `cpu_stress` scenario starts a compute hog and records guard samples. QNX 8.0 does not support APS, so the supported target argument is the sporadic/priority configuration, not an APS budget claim.
 
-Use `parry_resmgr --sporadic` where appropriate and record the actual scheduler calls and any timing failure. Do not run `parry_aps_stress` on QNX 8.0 and describe its output as an APS result.
+Run the dedicated QNX 8.0 scheduling benchmark on the target:
 
-If your project requires APS evidence, change the supported QNX version and rewrite the test for that version. That is a scope decision, not a workaround this codelab can silently make.
+```bash
+qnx/build/qnx-x86_64/parry_sched_stress \
+  --samples 10000 --output /tmp/qnx-sched-stress.json
+```
+
+It configures the guard with `SCHED_SPORADIC` (priority 60, a 100 µs initial budget inside a 1 ms period, and low priority 20) and the hog with `SCHED_RR` priority 1. Its JSON uses `strategy: "priority-scheduling-not-aps"`, records the actual scheduler policy and budget fields, and contains no APS partition usage. If QNX rejects either scheduler configuration, the benchmark exits with status 2 and writes no measurement.
+
+The portable host build exercises the same measurement and child-process control flow using best-effort host scheduling and a `nice 19` hog when real-time priority is unavailable:
+
+```bash
+npm run bench:sched
+cat artifacts/sched-stress-host.json
+```
+
+The host artifact says `host-best-effort`; it is not a QNX timing guarantee. Use `parry_resmgr --sporadic` for the resource-manager path as well, and record any scheduling failure. Do not run `parry_aps_stress` on QNX 8.0 and describe its output as an APS result.
+
+If your project strictly requires APS evidence, use an earlier QNX OS version that supports APS and rewrite the target test for that version. That is a scope decision, not a workaround this codelab can silently make.
 
 ## 12. Verify the complete host/web gate
 
@@ -298,6 +321,7 @@ To rebuild the real scene:
 
 ```bash
 npm run scene:build
+npm run scene:audit
 python3 scripts/build_social.py
 ```
 

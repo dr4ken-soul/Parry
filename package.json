@@ -19,7 +19,10 @@
     "bridge": "node bridge/server.mjs",
     "model:train": "python3 model/train.py",
     "bench:host": "node bench/run-host.mjs",
-    "scene:build": "blender --background --python blender/build_scene.py",
+    "bench:sched": "make -C qnx build/host/parry_sched_stress && ./qnx/build/host/parry_sched_stress --samples 10000 --output artifacts/sched-stress-host.json",
+    "qnx:setup": "bash scripts/qnx-setup.sh",
+    "scene:build": "blender --background --factory-startup --python-exit-code 1 --python blender/build_scene.py",
+    "scene:audit": "blender --background blender/machine-line.blend --python-exit-code 1 --python blender/audit_scene.py",
     "lint": "node scripts/lint.mjs",
     "verify": "npm run typecheck && npm test && npm run test:qnx-host && make -C qnx sanitize && npm run lint && npm run build"
   },

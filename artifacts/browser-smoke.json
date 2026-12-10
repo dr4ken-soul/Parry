@@ -2,7 +2,7 @@
   {
     "name": "Next production server starts",
     "passed": true,
-    "detail": "▲ Next.js 16.5.1\n- Local:         http://localhost:3100\n- Network:       http://172.20.0.68:3100\n✓ Ready in 100ms\n✓ Running next.config.ts took 47ms\n"
+    "detail": "▲ Next.js 16.5.1\n- Local:         http://localhost:3100\n- Network:       http://172.20.0.24:3100\n✓ Ready in 128ms\n✓ Running next.config.ts took 37ms\n"
   },
   {
     "name": "Landing hero shows labelled replay",

@@ -4,7 +4,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 
 ## External constraints
 
-1. **QNX SDP is not installed.** `qcc` and `QNX_TARGET` are unavailable, so target compilation, QEMU boot, `/dev/parry`, devctl and QNX latency measurements remain unverified.
+1. **QNX SDP is not installed.** `qcc` and `QNX_TARGET` are unavailable, so target compilation, QEMU boot, `/dev/parry`, devctl and QNX latency measurements remain unverified. The automated setup is implemented but requires `MYQNX_USER`, `MYQNX_PASSWORD`, `QNX_QSC_INSTALLER_URL`, and `QNX_QSC_SHA256`; these are account/licence inputs, not code defects.
 2. **QNX OS 8.0 does not support adaptive partitioning.** The requested APS demonstration cannot be truthfully marked complete on the mandated OS version. Host CPU-hog start/stop works, but no QNX 8.0 APS claim is made.
 3. **Public YouTube upload requires account authorization.** A real 106.4-second MP4 exists, but no public URL has been created.
 
@@ -14,7 +14,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - **Every decision has reason and latency — PASS on implemented paths.** Native decision records include reason, decision, original/applied commands, sequence and measured latency. Replay uses the same contract.
 - **Feed is honest about live and replay — PASS.** `fixture_only` and `run_date` are validated; the UI displays REPLAY and disables target controls. Live host telemetry uses `fixture_only: false`.
 - **Every displayed figure is traceable — PASS.** Benchmark numbers come from `bench/results.json`, produced by the native C harness. QNX entries remain pending. Replay numbers are labelled fixture data. Missing partition measurements display `pending`, not zero.
-- **Stress preserves QNX partition timing — BLOCKED.** Host hog control is verified. QNX 8.0 APS is unsupported and no QNX target is available, so partition-timing acceptance cannot be claimed.
+- **Stress and scheduling — PARTIAL.** `parry_sched_stress` implements the QNX 8.0-supported alternative: a sporadic/high-priority guard against a low-priority hog. Its portable host harness produced 10,000 real samples with a `nice 19` hog. QNX execution remains pending SDP, and actual APS evidence remains impossible on QNX 8.0.
 - **Real 3D scene — PASS.** Blender exported `assets/a5-machine-line.glb` with 31 meshes and 6 materials. React Three Fiber renders it with scroll scrub; the Cycles poster is the failure fallback.
 - **Always-on motion — PASS in source.** The motion-lint test forbids reduced-motion CSS/JS branches. The scene pauses offscreen/hidden as required; it does not disable motion for preference queries.
 - **Veto beat and flood debounce — PASS.** Limit/veto triggers the gate beat; console beats are debounced to two seconds while evidence selection still updates.
@@ -40,13 +40,14 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - 10 live keyboard/control Playwright checks.
 - Actual TCP telemetry and control through simulator → bridge → Next.js → browser.
 - Actual native Linux guard/model benchmark with 10,000 samples and all four scenarios.
-- Actual Blender GLB, poster, editable `.blend`, and social card.
+- Actual 10,000-sample host scheduling stress artifact, explicitly labelled best-effort Linux rather than QNX/APS.
+- Actual Blender GLB, poster, editable `.blend`, and social card; full rebuild plus a 38-object source audit passed.
 - Actual 106.4-second application recording, with `ffprobe` verification and local frame/OCR checks.
 
 ## Remaining work before a complete QNX submission claim
 
-1. Install and license QNX SDP 8.0 and supply an x86_64 QEMU image.
-2. Build with `make -C qnx qnx`, boot QNX, run the codelab's devctl and byte-capture checks, and capture target telemetry.
+1. Create/deploy the free myQNX licence, supply the four installer inputs in ignored `.env`, and run `npm run qnx:setup`; or install QNX SDP 8.0 manually. Supply an x86_64 QEMU image.
+2. Build with `make -C qnx qnx`, boot QNX, run the codelab's devctl and byte-capture checks, capture target telemetry, and run `parry_sched_stress` on the target.
 3. Replace the pending QNX benchmark entry with measured target results.
 4. Resolve the APS contradiction explicitly: either obtain an approved QNX 7.1 APS target or remove that acceptance claim for QNX 8.0.
 5. Upload `artifacts/parry-demo.mp4` to YouTube and add the public URL to the submission.

@@ -10,7 +10,7 @@ CORE_SOURCES := parry/guard.c model/model.c model/weights.c parry/timing.c sim/s
 CORE_OBJECTS := $(CORE_SOURCES:%.c=$(BUILD)/%.o)
 COMMON_OBJECTS := $(CORE_OBJECTS) $(BUILD)/sim/stress.o
 BINARIES := $(BUILD)/parry_resmgr $(BUILD)/parry_sim $(BUILD)/parry_latency \
-	$(BUILD)/parry_aps_stress $(BUILD)/parry_qnx_devctl_test
+	$(BUILD)/parry_aps_stress $(BUILD)/parry_sched_stress $(BUILD)/parry_qnx_devctl_test
 
 .PHONY: all check-environment clean
 all: check-environment $(BINARIES)
@@ -35,6 +35,9 @@ $(BUILD)/parry_latency: $(BUILD)/bench/latency.o $(COMMON_OBJECTS)
 	$(QCC) $(QCCFLAGS) $^ $(LDLIBS) -o $@
 
 $(BUILD)/parry_aps_stress: $(BUILD)/bench/aps_stress.o $(COMMON_OBJECTS)
+	$(QCC) $(QCCFLAGS) $^ $(LDLIBS) -o $@
+
+$(BUILD)/parry_sched_stress: $(BUILD)/bench/sched_stress.o $(COMMON_OBJECTS)
 	$(QCC) $(QCCFLAGS) $^ $(LDLIBS) -o $@
 
 $(BUILD)/parry_qnx_devctl_test: $(BUILD)/tests/qnx_devctl_client.o $(COMMON_OBJECTS)

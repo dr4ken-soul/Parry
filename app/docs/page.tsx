@@ -19,14 +19,14 @@ export default function DocsPage() {
         <p className="prose-measure mt-5 text-[16px] leading-[1.6] text-[var(--ink-soft)]">The browser console and the QNX target are separate processes. Use the hosted site for labelled replay; use a local checkout, bridge and QEMU target for live control and measurement.</p>
 
         <Section id="build" eyebrow="01" title="Build and run">
-          <p>Install QNX SDP 8.0 through QNX Everywhere, QEMU x86_64, Node.js 20+, Python 3.10+ with NumPy, and Blender. No runtime API keys are used. QNX SDP itself requires the appropriate QNX registration and installation.</p>
+          <p>Install QNX SDP 8.0 through QNX Everywhere, QEMU x86_64, Node.js 20+, Python 3.10+ with NumPy, and Blender. No runtime API keys are used. QNX SDP itself requires the appropriate QNX registration and installation. The optional <code>npm run qnx:setup</code> path automates the licensed headless install after the four installer fields in <code>.env</code> are supplied.</p>
           <Code>{`git clone https://github.com/dr4ken-soul/Parry.git
 cd Parry
 npm install
 cp .env.example .env
 # Set QNX_SDP_ROOT and QNX_QEMU_IMAGE for your installation.
 source "$QNX_SDP_ROOT/qnxsdp-env.sh"
-make -C qnx
+make -C qnx qnx
 npm run bridge
 # In another terminal:
 npm run dev`}</Code>
@@ -65,12 +65,15 @@ if (guard_fd < 0) {
 
         <Section id="bench" eyebrow="04" title="Benchmarks">
           <p>The QNX harness measures the guard path with <code>ClockCycles()</code>. The Linux baseline uses <code>clock_gettime</code>. Both compute p50, p99, p99.9 and maximum from raw samples.</p>
-          <Code>{`# On the QNX target, after building with qcc:
-make -C qnx bench
+          <Code>{`# Build for QNX, then run on the QNX target:
+make -C qnx qnx
+qnx/build/qnx-x86_64/parry_latency --output /tmp/qnx-results.json
+qnx/build/qnx-x86_64/parry_sched_stress --output /tmp/qnx-sched.json
 
-# Host baseline only; this is never labelled as a QNX result:
-node bench/run-host.mjs`}</Code>
-          <p><code>bench/results.json</code> is the only source for the benchmark page. If it is absent or a target has not run, that target remains pending.</p>
+# Host baselines only; these are never labelled as QNX results:
+npm run bench:host
+npm run bench:sched`}</Code>
+          <p><code>bench/results.json</code> is the only source for the main benchmark page. The separate scheduling artifact uses <code>priority-scheduling-not-aps</code>. If a target has not run, its result remains pending.</p>
         </Section>
 
         <Section id="codelab" eyebrow="05" title="Codelab">

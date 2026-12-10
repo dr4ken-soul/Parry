@@ -8,7 +8,7 @@ The engineering argument is **why real-time, not just AI**: a learned guard is u
 
 - The web app, labelled replay, localhost bridge, native simulator, model trainer, and host benchmark are implemented.
 - Host TCP telemetry and scenario control have been exercised through the full chain: simulator → bridge → Next.js API → SSE/control.
-- **QNX SDP 8.0 is not installed in this workspace.** No `qcc` build, QNX boot, or QNX measurement has been produced.
+- **QNX SDP 8.0 is not installed in this workspace.** No `qcc` build, QNX boot, or QNX measurement has been produced. `scripts/qnx-setup.sh` implements the official licensed headless installation path but still requires the user's myQNX credentials, authenticated installer URL and published checksum.
 - QNX OS 8.0 **does not support adaptive partitioning**. QNX SDP 8.0 uses **io-sock**, not io-pkt. This repository does not claim APS or io-pkt evidence on QNX 8.0.
 - Fixture values are synthetic and always labelled **REPLAY**. Host loopback results are never presented as QNX results.
 
@@ -122,7 +122,9 @@ With the bridge and web app running, live decisions use `fixture_only: false`. S
 
 ## QNX target build
 
-Install and license QNX SDP 8.0, prepare an x86_64 QEMU image, then source the SDP environment:
+For the official unattended Linux installation, create and deploy a free non-commercial myQNX licence, then set `MYQNX_USER`, `MYQNX_PASSWORD`, `QNX_QSC_INSTALLER_URL`, and `QNX_QSC_SHA256` in ignored `.env`. `npm run qnx:setup` logs in without verbose credential output, verifies the installer checksum, installs SDP 8.0, sources its environment and runs the qcc build. Running the installer accepts QNX's EULA; review it first. These four values are still blank in this workspace, so the script currently stops with a named prerequisite error.
+
+Alternatively, install and license QNX SDP 8.0 through QNX Software Center, prepare an x86_64 QEMU image, then source the SDP environment:
 
 ```bash
 export QNX_SDP_ROOT="$HOME/qnx800"
@@ -149,6 +151,8 @@ The current source has been checked with:
 - Next.js production typecheck and build.
 - Actual host loopback telemetry and `202` scenario/stress control through both the bridge and Next.js.
 - A native C guard/model benchmark with 10,000 guard samples and all four scenarios.
+- A separate 10,000-sample scheduling stress run at `artifacts/sched-stress-host.json`; it uses best-effort Linux scheduling and a `nice 19` hog, explicitly not QNX or APS evidence.
+- A full Blender rebuild (2m39s) and `npm run scene:audit`: 31 meshes, 3 lights, 3 labels, one orthographic camera, Cycles 1920×1080 at 128 samples.
 - A real 106.4-second, 1920×1080 application recording at `artifacts/parry-demo.mp4`; see [`DEMO.md`](DEMO.md).
 
 The real 3D assets are also present:
@@ -168,7 +172,7 @@ No QNX target result is implied by this list. Run `make -C qnx qnx` and the code
 | I/O and devctl | `iofunc_func_init()`, `io_write`, `PARRY_DEVCTL_GUARD`, `PARRY_DEVCTL_GET_STATS` |
 | Message passing | QNX resmgr dispatch path; no invented hand-written MsgSend/MsgReceive claim |
 | Timing | `ClockCycles()` on QNX; `clock_gettime(CLOCK_MONOTONIC)` on Linux |
-| Scheduling | Optional `SCHED_SPORADIC` configuration in the resource manager |
+| Scheduling | Optional `SCHED_SPORADIC` in the resource manager; `parry_sched_stress` provides the QNX 8.0 sporadic/priority stress benchmark, target run pending |
 | Adaptive partitioning | **Unsupported by QNX OS 8.0; no APS evidence claimed** |
 | Logging | `slog2_register()` and decision logging in the target resource manager |
 | Networking | BSD sockets for SDP 8.0's **io-sock** stack; no io-pkt claim |

@@ -37,6 +37,7 @@ Expected binaries under qnx/build/qnx-x86_64/:
   parry_sim
   parry_latency
   parry_aps_stress
+  parry_sched_stress
   parry_qnx_devctl_test
 
 QNX /dev/parry resmgr + devctl target test
@@ -48,7 +49,9 @@ byte-capture test only, use a regular file and run these commands on the QNX tar
   parry_resmgr --backend /tmp/parry-backend.bin &
   parry_qnx_devctl_test /tmp/parry-backend.bin
 
-To join a pre-created APS partition and use sporadic scheduling:
+For QNX 8.0 sporadic scheduling without APS:
+  parry_resmgr --backend /dev/actuator --sporadic
+Only on an earlier QNX version with a pre-created APS partition:
   parry_resmgr --backend /dev/actuator --partition parry_guard --sporadic
 
 Raw write(2) payloads pass to the backend unchanged. A structured
@@ -56,9 +59,9 @@ parry_command_frame is passed, limited, or vetoed. A veto returns the consumed
 write count but never writes the backend. PARRY_DEVCTL_GUARD returns the full
 decision and forwarded size; PARRY_DEVCTL_GET_STATS returns counts and last event.
 
-JSONL TCP telemetry/control (QNX io-pkt BSD sockets)
----------------------------------------------------
-Start io-pkt with the NIC driver supplied by the QNX QEMU image. Forward guest ports
+JSONL TCP telemetry/control (QNX 8.0 io-sock BSD sockets)
+---------------------------------------------------------
+Start io-sock with the NIC driver supplied by the QNX QEMU image. Forward guest ports
 9700 and 9701 with QEMU hostfwd. On the target:
   parry_sim --scenario baseline_safe --steps 100000 --listen
 
@@ -71,15 +74,18 @@ Control accepts one JSON object per line, for example:
 QEMU networking flags (host side; include the image's other required flags):
   -netdev user,id=net0,hostfwd=tcp:127.0.0.1:9700-:9700,hostfwd=tcp:127.0.0.1:9701-:9701
 
-Actual QNX latency and APS measurements
----------------------------------------
+Actual QNX latency and scheduling measurements
+----------------------------------------------
 On the QNX target:
   parry_latency --samples 10000 --scenario-steps 200 --output /tmp/results-qnx.json
-  parry_aps_stress --samples 10000 --output /tmp/results-qnx-aps.json
+  parry_sched_stress --samples 10000 --output /tmp/results-qnx-sched.json
 
-parry_latency uses ClockCycles and labels itself actual-qnx-run. parry_aps_stress
-creates parry_guard/parry_sim/parry_hog through SchedCtl, places the hog in a
-separate process/partition, and records raw partition cycle deltas. If APS is not
-available, it exits with status 2 and writes no measurement. QNX 8.0 documentation
-contains an APS support warning; target capability must be established empirically.
-No QNX result is included until these commands have actually run on QNX.
+parry_latency uses ClockCycles and labels itself actual-qnx-run. parry_sched_stress
+uses SCHED_SPORADIC for the guard and SCHED_RR priority 1 for the hog, and labels its
+strategy priority-scheduling-not-aps. If QNX rejects either scheduler configuration,
+it exits with status 2 and writes no measurement.
+
+parry_aps_stress is retained only for earlier QNX versions that support APS. QNX OS
+8.0 does not support adaptive partitioning, so do not present its output or source
+as QNX 8.0 APS evidence. No QNX result is included until these commands have actually
+run on QNX.
