@@ -45,6 +45,21 @@ try {
   check('3D canvas or its Blender fallback is visible', await page.locator('canvas, img[alt^="Blender-rendered"]').count() > 0);
   await page.screenshot({ path: `${artifacts}/landing-desktop.png`, fullPage: true });
 
+  const firstBeat = page.locator('.beats-reveal').first();
+  const beatImage = firstBeat.locator('.beat-image');
+  check('Beat starts hidden before reveal', await firstBeat.getAttribute('data-visible') === 'false');
+  await firstBeat.scrollIntoViewIfNeeded();
+  await firstBeat.waitFor({ state: 'visible' });
+  await page.waitForFunction((element) => element?.getAttribute('data-visible') === 'true', await firstBeat.elementHandle(), { timeout: 5000 });
+  await page.waitForFunction((element) => getComputedStyle(element).clipPath.startsWith('inset(0'), await beatImage.elementHandle(), { timeout: 5000 });
+  const revealedClip = await beatImage.evaluate((node) => getComputedStyle(node).clipPath);
+  check('Beat image reveals on scroll down', revealedClip.startsWith('inset(0'), revealedClip);
+  await page.locator('#main').evaluate((node) => node.scrollIntoView({ block: 'start' }));
+  await page.waitForFunction((element) => element?.getAttribute('data-visible') === 'false', await firstBeat.elementHandle(), { timeout: 5000 });
+  await page.waitForFunction((element) => getComputedStyle(element).clipPath.includes('7%') && !getComputedStyle(element).clipPath.startsWith('inset(0'), await beatImage.elementHandle(), { timeout: 5000 });
+  const hiddenClip = await beatImage.evaluate((node) => getComputedStyle(node).clipPath);
+  check('Beat image re-hides and replays on scroll up', hiddenClip.includes('7%'), hiddenClip);
+
   await page.getByRole('link', { name: 'Open the console' }).click();
   await page.locator('[data-seq="1045"]').waitFor();
   await page.locator('[data-seq="1045"]').click();

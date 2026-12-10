@@ -27,7 +27,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - **Benchmark transparency — PASS.** The host artifact identifies workload, clock, design budget and scenario counts. `/benchmarks` refuses to invent missing QNX figures.
 - **Docs and codelab — PASS.** `codelab/README.md` has the required title and target workflow. `/docs` exposes build/run, API, integration, benchmark and codelab content.
 - **MIT licence — PASS.** `LICENSE` is present.
-- **Demo under three minutes — PASS locally.** `artifacts/parry-demo.mp4` is 106.4 seconds at 1920×1080. Public YouTube URL is pending.
+- **Demo under three minutes — DEFERRED.** The recorder script is committed and reproducible; the final MP4 and public YouTube URL will be produced after the build is complete per the user's instruction.
 - **Production build — PASS.** Next.js typecheck and optimized production build succeed for all four pages and three API routes.
 - **Secret hygiene — PASS.** `.env` and credential patterns are ignored; `.env.example` remains trackable. No secret values are printed or committed intentionally.
 
@@ -42,7 +42,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - Actual native Linux guard/model benchmark with 10,000 samples and all four scenarios.
 - Actual 10,000-sample host scheduling stress artifact, explicitly labelled best-effort Linux rather than QNX/APS.
 - Actual Blender GLB, poster, editable `.blend`, and social card; full rebuild plus a 38-object source audit passed.
-- Actual 106.4-second application recording, with `ffprobe` verification and local frame/OCR checks.
+- Actual 106.4-second application recording produced and verified during development, then removed from the repository per user instruction; the recorder script remains for the final redo.
 
 ## Remaining work before a complete QNX submission claim
 

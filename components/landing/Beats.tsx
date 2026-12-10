@@ -17,10 +17,10 @@ export default function Beats() {
       <h2 id="beats-title" className="mt-3 font-[family-name:var(--font-sans)] text-[20px] font-semibold leading-[1.25] md:text-[24px]">Three questions, one gate</h2>
       <div className="mt-12 space-y-16 md:space-y-24">
         {beats.map((beat, index) => (
-          <Reveal key={beat.title} className={`grid items-center gap-8 md:grid-cols-2 ${index % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
+          <Reveal key={beat.title} className={`beats-reveal grid items-center gap-8 md:grid-cols-2 ${index % 2 ? 'md:[&>*:first-child]:order-2' : ''}`}>
             <figure>
               <div className="panel overflow-hidden">
-                <Image src={beat.image} alt={beat.alt} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-video w-full object-cover" />
+                <Image src={beat.image} alt={beat.alt} sizes="(max-width: 768px) 100vw, 50vw" className="beat-image aspect-video w-full object-cover" />
               </div>
               <figcaption className="meta-label mt-3">Illustration</figcaption>
             </figure>

@@ -153,7 +153,7 @@ The current source has been checked with:
 - A native C guard/model benchmark with 10,000 guard samples and all four scenarios.
 - A separate 10,000-sample scheduling stress run at `artifacts/sched-stress-host.json`; it uses best-effort Linux scheduling and a `nice 19` hog, explicitly not QNX or APS evidence.
 - A full Blender rebuild (2m39s) and `npm run scene:audit`: 31 meshes, 3 lights, 3 labels, one orthographic camera, Cycles 1920×1080 at 128 samples.
-- A real 106.4-second, 1920×1080 application recording at `artifacts/parry-demo.mp4`; see [`DEMO.md`](DEMO.md).
+- A demo recording script at `scripts/record-demo.mjs` and reproduction steps in [`DEMO.md`](DEMO.md). The final MP4 is deliberately not committed yet; it will be recorded properly once the build is final.
 
 The real 3D assets are also present:
 
@@ -198,7 +198,7 @@ A5/A6 are original Blender outputs authored for this project. A7 is a derived so
 
 - Intended category: **Low-level Software**.
 - Required codelab: [`codelab/README.md`](codelab/README.md), titled **Build a device-class safety guard on QNX 8.0**.
-- Demo artifact: [`artifacts/parry-demo.mp4`](artifacts/parry-demo.mp4), 106.4 seconds and silent. Reproduction and verification are in [`DEMO.md`](DEMO.md). Public YouTube upload is still pending account authorization.
+- Demo plan: [`DEMO.md`](DEMO.md). The final public MP4 and YouTube URL are deliberately deferred until after the build is complete; the recorder script and verification steps are ready.
 - Before submission, install QNX SDP 8.0 and capture a real qcc build, QNX boot, devctl run, target telemetry and latency artifact, or label those items pending.
 - Do not claim adaptive partitioning or io-pkt on QNX 8.0.
 - A replay veto is a UI demonstration, not a live safety demonstration. Do not use fixture latency as a QNX histogram.
