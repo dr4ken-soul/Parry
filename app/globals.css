@@ -70,13 +70,22 @@ button, input { font: inherit; }
 .btn-secondary:hover { border-color: var(--ink-soft); background: var(--field); }
 
 .page-enter { animation: page-enter 320ms var(--ease-out) both; }
-.reveal { opacity: 0; transform: translateY(8px); transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out); }
-.reveal[data-visible='true'] { opacity: 1; transform: translateY(0); transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out); }
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 320ms var(--ease-out), transform 320ms var(--ease-out); }
+.reveal[data-direction='up'] { transform: translateY(-28px); }
+.reveal[data-visible='true'] { opacity: 1; transform: translateY(0); transition: opacity 320ms var(--ease-out), transform 320ms var(--ease-out); }
 .reveal[data-visible='true'] > * { animation: reveal-child 240ms var(--ease-out) both; }
 .reveal[data-visible='true'] > *:nth-child(2) { animation-delay: 60ms; }
 .reveal[data-visible='true'] > *:nth-child(3) { animation-delay: 120ms; }
-.beats-reveal .beat-image { clip-path: inset(7% 5% 7% 5% round 2px); transform: scale(1.05); filter: saturate(0.8) brightness(0.9); transition: clip-path 560ms var(--ease-inout), transform 560ms var(--ease-inout), filter 560ms var(--ease-out); }
+.beats-reveal .beat-image { clip-path: inset(10% 6% 10% 6% round 2px); transform: scale(1.06); filter: saturate(0.8) brightness(0.9); transition: clip-path 640ms var(--ease-inout), transform 640ms var(--ease-inout), filter 640ms var(--ease-out); }
 .beats-reveal[data-visible='true'] .beat-image { clip-path: inset(0 0 0 0 round 2px); transform: scale(1); filter: saturate(1) brightness(1); }
+.beat-parallax { transform: translateY(calc(var(--beat-shift, 0) * -22px)); will-change: transform; }
+.beats-reveal figure { position: relative; overflow: hidden; }
+.beats-reveal figure::after { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(105deg, transparent 30%, rgba(234, 240, 244, 0.14) 50%, transparent 70%); transform: translateX(-120%); }
+.beats-reveal[data-visible='true'] figure::after { animation: beat-sweep 900ms var(--ease-inout) 80ms both; }
+.beats-reveal[data-direction='up'][data-visible='true'] figure::after { animation-name: beat-sweep-up; }
+
+@keyframes beat-sweep { from { transform: translateX(-120%); } to { transform: translateX(120%); } }
+@keyframes beat-sweep-up { from { transform: translateX(120%); } to { transform: translateX(-120%); } }
 
 @keyframes page-enter { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes reveal-child { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
