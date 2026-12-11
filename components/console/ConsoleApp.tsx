@@ -13,7 +13,10 @@ import ScenarioRunner from './ScenarioRunner';
 import StatusStrip from './StatusStrip';
 
 export default function ConsoleApp() {
-  const { state, dispatch } = useParryStream();
+  const [liveMode, setLiveMode] = useState(false);
+  const [scenario, setScenario] = useState('baseline_safe');
+  const [stressOn, setStressOn] = useState(false);
+  const { state, dispatch } = useParryStream({ enabled: liveMode, scenario, stress: stressOn });
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const [beating, setBeating] = useState(false);
   const lastBeatAt = useRef(0);
@@ -86,6 +89,11 @@ export default function ConsoleApp() {
 
   const stress = async (on: boolean) => {
     setControlError('');
+    if (liveMode) {
+      // The hosted server target is driven by the stream connection parameters.
+      setStressOn(on);
+      return;
+    }
     const response = await fetch('/api/control', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'stress', on }) });
     if (!response.ok) {
       const data = await response.json().catch(() => ({ message: 'Stress control failed.' }));
@@ -106,7 +114,28 @@ export default function ConsoleApp() {
           </div>
           <span className="data-text border border-[var(--line)] px-3 py-2">{state.counts.total.toLocaleString()} / 2,000 buffered</span>
         </div>
-        <div className="mt-8"><StatusStrip connection={state.connection} runDate={state.runDate} /></div>
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            role="switch"
+            aria-checked={liveMode}
+            onClick={() => setLiveMode((value) => !value)}
+            className="flex min-h-11 items-center gap-3 rounded-[2px] border border-[var(--line-strong)] px-3 py-2 text-left"
+          >
+            <span className={`relative h-5 w-9 shrink-0 rounded-full border border-[var(--line-strong)] ${liveMode ? 'bg-[var(--ink-soft)]' : 'bg-[var(--surface-3)]'}`}>
+              <span className={`absolute top-0.5 h-4 w-4 rounded-full bg-[var(--bg)] transition-transform ${liveMode ? 'translate-x-4' : 'translate-x-0.5'}`} />
+            </span>
+            <span>
+              <span className="data-text block">Run the server target</span>
+              <span className="mt-0.5 block text-[11px] text-[var(--ink-muted)]">Live guard on the hosted server — no local QNX needed</span>
+            </span>
+          </button>
+          {liveMode && (
+            <span className="data-text border border-[var(--line)] px-3 py-2">scenario: {scenario}{stressOn ? ' · stress on' : ''}</span>
+          )}
+        </div>
+        <div className="mt-6"><StatusStrip connection={state.connection} runDate={state.runDate} targetLabel={state.targetLabel} /></div>
+        {liveMode && <div className="offline-strip mt-4 border-b border-[var(--line)] px-4 py-2 text-[13px] text-[var(--ink-soft)]">SERVER LIVE: the guard runs on this server using the same logic as the native C target, proven identical by the parity test. It is not a QNX target.</div>}
         {state.connection === 'replay' && <div className="offline-strip mt-4 flex items-center gap-2 border-b border-[color-mix(in_srgb,var(--limit)_35%,transparent)] bg-[color-mix(in_srgb,var(--limit)_10%,transparent)] px-4 py-2 text-[13px] text-[var(--limit)]">Bridge offline. Showing replay data from {state.runDate ?? 'fixture'} run.</div>}
         {state.connection === 'reconnecting' && <div className="offline-strip mt-4 border-b border-[var(--line)] px-4 py-2 text-[13px] text-[var(--ink-soft)]">Bridge connection interrupted. Reconnecting without discarding the current evidence.</div>}
         <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(360px,420px)]">
@@ -115,13 +144,13 @@ export default function ConsoleApp() {
               <GateBand connection={state.connection} counts={state.counts} filter={state.filter} onFilter={(filter) => dispatch({ type: 'filter', filter })} beating={beating} />
               <DecisionFeed decisions={decisions} selectedId={selectedId} onSelect={select} />
             </section>
-            <ScenarioRunner connection={state.connection} scenario={state.scenario} />
+            <ScenarioRunner connection={state.connection} scenario={state.scenario} liveMode={liveMode} onServerScenario={setScenario} />
             {controlError && <p role="alert" className="border-l-2 border-[var(--veto)] pl-3 text-[13px] text-[var(--veto)]">{controlError}</p>}
           </div>
           <div className="min-w-0 space-y-6">
             <EvidenceDrawer decision={selected} onClose={close} originRect={originRect} />
             <LatencyHistogram decisions={state.decisions} />
-            <PartitionPanel partition={state.partitions} connection={state.connection} onStress={stress} />
+            <PartitionPanel partition={state.partitions} connection={state.connection} onStress={stress} liveMode={liveMode} />
           </div>
         </div>
         <p className="sr-only" aria-live="polite">{state.counts.total} decisions, {state.counts.veto} veto. Connection {state.connection}.</p>

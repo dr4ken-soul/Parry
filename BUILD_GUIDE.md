@@ -131,6 +131,23 @@ user-supplied repo file at its canonical name; none is presented as product proo
 
 - **Console:** static/Node host (Vercel or equivalent). The bridge is a small Node process the
   user runs locally against QEMU; document the exact commands in `/docs`.
+- **Public server target:** the hosted app can also run the guard itself so that any visitor
+  (including judges) can drive scenarios without installing anything. Two engines, in order:
+  1. the compiled native C guard (`runtime/parry_sim`) when the platform can execute it;
+  2. `lib/native-guard.ts`, a TypeScript port proven identical to the C guard by
+     `tests/guard-parity.test.ts`, which runs the same weights, thresholds and evaluation order.
+  The console names the active engine in the status strip (`host-simulator (native C guard)` or
+  `server-guard (TypeScript port of the native C guard)`) and states that it is **not** a QNX
+  target. `GET /api/demo` reports which engine is live and returns one real decision.
+- **Self-hosted demo target:** `demo/Dockerfile` builds the native simulator and runs it beside
+  the Node bridge (`docker build -f demo/Dockerfile -t parry-demo-target .`), or use
+  `scripts/start-server.sh` on a plain Linux host. Both are labelled `host-simulator`.
+- **CI build:** `.github/workflows/qnx-build.yml` installs QNX Software Center on a GitHub
+  runner, verifies the published installer MD5, activates the licence, installs SDP 8.0, builds
+  with `qcc` and generates the QEMU image. Reproducible CI is evidence, not a shortcut: the
+  repository, the toolchain version and the exact commands are all in the workflow. It requires
+  two repository secrets (`MYQNX_USER`, `MYQNX_PASSWORD`) and is triggered manually from the
+  Actions tab.
 - **Demo machine:** QEMU x86_64 with QNX 8.0 image, `hostfwd` for telemetry (9700) and control
   (9701); bridge on localhost; browser on the console.
 - **Repo:** public GitHub, MIT licence file at top level (About section detects it), created
@@ -160,7 +177,9 @@ user-supplied repo file at its canonical name; none is presented as product proo
    - 2:10 QNX evidence — repository APIs on screen (resmgr/aps/ClockCycles).
    - 2:40 close — "why real-time, not just AI", repo link.
 5. **Rules checklist:** newly created project (Nov 2 – Dec 15 window), one category, video
-   under 3 minutes, public code with visible licence, no fabricated claims.
+   under 3 minutes, public repo, MIT licence, codelab linked, public live demo target
+   deployed (`demo/Dockerfile`, labelled `host-simulator`) so judges can run LIVE
+   scenario/stress controls from the hosted site, no fabricated claims.
 
 ## 6. Blockers to disclose rather than paper over
 

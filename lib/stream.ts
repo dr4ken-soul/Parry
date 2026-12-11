@@ -9,6 +9,7 @@ export type StreamState = {
   counts: ReturnType<typeof summariseDecisions>;
   filter: DecisionFilter;
   runDate?: string;
+  targetLabel?: string | null;
   latency: LatencyMsg | null;
   partitions: PartitionMsg | null;
   scenario: ScenarioMsg | null;
@@ -26,7 +27,7 @@ export const initialStreamState: StreamState = {
 
 export type StreamAction =
   | { type: 'decision'; decision: DecisionMsg }
-  | { type: 'connection'; connection: ConnectionState; runDate?: string }
+  | { type: 'connection'; connection: ConnectionState; runDate?: string; targetLabel?: string | null }
   | { type: 'filter'; filter: DecisionFilter }
   | { type: 'latency'; latency: LatencyMsg }
   | { type: 'partitions'; partitions: PartitionMsg }
@@ -41,7 +42,7 @@ export function streamReducer(state: StreamState, action: StreamAction): StreamS
       return { ...state, decisions, counts: summariseDecisions(decisions) };
     }
     case 'connection':
-      return { ...state, connection: action.connection, runDate: action.runDate ?? state.runDate };
+      return { ...state, connection: action.connection, runDate: action.runDate ?? state.runDate, targetLabel: action.targetLabel ?? state.targetLabel };
     case 'filter':
       return { ...state, filter: action.filter };
     case 'latency':

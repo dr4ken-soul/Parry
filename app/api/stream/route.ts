@@ -1,4 +1,14 @@
 import { REPLAY_DECISIONS, REPLAY_LATENCY, REPLAY_PARTITION, REPLAY_RUN_DATE } from '@/lib/replay';
+import {
+  NATIVE_TARGET_LABEL,
+  PORT_TARGET_LABEL,
+  ServerLiveTarget,
+  isScenario,
+  nativeBinaryAvailable,
+  nativeDecisionToMessage,
+  spawnNativeSimulator,
+} from '@/lib/server-live';
+import type { Scenario } from '@/lib/native-guard';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -14,6 +24,19 @@ const headers = {
 const encode = (type: string, data: unknown) => new TextEncoder().encode(`event: ${type}\ndata: ${JSON.stringify(data)}\n\n`);
 
 export async function GET(request: Request) {
+  const url = new URL(request.url);
+  const liveMode = url.searchParams.get('live') === '1';
+  const scenarioParam = url.searchParams.get('scenario');
+  const stressParam = url.searchParams.get('stress') === '1';
+  const scenario: Scenario = isScenario(scenarioParam) ? scenarioParam : 'baseline_safe';
+
+  // Server live mode: a real Parry guard runs on this server so any visitor can drive
+  // scenarios without a local QNX target. The native C guard is used when this platform
+  // can execute it; otherwise the parity-proven TypeScript port runs instead.
+  if (liveMode) {
+    return nativeBinaryAvailable() ? nativeLiveStream(request, scenario, stressParam) : portLiveStream(request, scenario, stressParam);
+  }
+
   const bridge = process.env.BRIDGE_URL || 'http://127.0.0.1:8787';
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 1200);
@@ -63,4 +86,88 @@ export async function GET(request: Request) {
     },
   });
   return new Response(stream, { headers });
+}
+
+// Runs the compiled native C guard and forwards its JSONL telemetry.
+function nativeLiveStream(request: Request, scenario: Scenario, stress: boolean) {
+  const sim = spawnNativeSimulator(scenario, 240, 40);
+  const stream = new ReadableStream<Uint8Array>({
+    start(streamController) {
+      streamController.enqueue(encode('status', { type: 'status', state: 'live', target: NATIVE_TARGET_LABEL }));
+      streamController.enqueue(encode('scenario', { type: 'scenario', name: scenario, state: 'running', elapsed_ms: 0 }));
+      let buffer = '';
+      sim.stdout.on('data', (chunk: Buffer) => {
+        buffer += chunk.toString('utf8');
+        let newline = buffer.indexOf('\n');
+        while (newline >= 0) {
+          const line = buffer.slice(0, newline).trim();
+          buffer = buffer.slice(newline + 1);
+          newline = buffer.indexOf('\n');
+          if (!line.startsWith('{')) continue;
+          try {
+            const parsed = JSON.parse(line) as Record<string, unknown>;
+            // Native decision objects have no "type" field; the bridge adds that later.
+            if (parsed.decision !== undefined) {
+              const message = nativeDecisionToMessage(parsed);
+              if (message) streamController.enqueue(encode('decision', { type: 'decision', msg: message }));
+            } else if (parsed.type === 'latency') {
+              streamController.enqueue(encode('latency', parsed));
+            }
+          } catch {
+            // Ignore non-JSON output.
+          }
+        }
+      });
+      sim.on('error', () => {
+        try { streamController.close(); } catch { /* already closed */ }
+      });
+      sim.on('close', () => {
+        try { streamController.enqueue(encode('scenario', { type: 'scenario', name: scenario, state: 'done', elapsed_ms: 0 })); } catch { /* closed */ }
+        try { streamController.close(); } catch { /* already closed */ }
+      });
+      request.signal.addEventListener('abort', () => {
+        try { sim.kill('SIGTERM'); } catch { /* already gone */ }
+      }, { once: true });
+    },
+    cancel() {
+      try { sim.kill('SIGTERM'); } catch { /* already gone */ }
+    },
+  });
+  return new Response(stream, { headers: { ...headers, 'X-Parry-Target': NATIVE_TARGET_LABEL } });
+}
+
+// Fallback engine: the TypeScript port proven identical to the native C guard.
+function portLiveStream(request: Request, scenario: Scenario, stress: boolean) {
+  const target = new ServerLiveTarget();
+  target.setScenario(scenario);
+  target.setStress(stress);
+  let timer: ReturnType<typeof setInterval> | undefined;
+  const stream = new ReadableStream<Uint8Array>({
+    start(streamController) {
+      streamController.enqueue(encode('status', { type: 'status', state: 'live', target: PORT_TARGET_LABEL }));
+      streamController.enqueue(encode('scenario', { type: 'scenario', name: target.scenario, state: 'running', elapsed_ms: 0 }));
+      let tick = 0;
+      timer = setInterval(() => {
+        try {
+          streamController.enqueue(encode('decision', { type: 'decision', msg: target.nextDecision() }));
+          if (tick % 10 === 0) {
+            streamController.enqueue(encode('latency', target.latency()));
+            streamController.enqueue(encode('partition', target.partition()));
+            streamController.enqueue(encode('scenario', { type: 'scenario', name: target.scenario, state: 'running', elapsed_ms: Date.now() - target.scenarioMessage().elapsed_ms }));
+          }
+          tick += 1;
+        } catch {
+          // stream closed
+        }
+      }, 120);
+      request.signal.addEventListener('abort', () => {
+        if (timer) clearInterval(timer);
+        try { streamController.close(); } catch { /* already closed */ }
+      }, { once: true });
+    },
+    cancel() {
+      if (timer) clearInterval(timer);
+    },
+  });
+  return new Response(stream, { headers: { ...headers, 'X-Parry-Target': PORT_TARGET_LABEL } });
 }

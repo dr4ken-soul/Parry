@@ -90,6 +90,8 @@ document order; skip link to main.
 ```text
 offline → connecting → live → (bridge lost) → reconnecting → live
    └─ REPLAY mode whenever the bridge is absent, labelled with the fixture run date
+   └─ server target mode: the hosted app runs the guard itself so any visitor can
+      drive scenarios; the target label states which engine is running
 live → select decision → evidence drawer → close (focus returns to the row)
 live → run scenario → running (elapsed) → results row appended to feed
 live → stress toggle → partition panel updates alongside latency histogram
@@ -184,6 +186,7 @@ landing evidence teaser shows "Measurement pending first run".
 | Integration | Purpose | Data | Auth | Failure |
 |---|---|---|---|---|
 | Host bridge (localhost) | telemetry relay | DecisionMsg stream | none (localhost) | offline strip + REPLAY |
+| Hosted server target | runs the guard in the deployed app so any visitor can drive scenarios | DecisionMsg stream, computed on the server | none (public) | falls back to the parity-proven TypeScript port, then to REPLAY |
 | QEMU target (TCP 9700/9701) | telemetry + control | JSONL | none (hostfwd) | bridge retries, marks offline |
 | Google Fonts stylesheet | IBM Plex Mono + Instrument Sans | none | none | system fallback fonts |
 
@@ -279,7 +282,7 @@ nothing is taken on trust from the catalog).
 ## 13. Acceptance criteria
 
 - [ ] Passthrough is byte-identical; every decision carries reason + measured latency.
-- [ ] The feed shows live telemetry or clearly labelled REPLAY; nothing in between.
+- [ ] The feed shows live telemetry or clearly labelled REPLAY; nothing in between. The hosted deployment also offers a **server target**: the same Parry guard runs on the server so any visitor can drive scenarios, with the target explicitly labelled `host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`. It is never presented as QNX.
 - [ ] Every figure on the site traces to telemetry or `bench/results.json`; pending figures are labelled.
 - [ ] Stress scenario keeps guard timing within its partition while a hog runs.
 - [ ] The 3D machine line is real (Blender→glTF→R3F) with reversible scroll scrub, DOM labels, text alternative, and poster fallback; no flat stand-in exists in the repo.

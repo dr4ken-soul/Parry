@@ -317,6 +317,15 @@ PLAYWRIGHT_BROWSERS_PATH="$PWD/.playwright-browsers" npm run test:browser
 
 The browser suite checks labelled replay, decision deep-links, evidence open/close, filtering, disabled replay controls, pointer affordances, direct routes, 360px overflow, the mobile evidence sheet, and browser runtime errors. The 3D scene is authored in Blender and exported to GLB; the poster is only a loading/WebGL-failure fallback.
 
+Two extra suites prove the claims that matter most:
+
+- `tests/guard-parity.test.ts` runs the compiled native C guard and the TypeScript port
+  (`lib/native-guard.ts`) over the same frames in all four scenarios and requires identical
+  verdicts, reasons, risk and applied commands. This is what makes the hosted server target
+  trustworthy: the public site can run the port and still be the same guard.
+- `tests/server-live.test.ts` starts the production server and requires the live stream to emit
+  real decisions and a truthful engine label.
+
 To rebuild the real scene:
 
 ```bash
@@ -324,6 +333,31 @@ npm run scene:build
 npm run scene:audit
 python3 scripts/build_social.py
 ```
+
+## 13. Run it publicly (server target)
+
+The deployed site can run the guard itself so that any visitor — including a judge who has
+installed nothing — can run scenarios and the CPU-stress control:
+
+1. Open `/console` on the hosted deployment.
+2. Switch on **Run the server target**.
+3. Run `collision` or `joint_limit` and watch the veto land in the feed with its evidence.
+4. Toggle **CPU stress** to start a real background CPU load on the server.
+
+The status strip names the engine that is running, and a strip states plainly that this is
+SERVER LIVE and not a QNX target. `GET /api/demo` reports the active engine and returns one
+real decision.
+
+To run the same thing yourself on a Linux host with the native C simulator and the Node
+bridge:
+
+```bash
+docker build -f demo/Dockerfile -t parry-demo-target .
+docker run -p 8787:8787 parry-demo-target
+```
+
+The QNX target path is unchanged: install SDP 8.0, boot the QEMU image, run the bridge against
+it, and the console switches to the local target automatically.
 
 ## Completion checklist
 

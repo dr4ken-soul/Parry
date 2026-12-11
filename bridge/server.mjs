@@ -87,6 +87,7 @@ class ParryBridge {
     this.lastTargetError = null;
     this.retryCount = 0;
     this.liveLatencies = [];
+    this.targetLabel = options.targetLabel ?? process.env.BRIDGE_TARGET_LABEL ?? null;
   }
 
   get url() {
@@ -143,12 +144,24 @@ class ParryBridge {
       this.lastTargetError = null;
       this.retryCount = 0;
       for (const client of this.clients) this.#stopReplayClient(client);
-      this.#broadcast({ type: 'status', state: 'live', source: 'LIVE', fixture_only: false });
+      this.#broadcast({ type: 'status', state: 'live', source: 'LIVE', fixture_only: false, ...(this.targetLabel ? { target: this.targetLabel } : {}) });
       this.#log('info', `Telemetry connected on ${this.telemetryHost}:${this.telemetryPort}`);
     });
     socket.on('data', (chunk) => {
       if (socket !== this.socket) return;
-      for (const decision of this.parser.push(chunk)) this.#emitLiveDecision(decision);
+      // The stream includes a status line carrying the target label; the JSONL
+      // decision parser intentionally ignores non-decision lines, so read it here.
+      if (typeof chunk === 'string') {
+        const match = chunk.match(/"type"\s*:\s*"status"[^}\n]*?"target"\s*:\s*"([^"]+)"/);
+        if (match) this.targetLabel = match[1];
+      }
+      for (const decision of this.parser.push(chunk)) {
+        if (decision && decision.type === 'status' && typeof decision.target === 'string') {
+          this.targetLabel = decision.target;
+          continue;
+        }
+        this.#emitLiveDecision(decision);
+      }
     });
     socket.on('error', (error) => {
       this.lastTargetError = error.message;
@@ -260,6 +273,7 @@ class ParryBridge {
     });
     this.#writeEvent(response, this.state === 'replay' ? this.#replayStatus() : {
       type: 'status', state: this.state,
+      ...(this.state === 'live' && this.targetLabel ? { target: this.targetLabel } : {}),
     });
     if (this.mode === 'REPLAY') this.#startReplayClient(client);
   }
@@ -270,6 +284,7 @@ class ParryBridge {
       state: this.state,
       target: this.target,
       targetConnected: this.targetConnected,
+      ...(this.targetLabel ? { target_label: this.targetLabel } : {}),
       ...(this.mode === 'REPLAY' ? {
         source: 'REPLAY', fixture_only: true, run_date: this.fixture.header.run_date,
       } : {}),

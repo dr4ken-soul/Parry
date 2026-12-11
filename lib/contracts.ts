@@ -38,6 +38,7 @@ export type StatusMsg = {
   type: 'status';
   state: 'connecting' | 'live' | 'replay' | 'offline';
   run_date?: string;
+  target?: string;
 };
 
 export type ScenarioMsg = {

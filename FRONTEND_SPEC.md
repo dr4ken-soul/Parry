@@ -292,6 +292,14 @@ latency. EvidenceDrawer (desktop sticky rail) / EvidenceSheet (mobile) show meas
 `<details>`. PartitionPanel: guard/sim/hog bars + Stress switch (`role="switch"`).
 ScenarioRunner: four scenarios with Run buttons; results append to the feed.
 
+**Server target switch (public deployment):** above the StatusStrip, a `role="switch"` labelled
+`Run the server target` lets any visitor start a guard that runs on the server itself, so the
+scenario runner and the CPU-stress switch are usable without a local QNX target. The status strip
+then names the active engine (`host-simulator (native C guard)` or
+`server-guard (TypeScript port of the native C guard)`), and a strip states plainly that this is
+SERVER LIVE and **not** a QNX target. The TypeScript engine is proven equivalent to the native C
+guard by `tests/guard-parity.test.ts`. REPLAY stays the default and stays labelled.
+
 **Count-up rule (binding):** numerals animate only for the run clock and live event counters.
 Verified measurements render final values on arrival. **[D: an interpolated measurement is a
 fabrication]**

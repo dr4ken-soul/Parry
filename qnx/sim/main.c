@@ -91,7 +91,7 @@ static void usage(const char *program)
 {
     fprintf(stderr, "usage: %s [--scenario NAME] [--steps N] [--period-ms N] "
             "[--listen] [--bind IPv4] [--telemetry-port N] [--control-port N] "
-            "[--partition NAME]\n", program);
+            "[--target-label TEXT] [--partition NAME]\n", program);
 }
 
 int main(int argc, char **argv)
@@ -107,6 +107,7 @@ int main(int argc, char **argv)
     uint16_t control_port = PARRY_CONTROL_PORT;
     const char *bind_address = "0.0.0.0";
     const char *partition = NULL;
+    const char *target_label = "host-simulator";
     uint64_t latency_storage[1024];
     parry_latency_samples latencies;
     int option = 1;
@@ -133,6 +134,8 @@ int main(int argc, char **argv)
             telemetry_port = (uint16_t)number(argv[++option], "--telemetry-port");
         } else if (strcmp(argv[option], "--control-port") == 0 && option + 1 < argc) {
             control_port = (uint16_t)number(argv[++option], "--control-port");
+        } else if (strcmp(argv[option], "--target-label") == 0 && option + 1 < argc) {
+            target_label = argv[++option];
         } else {
             usage(argv[0]);
             return EXIT_FAILURE;
@@ -161,7 +164,12 @@ int main(int argc, char **argv)
         fprintf(stderr, "parry_sim: JSONL telemetry=%u control=%u\n",
                 rt.network.telemetry_port, rt.network.control_port);
     }
-    publish_line(&rt, "{\"type\":\"status\",\"state\":\"live\"}");
+    {
+        char status_json[256];
+        snprintf(status_json, sizeof(status_json),
+                 "{\"type\":\"status\",\"state\":\"live\",\"target\":\"%s\"}", target_label);
+        publish_line(&rt, status_json);
+    }
     for (unsigned long i = 0; i < steps && !stopping; ++i) {
         char json[PARRY_JSONL_MAX];
         if (rt.listening) (void)parry_net_poll(&rt.network, 0, control, &rt);

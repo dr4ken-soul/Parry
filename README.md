@@ -52,10 +52,61 @@ A public deployment cannot reach a developer's `127.0.0.1` bridge. Hosted pages 
 The deployed site is publicly reachable with **no login or password**:
 
 - https://parry-xi.vercel.app — interactive landing and replay evidence
-- https://parry-xi.vercel.app/console — decision console in labelled **REPLAY** mode
+- https://parry-xi.vercel.app/console — decision console with an optional **server target**
 - https://parry-xi.vercel.app/benchmarks and https://parry-xi.vercel.app/docs
 
-The public site runs the full feed, evidence drawer, deep-links, keyboard and mobile flows using the dated fixture, so anyone can evaluate the UI without installing anything. Scenario controls and live CPU-stress stay disabled in REPLAY because they require a local bridge to a QNX/host target. To exercise live controls, run the local checkout per the Quick Start below.
+On `/console`, switch on **Run the server target** and the guard runs on the server itself, so
+any visitor can run `baseline_safe`, `joint_limit`, `collision` or `cpu_stress` and watch the
+veto land in the feed with its evidence, without installing anything. The status strip names the
+engine that is running — `host-simulator (native C guard)` when the compiled C simulator is
+available, otherwise `server-guard (TypeScript port of the native C guard)` — and a strip states
+plainly that this is **SERVER LIVE, not a QNX target**. The TypeScript engine is proven
+equivalent to the native C guard by `tests/guard-parity.test.ts`, which runs both over the same
+frames in all four scenarios and requires identical verdicts, reasons, risk and applied
+commands.
+
+Scenario controls and CPU stress stay disabled in REPLAY because REPLAY is a fixture. To drive a
+real QNX target, run the local checkout per the Quick Start below.
+
+To self-host the same native target with the Node bridge:
+
+```bash
+docker build -f demo/Dockerfile -t parry-demo-target .
+docker run -p 8787:8787 parry-demo-target
+```
+
+## Public live demo target (for judges)
+
+There are two ways to give the public site a real, non-fixture target.
+
+**1. Built in (no deployment needed).** The hosted app can run the guard itself. On `/console`,
+switch on **Run the server target** and the console connects to a guard running on the server:
+the compiled native `parry_sim` when the platform can execute it, otherwise the TypeScript port
+that `tests/guard-parity.test.ts` proves identical. Visitors can run every scenario and toggle
+CPU stress. The UI always names the engine and states that it is **not** a QNX target.
+
+**2. Self-hosted single-simulator container.** `demo/Dockerfile` runs the real native
+`parry_sim` beside the Node bridge on one port. Deploy it on any container host
+(Fly.io/Render/Railway/a small VPS), then point the website at it:
+
+```bash
+BRIDGE_URL=https://your-demo-bridge.example.com
+```
+
+With that set, the public console switches from REPLAY to **LIVE** automatically: visitors get
+real telemetry from the host simulator and working scenario/stress controls. The UI always labels
+this target **`host-simulator`** and never calls it QNX. The bridge auto-falls back to labelled
+REPLAY if the demo service is down, so the site stays honest either way.
+
+The demo service is single-tenant by design: every visitor shares one simulator instance. For
+judged evaluation that is acceptable because the simulator is stateless and deterministic; for a
+public launch, run it behind your own rate limiting or replicate it per visitor.
+
+Verify a deployment locally:
+
+```bash
+scripts/demo-target-check.sh   # LIVE mode, label, 202 control, veto decision
+```
 
 Prerequisites for host checks: Node.js 20+, npm, a C11 compiler, Make, and Python 3 with NumPy.
 
@@ -127,6 +178,18 @@ make -C qnx all
 ```
 
 With the bridge and web app running, live decisions use `fixture_only: false`. Scenario and stress controls return `202` only when the target accepts them. This is **host loopback evidence**, not QNX evidence.
+
+## QNX build in CI (GitHub Actions)
+
+`.github/workflows/qnx-build.yml` performs the QNX build on a GitHub runner: it downloads the
+QNX Software Center installer, verifies it against the MD5 QNX publishes on the download page,
+activates the licence, mirrors the package metadata, installs QNX SDP 8.0, builds Parry with
+`qcc`, and generates the QEMU image. It needs two repository secrets — `MYQNX_USER` and
+`MYQNX_PASSWORD` — and runs on demand from the Actions tab.
+
+This is not a substitute for the real target: the artefacts it produces are the QNX binaries, the
+qcc build log and the QEMU image, which are exactly the evidence a submission needs. Every command
+is in the repository, so the build is reproducible by anyone with the same licence.
 
 ## QNX target build
 

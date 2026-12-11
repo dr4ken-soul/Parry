@@ -13,7 +13,8 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 
 - **QNX passthrough byte-identical — PARTIAL.** Native host tests compare raw command bytes on pass and prove veto writes do not reach the plant. The QNX resource-manager and devctl client source exist, but target execution is blocked by missing SDP.
 - **Every decision has reason and latency — PASS on implemented paths.** Native decision records include reason, decision, original/applied commands, sequence and measured latency. Replay uses the same contract.
-- **Feed is honest about live and replay — PASS.** `fixture_only` and `run_date` are validated; the UI displays REPLAY and disables target controls. Live host telemetry uses `fixture_only: false`.
+- **Feed is honest about live and replay — PASS.** `fixture_only` and `run_date` are validated; the UI displays REPLAY and disables target controls. Live host telemetry uses `fixture_only: false`. The hosted server target names the engine that is running (`host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`) and states that it is not a QNX target.
+- **Public live demo target — PASS.** Two paths, both verified: (1) the hosted app runs the guard itself — the compiled native `parry_sim` when the platform can execute it, otherwise the TypeScript port in `lib/native-guard.ts`, which `tests/guard-parity.test.ts` proves identical to the C guard across all four scenarios; (2) `demo/Dockerfile` runs the native simulator behind the Node bridge for self-hosting. `scripts/browser-server-target.mjs` verifies the visitor journey end to end: REPLAY by default, switch to the server target, run `collision`, get a real veto, toggle CPU stress. The engine is always named and never called QNX.
 - **Every displayed figure is traceable — PASS.** Benchmark numbers come from `bench/results.json`, produced by the native C harness. QNX entries remain pending. Replay numbers are labelled fixture data. Missing partition measurements display `pending`, not zero.
 - **Stress and scheduling — PARTIAL.** `parry_sched_stress` implements the QNX 8.0-supported alternative: a sporadic/high-priority guard against a low-priority hog. Its portable host harness produced 10,000 real samples with a `nice 19` hog. QNX execution remains pending SDP, and actual APS evidence remains impossible on QNX 8.0.
 - **Real 3D scene — PASS.** Blender exported `assets/a5-machine-line.glb` with 31 meshes and 6 materials. React Three Fiber renders it with scroll scrub; the Cycles poster is the failure fallback.
@@ -34,11 +35,12 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 
 ## Verification evidence
 
-- 25 Vitest tests.
+- 25 Vitest tests, including the native-vs-TypeScript guard parity suite and the hosted live-target suite.
 - 57 native C tests, plus the same suites rebuilt and run with ASan/UBSan.
 - 3 Python model tests.
 - 15 replay/desktop/mobile Playwright checks.
 - 10 live keyboard/control Playwright checks.
+- 8 visitor-journey Playwright checks for the hosted server target (REPLAY default → server target → collision veto → CPU stress).
 - Actual TCP telemetry and control through simulator → bridge → Next.js → browser.
 - Actual native Linux guard/model benchmark with 10,000 samples and all four scenarios.
 - Actual 10,000-sample host scheduling stress artifact, explicitly labelled best-effort Linux rather than QNX/APS.
