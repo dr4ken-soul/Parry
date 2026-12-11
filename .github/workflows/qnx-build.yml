@@ -91,13 +91,29 @@ jobs:
           make -C qnx qnx
           ls -la qnx/build/qnx-x86_64/
 
-      - name: Generate QEMU x86_64 image
+      - name: Build the QNX target image
+        id: target-image
         continue-on-error: true
         run: |
-          # shellcheck disable=SC1091
-          . "$SDP/qnxsdp-env.sh"
-          mkqnximage --type=qemu --arch=x86_64 --build || \
-            echo "mkqnximage could not build the image on this runner; the qcc build above is the primary evidence."
+          chmod +x scripts/qnx-target-image.sh
+          bash scripts/qnx-target-image.sh
+
+      - name: Boot the QNX target and capture measurements
+        id: target-run
+        continue-on-error: true
+        run: |
+          chmod +x scripts/qnx-target-run.sh
+          bash scripts/qnx-target-run.sh
+
+      - name: Upload target measurements
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: parry-qnx-target-results
+          retention-days: 14
+          path: |
+            qnx/build/qemu-target/console.log
+            qnx/build/qemu-target/*.json
 
       - name: Upload build and image artifacts
         if: always()
