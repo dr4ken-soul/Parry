@@ -3,8 +3,13 @@ name: QNX SDP 8.0 build and target test
 # Installs QNX Software Center, activates the free non-commercial SDP 8.0 licence,
 # builds Parry with qcc and generates the QEMU image.
 # Requires repository secrets: MYQNX_USER, MYQNX_PASSWORD.
+#
+# Run it from the Actions tab ("Run workflow"), or trigger it remotely with a
+# repository_dispatch event of type "qnx-build".
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [qnx-build]
 
 jobs:
   qnx-build-and-test:
