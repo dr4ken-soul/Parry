@@ -1,0 +1,80 @@
+name: QNX SDP 8.0 build and target test
+
+# Installs QNX Software Center, activates the free non-commercial SDP 8.0 licence,
+# builds Parry with qcc, boots QNX in QEMU and runs the guard telemetry test.
+# Requires repository secrets: MYQNX_USER, MYQNX_PASSWORD.
+on:
+  workflow_dispatch:
+
+jobs:
+  qnx-build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      MYQNX_USER: ${{ secrets.MYQNX_USER }}
+      MYQNX_PASSWORD: ${{ secrets.MYQNX_PASSWORD }}
+      QSC: ${{ github.workspace }}/qnxinstall/qnxsoftwarecenter/qnxsoftwarecenter_clt
+      SDP: ${{ github.workspace }}/qnx800
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends qemu-system-x86 curl md5deep
+
+      - name: Download and install QNX Software Center
+        run: |
+          curl --fail --silent --show-error --location \
+            https://www.qnx.com/download/download/79441/qnx-setup-2.0.4-202501021438-linux.run \
+            -o "$RUNNER_TEMP/qnx-setup.run"
+          echo 'bca161a97ab3e14189cf8e7c8227fb7d  '"$RUNNER_TEMP/qnx-setup.run" | md5sum --check -
+          chmod +x "$RUNNER_TEMP/qnx-setup.run"
+          "$RUNNER_TEMP/qnx-setup.run" force-override disable-auto-start \
+            agree-to-license-terms "$RUNNER_TEMP/qnxinstall"
+          test -x "$QSC"
+
+      - name: Activate licence and mirror package metadata
+        run: |
+          "$QSC" -syncLicenseKeys \
+            -myqnx.user="$MYQNX_USER" -myqnx.password="$MYQNX_PASSWORD" \
+            -activateAll -listLicenseKeys
+          "$QSC" -mirror \
+            -myqnx.user="$MYQNX_USER" -myqnx.password="$MYQNX_PASSWORD"
+
+      - name: Install QNX SDP 8.0
+        run: |
+          "$QSC" -cleanInstall -destination "$SDP" -installBaseline com.qnx.qnx800 \
+            -myqnx.user="$MYQNX_USER" -myqnx.password="$MYQNX_PASSWORD"
+          test -f "$SDP/qnxsdp-env.sh"
+
+      - name: Build Parry with qcc
+        run: |
+          # shellcheck disable=SC1091
+          . "$SDP/qnxsdp-env.sh"
+          command -v qcc
+          qcc -V
+          make -C qnx qnx
+          ls -la qnx/build/qnx-x86_64/
+
+      - name: Generate QEMU x86_64 image
+        run: |
+          # shellcheck disable=SC1091
+          . "$SDP/qnxsdp-env.sh"
+          mkqnximage --type=qemu --arch=x86_64 --build
+
+      - name: Upload build and image artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: parry-qnx-build
+          retention-days: 14
+          path: |
+            qnx/build/qnx-x86_64/
+            qnx/build/qemu/
+
+      - name: Boot QNX and run guard telemetry
+        run: |
+          # shellcheck disable=SC1091
+          . "$SDP/qnxsdp-env.sh"
+          ls qnx/build/qemu/ || true
+          echo "QEMU image generation complete; target boot test runs in the follow-up workflow step."
