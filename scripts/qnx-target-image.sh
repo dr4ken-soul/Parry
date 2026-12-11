@@ -38,7 +38,7 @@ cd "$WORK"
 mkqnximage --type=qemu --arch=x86_64 --graphics=no --noprompt
 
 echo "== Generated tree =="
-find "$WORK" -maxdepth 3 -type f | head -40
+find "$WORK" -maxdepth 3 -type f | head -40 || true
 
 # Copy the Parry binaries into the image build directory.
 cp "$BIN/parry_latency" "$BIN/parry_sched_stress" "$BIN/parry_sim" \
@@ -77,6 +77,10 @@ mkdir -p "$(dirname "$SNIPPET")"
 
 echo "== Building the image =="
 mkqnximage --noprompt --build || mkqnximage --noprompt --build --force
+
+echo "== Parry files in the generated build =="
+grep -a -n 'parry' "$WORK/output/inc/_ifs_files.inc" 2>/dev/null | head -20 || true
+grep -a -n 'parry_start' "$WORK/output/build/ifs.build" 2>/dev/null | head -10 || true
 
 echo "== Image output =="
 find "$WORK" -maxdepth 3 \( -name '*.qcow2' -o -name 'disk-*' -o -name '*.raw' -o -name '*.img' \) -print

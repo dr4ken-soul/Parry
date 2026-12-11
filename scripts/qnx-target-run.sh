@@ -12,35 +12,34 @@ TIMEOUT="${QNX_TARGET_TIMEOUT:-420}"
 
 . "$SDP/qnxsdp-env.sh"
 
-cd "$WORK"
+cd "$WORK" || exit 1
 
-# mkqnximage --run wants a bridged host network. Parry's measurements do not need
-# networking, so the emulator is started directly with the image produced by the build
-# and the console attached to stdout.
-IMAGE="$(find "$WORK" -maxdepth 3 -type f \( -name 'disk-*' -o -name '*.qcow2' -o -name '*.raw' \) | head -1)"
-if [ -z "$IMAGE" ]; then
-  echo "PARRY_TARGET_NO_IMAGE"
-  exit 1
-fi
-echo "image=$IMAGE"
+echo "== image options =="
+mkqnximage --options 2>&1 | head -40 || true
 
-KERNEL="$(find "$WORK" -maxdepth 4 -type f \( -name 'startup-*' -o -name '*.elf' \) | head -5)"
-echo "kernels=$KERNEL"
+echo "== generated build files =="
+find output/build -maxdepth 2 -type f 2>/dev/null | head -30 || true
 
-# Fall back to the launch command that mkqnximage generated, if there is one.
-LAUNCH="$(find "$WORK" -maxdepth 3 -type f -name '*.sh' | xargs grep -l 'qemu-system' 2>/dev/null | head -1)"
-echo "launch_script=${LAUNCH:-none}"
+echo "== Parry files placed in the image =="
+grep -a -n 'parry' output/inc/_ifs_files.inc 2>/dev/null | head -20 || true
+grep -a -n 'parry' output/build/ifs.build 2>/dev/null | head -20 || true
 
-echo "== booting =="
-if [ -n "$LAUNCH" ]; then
-  timeout "$TIMEOUT" bash "$LAUNCH" 2>&1 | tee "$WORK/console.log"
-else
-  timeout "$TIMEOUT" qemu-system-x86_64 \
-    -machine q35 -accel tcg -m 2048 -smp 2 \
-    -nographic -serial mon:stdio -display none \
-    -net none \
-    -drive file="$IMAGE",format=raw,if=virtio \
-    2>&1 | tee "$WORK/console.log"
+echo "== booting with mkqnximage --run =="
+timeout "$TIMEOUT" mkqnximage --run 2>&1 | tee "$WORK/console.log"
+echo "mkqnximage --run exit: ${PIPESTATUS[0]}"
+
+if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
+  echo "== falling back to a direct emulator start =="
+  IMAGE="$(find output -maxdepth 2 -type f -name 'disk-*' | head -1)"
+  echo "image=$IMAGE"
+  if [ -n "$IMAGE" ]; then
+    timeout "$TIMEOUT" qemu-system-x86_64 \
+      -machine q35 -accel tcg -m 2048 -smp 2 \
+      -display none -serial stdio -monitor none \
+      -net none \
+      -drive file="$IMAGE",format=vmdk,if=ide \
+      2>&1 | tee -a "$WORK/console.log"
+  fi
 fi
 
 echo "== captured console =="
