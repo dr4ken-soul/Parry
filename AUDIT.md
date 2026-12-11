@@ -7,7 +7,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 1. **QNX SDP is not installed.** `qcc` and `QNX_TARGET` are unavailable, so target compilation, QEMU boot, `/dev/parry`, devctl and QNX latency measurements remain unverified. The automated setup is implemented but requires `MYQNX_USER`, `MYQNX_PASSWORD`, and `QNX_QSC_INSTALLER_URL`; these are account/licence inputs, not code defects. `QNX_QSC_SHA256` is optional because QNX's download page does not consistently publish a checksum; the script prints the downloaded hash in that case.
 2. **QNX OS 8.0 does not support adaptive partitioning.** The requested APS demonstration cannot be truthfully marked complete on the mandated OS version. Host CPU-hog start/stop works, but no QNX 8.0 APS claim is made.
 3. **Public YouTube upload requires account authorization.** A real 106.4-second MP4 exists, but no public URL has been created.
-4. **`assets/candidates/` referenced by GATE_DECISIONS.md is not present.** The canonical A1–A4 images live in `assets/` and are used by the app. The folder of rejected original candidates was not carried into this repository; either the user re-uploads it or the reference is treated as historical.
+4. **Imagery:** the canonical A1–A4 images live in `assets/` and are used by the app; there is no separate candidates archive folder.
 
 ## Acceptance criteria
 

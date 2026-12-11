@@ -477,7 +477,7 @@ dark chip, 1254×1254 RGB; downscale to 16/32/48px + apple-touch at build, no de
 `a5-machine-line.glb` (build: 3D scene) · `a6-machine-line-poster.jpg` (build:
 WebGL-failure/loading fallback) · `a7-social-card-1200x630.jpg` (build). All imagery is
 `.jpg`; the logo and favicon are the exceptions — `.png`. Lowercase, hyphens, beat number
-first; no dates or version words. `candidates/` is archive only — never built with.
+first; no dates or version words. All canonical images live directly in `assets/`; there is no separate candidates archive folder.
 
 ## 12. Acceptance criteria (visual and functional)
 

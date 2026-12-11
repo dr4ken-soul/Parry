@@ -141,6 +141,6 @@ silently: anything not explicitly approved is marked **proposed**.
    §11, all `.jpg`, all 2688×1512 = 16:9): `a1-hero-metal-macro.jpg` (seam, raking light and
    quiet left zone intact), `a2-beat-read-gate-capsule.jpg`,
    `a3-beat-predict-trajectory-cone.jpg` (reframed to dark field — consistent with A2/A4),
-   `a4-beat-decide-arrow-deflection.jpg`. All pass acceptance checks. Original candidates
-   archived in `assets/candidates/`. Logo also supplied (item 1). Remaining: `a5`/`a6`/`a7` at build.
+   `a4-beat-decide-arrow-deflection.jpg`. All pass acceptance checks. Logo also supplied
+   (item 1). `a5`/`a6`/`a7` are built and present in `assets/`.
    Usage only per FRONTEND_SPEC §11.

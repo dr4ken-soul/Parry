@@ -35,3 +35,4 @@ cache/
 artifacts/demo-video/
 artifacts/parry-demo.webm
 artifacts/parry-demo.mp4
+.env*

@@ -10,6 +10,12 @@ if [[ -f "$ROOT/.env" ]]; then
   . "$ROOT/.env"
   set +a
 fi
+if [[ -f "$ROOT/.env.local" ]]; then
+  set -a
+  # shellcheck disable=SC1091
+  . "$ROOT/.env.local"
+  set +a
+fi
 
 : "${QNX_SDP_ROOT:=$HOME/qnx800}"
 : "${QNX_QSC_PARENT:=$HOME/qnxinstall}"
@@ -42,9 +48,22 @@ curl --fail --silent --show-error \
   -X POST https://www.qnx.com/account/login.html \
   -o "$LOGIN_RESPONSE"
 
-curl --fail --silent --show-error --location \
-  --cookie "$COOKIES" \
-  "$QNX_QSC_INSTALLER_URL" -o "$INSTALLER"
+# Optional local installer: when QNX_QSC_INSTALLER_FILE is set, the script uses that
+# file instead of downloading from qnx.com (useful when the sandbox network blocks QNX).
+if [[ -n "${QNX_QSC_INSTALLER_FILE:-}" ]]; then
+  if [[ ! -f "$QNX_QSC_INSTALLER_FILE" ]]; then
+    echo "QNX setup blocked: QNX_QSC_INSTALLER_FILE does not exist: $QNX_QSC_INSTALLER_FILE" >&2
+    exit 2
+  fi
+  cp "$QNX_QSC_INSTALLER_FILE" "$INSTALLER"
+elif [[ -n "${QNX_QSC_INSTALLER_URL:-}" ]]; then
+  curl --fail --silent --show-error --location \
+    --cookie "$COOKIES" \
+    "$QNX_QSC_INSTALLER_URL" -o "$INSTALLER"
+else
+  echo 'QNX setup blocked: set QNX_QSC_INSTALLER_FILE (local .run) or QNX_QSC_INSTALLER_URL' >&2
+  exit 2
+fi
 if [[ -n "${QNX_QSC_SHA256:-}" ]]; then
   printf '%s  %s\n' "$QNX_QSC_SHA256" "$INSTALLER" | sha256sum --check -
   printf 'Installer checksum verified against QNX_QSC_SHA256.\n'

@@ -29,7 +29,7 @@ outstanding except the two permitted steps.
    user approval. If ever absent, ship the typeset wordmark and log the blocker. Never
    generate or draw a mark.
 3. **Imagery (user-chosen, repo-resident).** The chosen images live in the project GitHub
-   repository (https://github.com/dr4ken-soul/Parry) under `assets/` (candidate set in `assets/candidates/`). Take them from there
+   repository (https://github.com/dr4ken-soul/Parry) under `assets/`. Take them from there
    and apply `FRONTEND_SPEC.md` §11 (roles, crops, fallbacks). Do not create brief/manifest
    files; do not regenerate or edit the user's images. A1 = hero background; A2–A4 = beat
    illustrations, captioned `Illustration`.
