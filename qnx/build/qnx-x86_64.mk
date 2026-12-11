@@ -2,7 +2,10 @@ QCC ?= qcc
 QNX_VARIANT ?= gcc_ntox86_64
 BUILD := build/qnx-x86_64
 CPPFLAGS += -Iinclude -Imodel
-QCCFLAGS += -V$(QNX_VARIANT) -std=c11 -O2 -g -Wall -Wextra -Werror -Wpedantic -pthread
+# gnu11 (not c11): QNX's public headers expose POSIX and QNX extensions — open(), write(),
+# getopt(), SETIOV(), SCHED_SPORADIC and the sched_ss_* members — only outside strict ISO C.
+# Under -std=c11 those declarations are hidden and the target build fails.
+QCCFLAGS += -V$(QNX_VARIANT) -std=gnu11 -O2 -g -Wall -Wextra -Werror -Wpedantic -pthread
 LDLIBS += -lm -lsocket -lslog2 -pthread
 
 CORE_SOURCES := parry/guard.c model/model.c model/weights.c parry/timing.c sim/sim.c \

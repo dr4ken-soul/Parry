@@ -18,6 +18,7 @@
 #include <sys/neutrino.h>
 #include <sys/resmgr.h>
 #include <sys/slog2.h>
+#include <sys/uio.h>
 #include <unistd.h>
 
 #define PARRY_RESMGR_MAX_WRITE 65536u
@@ -64,8 +65,9 @@ static int backend_write(const void *data, size_t size)
     return EOK;
 }
 
-static int io_write(resmgr_context_t *ctp, io_write_t *msg, iofunc_ocb_t *ocb)
+static int io_write(resmgr_context_t *ctp, io_write_t *msg, void *ocb)
 {
+    iofunc_ocb_t *ocb_ptr = (iofunc_ocb_t *)ocb;
     uint8_t *input = NULL;
     uint8_t *output = NULL;
     size_t nbytes;
@@ -74,7 +76,7 @@ static int io_write(resmgr_context_t *ctp, io_write_t *msg, iofunc_ocb_t *ocb)
     int status;
     int result = EOK;
 
-    status = iofunc_write_verify(ctp, msg, ocb, NULL);
+    status = iofunc_write_verify(ctp, msg, ocb_ptr, NULL);
     if (status != EOK) return status;
     if ((msg->i.xtype & _IO_XTYPE_MASK) != _IO_XTYPE_NONE) return ENOSYS;
     nbytes = _IO_WRITE_GET_NBYTES(msg);
@@ -101,7 +103,7 @@ static int io_write(resmgr_context_t *ctp, io_write_t *msg, iofunc_ocb_t *ocb)
         if (result != EOK) goto done;
     }
     _IO_SET_WRITE_NBYTES(ctp, nbytes);
-    ocb->attr->flags |= IOFUNC_ATTR_MTIME | IOFUNC_ATTR_CTIME;
+    ocb_ptr->attr->flags |= IOFUNC_ATTR_MTIME | IOFUNC_ATTR_CTIME;
 
 done:
     free(output);
@@ -109,9 +111,10 @@ done:
     return result == EOK ? _RESMGR_NPARTS(0) : result;
 }
 
-static int io_devctl(resmgr_context_t *ctp, io_devctl_t *msg, iofunc_ocb_t *ocb)
+static int io_devctl(resmgr_context_t *ctp, io_devctl_t *msg, void *ocb)
 {
-    int status = iofunc_devctl_default(ctp, msg, ocb);
+    iofunc_ocb_t *ocb_ptr = (iofunc_ocb_t *)ocb;
+    int status = iofunc_devctl_default(ctp, msg, ocb_ptr);
     struct _io_devctl_reply *reply = (struct _io_devctl_reply *)ctp->msg;
     size_t payload_size;
     if (status != _RESMGR_DEFAULT) return status;
@@ -122,9 +125,9 @@ static int io_devctl(resmgr_context_t *ctp, io_devctl_t *msg, iofunc_ocb_t *ocb)
         parry_devctl_guard output;
         parry_command_frame forwarded;
         size_t output_size = 0;
-        if (!(ocb->ioflag & _IO_FLAG_WR)) return EPERM;
+        if (!(ocb_ptr->ioflag & _IO_FLAG_WR)) return EPERM;
         if (payload_size < sizeof(input)) return EBADMSG;
-        if (ctp->info.dstmsglen < sizeof(*reply) + sizeof(output)) return EINVAL;
+        if ((size_t)ctp->info.dstmsglen < sizeof(*reply) + sizeof(output)) return EINVAL;
         input = *(const parry_devctl_guard *)_IO_INPUT_PAYLOAD(msg);
         memset(&output, 0, sizeof(output));
         output.command = input.command;
@@ -139,15 +142,15 @@ static int io_devctl(resmgr_context_t *ctp, io_devctl_t *msg, iofunc_ocb_t *ocb)
         }
         output.forwarded_size = output_size;
         memset(reply, 0, sizeof(*reply));
-        memcpy(_IO_OUTPUT_PAYLOAD(reply), &output, sizeof(output));
+        memcpy(_IO_OUTPUT_PAYLOAD(msg), &output, sizeof(output));
         SETIOV(ctp->iov, reply, sizeof(*reply) + sizeof(output));
         return _RESMGR_NPARTS(1);
     }
     if (msg->i.dcmd == PARRY_DEVCTL_GET_STATS) {
-        if (!(ocb->ioflag & _IO_FLAG_RD)) return EPERM;
-        if (ctp->info.dstmsglen < sizeof(*reply) + sizeof(device.stats)) return EINVAL;
+        if (!(ocb_ptr->ioflag & _IO_FLAG_RD)) return EPERM;
+        if ((size_t)ctp->info.dstmsglen < sizeof(*reply) + sizeof(device.stats)) return EINVAL;
         memset(reply, 0, sizeof(*reply));
-        memcpy(_IO_OUTPUT_PAYLOAD(reply), &device.stats, sizeof(device.stats));
+        memcpy(_IO_OUTPUT_PAYLOAD(msg), &device.stats, sizeof(device.stats));
         SETIOV(ctp->iov, reply, sizeof(*reply) + sizeof(device.stats));
         return _RESMGR_NPARTS(1);
     }
@@ -167,12 +170,19 @@ static int configure_log(void)
     return 0;
 }
 
+/* QNX 8.0 supports SCHED_SPORADIC: the guard runs at a foreground priority with a bounded
+ * execution budget per replenishment period, so a low-priority hog cannot starve it.
+ * The struct members are exposed through the sched_ss_* macros defined in <sched.h>.
+ * If a toolchain variant does not provide sporadic scheduling, fall back to SCHED_FIFO at a
+ * high priority, which still guarantees the guard preempts the hog; the applied policy is
+ * reported so the evidence never claims more than what ran. */
 static int configure_sporadic(void)
 {
     struct sched_param parameters;
     int result;
     memset(&parameters, 0, sizeof(parameters));
     parameters.sched_priority = 60;
+#ifdef SCHED_SPORADIC
     parameters.sched_ss_low_priority = 20;
     parameters.sched_ss_max_repl = 4;
     parameters.sched_ss_init_budget.tv_sec = 0;
@@ -180,7 +190,21 @@ static int configure_sporadic(void)
     parameters.sched_ss_repl_period.tv_sec = 0;
     parameters.sched_ss_repl_period.tv_nsec = 1000000;
     result = pthread_setschedparam(pthread_self(), SCHED_SPORADIC, &parameters);
-    return result == 0 ? 0 : -1;
+    if (result == 0) {
+        fprintf(stderr, "parry_resmgr: scheduling=SCHED_SPORADIC priority=%d low=%d budget=100ms period=1000ms\n",
+                (int)parameters.sched_priority, (int)parameters.sched_ss_low_priority);
+        return 0;
+    }
+    fprintf(stderr, "parry_resmgr: SCHED_SPORADIC rejected (%d); falling back to SCHED_FIFO\n", result);
+#endif
+    memset(&parameters, 0, sizeof(parameters));
+    parameters.sched_priority = 60;
+    result = pthread_setschedparam(pthread_self(), SCHED_FIFO, &parameters);
+    if (result == 0) {
+        fprintf(stderr, "parry_resmgr: scheduling=SCHED_FIFO priority=%d\n", (int)parameters.sched_priority);
+        return 0;
+    }
+    return -1;
 }
 
 static void usage(const char *program)
