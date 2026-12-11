@@ -6,6 +6,7 @@ import {
   isScenario,
   nativeBinaryAvailable,
   nativeDecisionToMessage,
+  nativeEngineUsable,
   spawnNativeSimulator,
 } from '@/lib/server-live';
 import type { Scenario } from '@/lib/native-guard';
@@ -34,7 +35,8 @@ export async function GET(request: Request) {
   // scenarios without a local QNX target. The native C guard is used when this platform
   // can execute it; otherwise the parity-proven TypeScript port runs instead.
   if (liveMode) {
-    return nativeBinaryAvailable() ? nativeLiveStream(request, scenario, stressParam) : portLiveStream(request, scenario, stressParam);
+    const useNative = await nativeEngineUsable();
+    return useNative ? nativeLiveStream(request, scenario, stressParam) : portLiveStream(request, scenario, stressParam);
   }
 
   const bridge = process.env.BRIDGE_URL || 'http://127.0.0.1:8787';

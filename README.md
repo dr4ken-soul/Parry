@@ -58,12 +58,15 @@ The deployed site is publicly reachable with **no login or password**:
 On `/console`, switch on **Run the server target** and the guard runs on the server itself, so
 any visitor can run `baseline_safe`, `joint_limit`, `collision` or `cpu_stress` and watch the
 veto land in the feed with its evidence, without installing anything. The status strip names the
-engine that is running — `host-simulator (native C guard)` when the compiled C simulator is
-available, otherwise `server-guard (TypeScript port of the native C guard)` — and a strip states
-plainly that this is **SERVER LIVE, not a QNX target**. The TypeScript engine is proven
-equivalent to the native C guard by `tests/guard-parity.test.ts`, which runs both over the same
-frames in all four scenarios and requires identical verdicts, reasons, risk and applied
-commands.
+engine that is running — `host-simulator (native C guard)` when the compiled C simulator can
+execute, otherwise `server-guard (TypeScript port of the native C guard)`. On the current Vercel
+deployment the function runtime cannot execute the binary, so the port engine runs; it is
+proven equivalent to the native C guard by `tests/guard-parity.test.ts`, which runs both over
+the same frames in all four scenarios and requires identical verdicts, reasons, risk and applied
+commands. Either way, a strip states plainly that this is **SERVER LIVE, not a QNX target**.
+
+`GET /api/demo` reports which engine is live and returns real measured decisions; it is the
+quickest way to confirm the hosted target is actually running the guard.
 
 Scenario controls and CPU stress stay disabled in REPLAY because REPLAY is a fixture. To drive a
 real QNX target, run the local checkout per the Quick Start below.

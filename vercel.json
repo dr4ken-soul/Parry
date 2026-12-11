@@ -2,7 +2,9 @@
   "framework": "nextjs",
   "functions": {
     "app/api/demo/route.ts": {
-      "runtime": "nodejs",
+      "includeFiles": "runtime/**"
+    },
+    "app/api/stream/route.ts": {
       "includeFiles": "runtime/**"
     }
   }

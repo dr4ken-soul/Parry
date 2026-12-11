@@ -136,9 +136,11 @@ user-supplied repo file at its canonical name; none is presented as product proo
   1. the compiled native C guard (`runtime/parry_sim`) when the platform can execute it;
   2. `lib/native-guard.ts`, a TypeScript port proven identical to the C guard by
      `tests/guard-parity.test.ts`, which runs the same weights, thresholds and evaluation order.
-  The console names the active engine in the status strip (`host-simulator (native C guard)` or
+  The engine is chosen by an actual execution probe, not by file presence: the Vercel function
+  runtime cannot execute the binary, so the hosted site runs the parity-proven port. The console
+  names the active engine in the status strip (`host-simulator (native C guard)` or
   `server-guard (TypeScript port of the native C guard)`) and states that it is **not** a QNX
-  target. `GET /api/demo` reports which engine is live and returns one real decision.
+  target. `GET /api/demo` reports which engine is live and returns real measured decisions.
 - **Self-hosted demo target:** `demo/Dockerfile` builds the native simulator and runs it beside
   the Node bridge (`docker build -f demo/Dockerfile -t parry-demo-target .`), or use
   `scripts/start-server.sh` on a plain Linux host. Both are labelled `host-simulator`.

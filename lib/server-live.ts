@@ -35,6 +35,41 @@ export function nativeBinaryAvailable(): boolean {
   }
 }
 
+// A file being present is not proof that the platform can execute it. Probe once per
+// instance and cache the answer: the native binary needs a compatible libc and exec
+// permissions, which serverless hosts do not always provide.
+let nativeProbe: Promise<boolean> | null = null;
+
+export function nativeEngineUsable(): Promise<boolean> {
+  if (!nativeBinaryAvailable()) return Promise.resolve(false);
+  if (nativeProbe) return nativeProbe;
+  nativeProbe = new Promise<boolean>((resolve) => {
+    let output = '';
+    let settled = false;
+    const finish = (usable: boolean) => {
+      if (settled) return;
+      settled = true;
+      resolve(usable);
+    };
+    try {
+      const sim = spawn(nativeBinaryPath(), ['--scenario', 'baseline_safe', '--steps', '1', '--period-ms', '0'], {
+        cwd: process.cwd(),
+        stdio: ['ignore', 'pipe', 'ignore'],
+      });
+      sim.stdout?.on('data', (chunk: Buffer) => { output += chunk.toString('utf8'); });
+      sim.on('error', () => finish(false));
+      sim.on('close', (code) => {
+        const producedDecision = output.split('\n').some((line) => line.includes('"decision"'));
+        finish(code === 0 && producedDecision);
+      });
+      setTimeout(() => finish(false), 10000);
+    } catch {
+      finish(false);
+    }
+  });
+  return nativeProbe;
+}
+
 export type ServerLiveState = {
   scenario: Scenario;
   stress: boolean;
