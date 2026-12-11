@@ -67,9 +67,12 @@ fi
 if [[ -n "${QNX_QSC_SHA256:-}" ]]; then
   printf '%s  %s\n' "$QNX_QSC_SHA256" "$INSTALLER" | sha256sum --check -
   printf 'Installer checksum verified against QNX_QSC_SHA256.\n'
+elif [[ -n "${QNX_QSC_MD5:-}" ]]; then
+  printf '%s  %s\n' "$QNX_QSC_MD5" "$INSTALLER" | md5sum --check -
+  printf 'Installer checksum verified against QNX_QSC_MD5 (the value QNX publishes on the download page).\n'
 else
   sha256sum "$INSTALLER"
-  printf 'No QNX_QSC_SHA256 supplied; recorded the downloaded installer hash above.\n'
+  printf 'No QNX_QSC_SHA256/QNX_QSC_MD5 supplied; recorded the downloaded installer hash above.\n'
 fi
 chmod 700 "$INSTALLER"
 
