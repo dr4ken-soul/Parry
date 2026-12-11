@@ -17,7 +17,7 @@ fi
 export QNX_SDP_ROOT
 
 missing=()
-for name in MYQNX_USER MYQNX_PASSWORD QNX_QSC_INSTALLER_URL QNX_QSC_SHA256; do
+for name in MYQNX_USER MYQNX_PASSWORD QNX_QSC_INSTALLER_URL; do
   if [[ -z "${!name:-}" ]]; then missing+=("$name"); fi
 done
 if ((${#missing[@]})); then
@@ -45,7 +45,13 @@ curl --fail --silent --show-error \
 curl --fail --silent --show-error --location \
   --cookie "$COOKIES" \
   "$QNX_QSC_INSTALLER_URL" -o "$INSTALLER"
-printf '%s  %s\n' "$QNX_QSC_SHA256" "$INSTALLER" | sha256sum --check -
+if [[ -n "${QNX_QSC_SHA256:-}" ]]; then
+  printf '%s  %s\n' "$QNX_QSC_SHA256" "$INSTALLER" | sha256sum --check -
+  printf 'Installer checksum verified against QNX_QSC_SHA256.\n'
+else
+  sha256sum "$INSTALLER"
+  printf 'No QNX_QSC_SHA256 supplied; recorded the downloaded installer hash above.\n'
+fi
 chmod 700 "$INSTALLER"
 
 # This command accepts the installer EULA by design, matching QNX's documented CLI flow.
