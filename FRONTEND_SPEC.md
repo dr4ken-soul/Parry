@@ -79,6 +79,8 @@ Constraints:          QNX 8.0 real deployment; status colours reserved for pass/
 / (REPLAY or live hero) → scroll the 3D machine line → read the story → Open the console
 console: status Live → feed fills → veto lands (veto beat) → open evidence → run scenario
    → stress toggle → partitions hold → /benchmarks → /docs → codelab
+console (hosted): REPLAY by default → switch on "Run the server target" → status Live with
+   the engine named → run any scenario → real veto → stress toggle → same journey
 ```
 
 ### Routes
@@ -352,6 +354,7 @@ Mobile: giant wordmark scales via `clamp()`; facts plate `grid-cols-2`; rows sta
 | Filter chips | click | feed filtered | counts update | `All` | keyboard |
 | Stress toggle | click / Space | control POST | switch + hog bar grows | toggle off | keyboard |
 | Scenario Run | click | scenario starts | `Running` + elapsed | `Stop` | keyboard |
+| Server target switch | click / Space | stream switches to the hosted guard | switch + SERVER LIVE strip + engine name in the status strip | switch off → REPLAY | keyboard |
 | 3D stage | scroll (native) | camera scrub | camera + labels track progress | scroll back | text alternative list |
 | Footer sheen | pointer move | light tracks pointer | gradient glides 300ms | pointer leave → resting | static resting state on touch |
 | Route links | click / Enter | navigation | cinematic content transition (below) | back | standard |
@@ -361,6 +364,7 @@ Mobile: giant wordmark scales via `clamp()`; facts plate `grid-cols-2`; rows sta
 | Flow | Empty | Loading | Success | Error / offline |
 |---|---|---|---|---|
 | Stream | `Waiting for decisions` | `Connecting` | rows fill | OfflineStrip + REPLAY |
+| Server target | switch off → REPLAY | switch on → `Connecting` | `SERVER LIVE` strip + engine name + live rows | engine unavailable → REPLAY |
 | Evidence | `Select a decision` | — | drawer content | `Data unavailable` |
 | Latency | `Waiting for samples` | — | histogram + percentiles | — |
 | Scenarios | — | `Running` + elapsed | result row | `failed` + cause |
@@ -494,6 +498,7 @@ first; no dates or version words. All canonical images live directly in `assets/
 - [ ] Footer is F1: giant PARRY with pointer-tracked sheen (resting state intentional), facts plate, honesty line, dynamic year. No toggle anywhere in the product.
 - [ ] Every motion in §7 runs unconditionally on every mount; grepping the codebase finds no `prefers-reduced-motion` branch and no motion switch.
 - [ ] Every number traces to telemetry or `bench/results.json`; pending figures read `Measurement pending first run`; REPLAY data carries its run date.
+- [ ] The hosted console offers a server target so any visitor can run live scenarios: REPLAY stays the default and labelled, the switch names the engine that is running, and the strip states it is not a QNX target.
 - [ ] The veto beat fires on `limit`/`veto` arrivals (debounced 2s under floods) and is interruptible.
 - [ ] Verified measurements never animate through intermediate values.
 - [ ] Keyboard-only console pass; focus returns correctly from drawer/sheet.

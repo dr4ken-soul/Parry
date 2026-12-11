@@ -117,6 +117,10 @@ silently: anything not explicitly approved is marked **proposed**.
 | Submission category | Low-level Software | approved |
 | Codelab | Mandatory deliverable | approved rule |
 | Submission evidence | Name exact QNX APIs; "why real-time, not just AI" framing | approved rule |
+| Hosted demo target | The deployed app may run the guard itself so any visitor can drive scenarios: compiled native `parry_sim` when the platform can execute it, otherwise a TypeScript port proven identical to the native C guard. The active engine is always named and is never presented as QNX | approved — **BUILT AND VERIFIED 2026-12-11** (`lib/native-guard.ts`, `tests/guard-parity.test.ts`, `scripts/browser-server-target.mjs`) |
+| Demo target engine selection | Chosen by an execution probe, never by file presence | approved rule |
+| QNX 8.0 scheduling claim | QNX OS 8.0 does not support adaptive partitioning; the target uses sporadic/priority scheduling and the repository says so plainly | approved — no APS claim anywhere |
+| QNX build in CI | A GitHub Actions workflow installs the licensed SDP, verifies the published installer checksum, builds with `qcc` and generates the QEMU image | approved — reproducible build evidence |
 
 ## Guidance applied (principles, recipes, patterns — and why)
 

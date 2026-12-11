@@ -26,7 +26,13 @@ Host bridge (Node 20+, localhost)  ── TCP 9700 ◀── telemetry ── QN
                                                           /dev/parry (resmgr)
                                                           ├─ model.c (tiny MLP, C)
                                                           ├─ sim arm plant + controller
-                                                          └─ aps partitions (guard | sim)
+                                                          └─ sporadic/priority guard scheduling
+                                                          (QNX 8.0 has no adaptive partitioning)
+
+Hosted deployment: the same app can run the guard itself so any visitor can drive scenarios —
+compiled native `parry_sim` when the platform can execute it, otherwise the TypeScript port
+proven identical by `tests/guard-parity.test.ts`. The active engine is named in the UI and is
+never presented as QNX.
 ```
 
 Parry owns: the guard core, the sim, the telemetry publisher, the bridge, the console, the
@@ -45,8 +51,9 @@ parry/
 │   ├── console/page.tsx        live telemetry workbench
 │   ├── benchmarks/page.tsx     measured QNX vs Linux evidence
 │   ├── docs/page.tsx           build/run + /dev/parry API + integration + codelab
-│   ├── api/stream/route.ts     SSE relay from the bridge [P: bridge may serve SSE directly]
+│   ├── api/stream/route.ts     SSE relay from the bridge [P: bridge may serve SSE directly]; `?live=1` runs the hosted server target
 │   ├── api/control/route.ts    scenario control proxy [P]
+│   ├── api/demo/route.ts       hosted-target health probe: active engine + real decisions
 │   └── layout.tsx
 ├── components/
 │   ├── stream/                 GateBand, DecisionFeed, DecisionCard
@@ -59,9 +66,12 @@ parry/
 │   ├── parry/                  resource manager: resmgr_attach /dev/parry, devctl commands
 │   ├── model/                  inference core + generated weights.h
 │   ├── sim/                    arm plant + scripted controller + scenario scripts
-│   ├── telemetry/              TCP JSONL publisher (io-pkt sockets)
-│   ├── bench/                  ClockCycles harness + aps stress driver
+│   ├── telemetry/              TCP JSONL publisher (io-sock sockets)
+│   ├── bench/                  ClockCycles harness + sporadic/priority stress driver
 │   └── build/                  Makefiles / qcc buildfiles
+├── lib/                        shared contracts, stream reducer, native-guard TS port, server-live target
+├── demo/                       container that runs the native simulator + bridge (self-hosted demo target)
+├── runtime/                    compiled native simulator shipped with the hosted function
 ├── model/                      Python trainer + weight export script (offline only)
 ├── bench/                      results runner (QEMU + Linux) → results.json
 ├── fixtures/                   sample-run.jsonl (REPLAY-labelled)
@@ -164,15 +174,20 @@ type SseEvent =
   | { type: 'decision'; msg: DecisionMsg }
   | { type: 'latency'; bucket: number; p50: number; p99: number; p999: number; max: number; n: number }
   | { type: 'partition'; guard_pct: number; sim_pct: number; hog_pct: number | null }
-  | { type: 'status'; state: 'connecting' | 'live' | 'replay' | 'offline'; run_date?: string }
+  | { type: 'status'; state: 'connecting' | 'live' | 'replay' | 'offline'; run_date?: string; target?: string }
   | { type: 'scenario'; name: string; state: 'running' | 'done' | 'stopped' | 'failed'; elapsed_ms: number };
 ```
 
+`status.target` names the running target when the connection is live (`host-simulator (native C
+guard)` or `server-guard (TypeScript port of the native C guard)`). It is absent for REPLAY.
+
 ### 5.3 Control (console → bridge → target) [P]
 
-`POST /api/control { action: 'scenario', name } | { action: 'stress', on: boolean }` → bridge
-forwards over TCP 9701; response `202` + state observed via SSE. Malformed or unknown actions
-return `400` with a named error.
+`POST /api/control { action: 'scenario', name } | { action: 'stress', on: boolean } |
+{ action: 'stop' }` → bridge forwards over TCP 9701; response `202` + state observed via SSE.
+Malformed or unknown actions return `400` with a named error. With the hosted server target the
+same actions are carried on the stream connection parameters (`?live=1&scenario=…&stress=1`),
+so no server-side session state is required.
 
 ### 5.4 Bench results (static)
 
@@ -191,7 +206,10 @@ landing evidence teaser shows "Measurement pending first run".
 | Google Fonts stylesheet | IBM Plex Mono + Instrument Sans | none | none | system fallback fonts |
 
 No analytics, no accounts, no external APIs, no secrets. User data collected: none. The console
-is read-only telemetry plus scenario triggers that affect only the local QEMU sim.
+is read-only telemetry plus scenario triggers. Against a local target those triggers affect only
+the user's own QEMU sim; against the hosted server target they affect that one shared simulator
+instance, which is why the target is labelled and why the Docker self-hosted variant exists for
+anyone who wants an isolated instance.
 
 ## 7. Component and code organization
 
@@ -277,14 +295,15 @@ nothing is taken on trust from the catalog).
 | 7 | Bench harness + `/benchmarks` | measured QNX vs Linux evidence |
 | 8 | Landing (with 3D + F1 footer) + `/docs` + codelab | complete product surface |
 | 9 | Polish, a11y (keyboard, contrast), mobile | acceptance criteria met |
-| 10 | Demo video + submission | submitted (see BUILD_GUIDE §5) |
+| 10 | Hosted server target: the guard runs on the server so any visitor can drive scenarios, with the engine named and proven identical to the native C guard | the public site is testable without a local target |
+| 11 | Demo video + submission | submitted (see BUILD_GUIDE §5) |
 
 ## 13. Acceptance criteria
 
 - [ ] Passthrough is byte-identical; every decision carries reason + measured latency.
 - [ ] The feed shows live telemetry or clearly labelled REPLAY; nothing in between. The hosted deployment also offers a **server target**: the same Parry guard runs on the server so any visitor can drive scenarios, with the target explicitly labelled `host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`. It is never presented as QNX.
 - [ ] Every figure on the site traces to telemetry or `bench/results.json`; pending figures are labelled.
-- [ ] Stress scenario keeps guard timing within its partition while a hog runs.
+- [ ] Stress scenario keeps guard timing within its guard budget while a hog runs (QNX 8.0: sporadic/priority scheduling; QNX 8.0 has no adaptive partitioning, so no APS claim is made).
 - [ ] The 3D machine line is real (Blender→glTF→R3F) with reversible scroll scrub, DOM labels, text alternative, and poster fallback; no flat stand-in exists in the repo.
 - [ ] Motion runs unconditionally everywhere; the repo contains no `prefers-reduced-motion` branch and no motion toggle.
 - [ ] Footer is F1 (giant wordmark + sheen + facts plate + honesty line + dynamic year); every image is the user-supplied repo file, none presented as product proof.

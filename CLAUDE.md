@@ -73,13 +73,15 @@ Category: **Low-level Software**.
 3. **Evidence of QNX use must be explicit.** The repository README and the submission description
    must name the exact APIs and mechanisms: `resmgr_attach` / resource-manager framework,
    `iofunc` + `devctl` command path, microkernel message passing (`MsgReceive`/`MsgSend` path),
-   adaptive partitioning (`sched_aps`), sporadic/priority scheduling, `ClockCycles()` latency
-   measurement, `slog2` logging, io-pkt BSD sockets for telemetry, QEMU x86_64 target, qcc
-   toolchain. Never say merely "runs on QNX".
+   sporadic/priority scheduling, `ClockCycles()` latency measurement, `slog2` logging, io-sock
+   BSD sockets for telemetry, QEMU x86_64 target, qcc toolchain. Never say merely "runs on QNX".
+   QNX OS 8.0 does not support adaptive partitioning, so `sched_aps` is **not** QNX 8.0 evidence:
+   name the sporadic/priority path that the target actually uses, and keep the APS limitation
+   stated wherever the scheduling story is told.
 4. **Frame impact as "why real-time, not just AI."** In the README, the submission description,
    and the demo video: an AI guard without bounded, deterministic timing is a liability; QNX's
-   deterministic scheduling and partition budgets are what make the guard safe to trust. Keep
-   this argument verbatim in substance.
+   deterministic scheduling and the guard's own measured latency are what make it safe to trust.
+   Keep this argument verbatim in substance.
 5. **Submission hygiene:** public GitHub repo created during the submission period, open-source
    licence file visible in the repo About area, build/run instructions naming QNX version
    (8.0), target (QEMU x86_64), and toolchain (qcc), demo video under 3 minutes on public
@@ -92,6 +94,13 @@ Category: **Low-level Software**.
   screenshot. If a number is not from a real run, it does not ship.
 - Replay/fixture data is labelled `REPLAY` with its source run date everywhere it appears. No
   fixture may ever present as live telemetry.
+- The hosted app may run the guard itself so that any visitor can drive scenarios. When it does,
+  the console names the engine that is running — `host-simulator (native C guard)` when the
+  compiled C simulator executes, otherwise `server-guard (TypeScript port of the native C
+  guard)` — and states that it is **not** a QNX target. The engine is chosen by an execution
+  probe, never by file presence, and the TypeScript engine must keep passing
+  `tests/guard-parity.test.ts`, which requires it to match the native C guard's verdicts,
+  reasons, risk and applied commands across all four scenarios.
 - The 100µs figure is a **design budget**, stated as such. On-screen claims show measured
   values from the harness.
 - No secret reaches the client bundle. There are no runtime API keys; the bridge binds

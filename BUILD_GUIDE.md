@@ -159,11 +159,12 @@ user-supplied repo file at its canonical name; none is presented as product proo
 
 1. **Category:** Low-level Software (decided). Repo README carries an "Evidence of QNX use"
    section naming: resmgr framework (`resmgr_attach`), `iofunc`/`devctl` command path,
-   microkernel message passing, adaptive partitioning (`sched_aps`), sporadic/priority
-   scheduling, `ClockCycles()`, `slog2`, io-pkt BSD sockets, QEMU x86_64, qcc. The submission
-   description repeats these, and frames the impact as **"why real-time, not just AI"**:
-   a learned guard without bounded deterministic timing is a liability; QNX's scheduling and
-   partition budgets make it trustworthy.
+   microkernel message passing, sporadic/priority scheduling, `ClockCycles()`, `slog2`, io-sock
+   BSD sockets, QEMU x86_64, qcc. QNX OS 8.0 does not support adaptive partitioning, so
+   `sched_aps` is not listed as QNX 8.0 evidence and the limitation is stated plainly. The
+   submission description repeats these, and frames the impact as **"why real-time, not just
+   AI"**: a learned guard without bounded deterministic timing is a liability; QNX's scheduling
+   and the guard's own measured latency are what make it trustworthy.
 2. **Codelab (mandatory):** complete tutorial at the repo `codelab/` (and published, e.g.
    GitHub Pages or a markdown codelab); URL entered in the designated submission field.
 3. **What to submit:** repo URL (public, licensed, all source + build/run instructions
@@ -174,14 +175,15 @@ user-supplied repo file at its canonical name; none is presented as product proo
    - 0:20 the problem — one line: unsafe commands reach motors in microseconds; guesswork is
      not a safety argument.
    - 0:50 how it works — `/dev/parry` in the message path; predict → decide → pass/limit/veto.
-   - 1:30 evidence — QNX latency histogram vs Linux baseline; adaptive-partitioning stress run
+   - 1:30 evidence — QNX latency histogram vs Linux baseline; the scheduling stress run
      where control timing holds.
-   - 2:10 QNX evidence — repository APIs on screen (resmgr/aps/ClockCycles).
+   - 2:10 QNX evidence — repository APIs on screen (resmgr/ClockCycles/sporadic scheduling).
    - 2:40 close — "why real-time, not just AI", repo link.
 5. **Rules checklist:** newly created project (Nov 2 – Dec 15 window), one category, video
    under 3 minutes, public repo, MIT licence, codelab linked, public live demo target
-   deployed (`demo/Dockerfile`, labelled `host-simulator`) so judges can run LIVE
-   scenario/stress controls from the hosted site, no fabricated claims.
+   deployed so judges can run LIVE scenario/stress controls from the hosted site — either the
+   built-in server target or `demo/Dockerfile` labelled `host-simulator` — with no fabricated
+   claims.
 
 ## 6. Blockers to disclose rather than paper over
 
