@@ -47,7 +47,15 @@ Control POST → Next.js /api/control → bridge → TCP 9701 → local scenario
 
 A public deployment cannot reach a developer's `127.0.0.1` bridge. Hosted pages therefore demonstrate the UI with **REPLAY**, not a live QNX target.
 
-## Quick start
+## Try it online (public)
+
+The deployed site is publicly reachable with **no login or password**:
+
+- https://parry-xi.vercel.app — interactive landing and replay evidence
+- https://parry-xi.vercel.app/console — decision console in labelled **REPLAY** mode
+- https://parry-xi.vercel.app/benchmarks and https://parry-xi.vercel.app/docs
+
+The public site runs the full feed, evidence drawer, deep-links, keyboard and mobile flows using the dated fixture, so anyone can evaluate the UI without installing anything. Scenario controls and live CPU-stress stay disabled in REPLAY because they require a local bridge to a QNX/host target. To exercise live controls, run the local checkout per the Quick Start below.
 
 Prerequisites for host checks: Node.js 20+, npm, a C11 compiler, Make, and Python 3 with NumPy.
 
