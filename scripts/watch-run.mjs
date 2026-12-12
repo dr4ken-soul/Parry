@@ -2,9 +2,16 @@
 //
 // Usage: node scripts/watch-run.mjs [run_id]
 // Without an id, the most recent run for the workflow is used.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
-const token = readFileSync('/root/.hermes/skills/github-sandbox-auth/assets/token', 'utf8').trim();
+const TOKEN_ENV = 'GITHUB_TOKEN';
+const TOKEN_FILE = '/root/.hermes/skills/github-sandbox-auth/assets/token';
+const token = process.env[TOKEN_ENV]?.trim()
+  || (existsSync(TOKEN_FILE) ? readFileSync(TOKEN_FILE, 'utf8').trim() : '');
+if (!token) {
+  console.error(`Set ${TOKEN_ENV} to a token with repository access.`);
+  process.exit(2);
+}
 const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
 
 const runId = process.argv[2];
