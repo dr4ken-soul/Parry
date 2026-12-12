@@ -16,7 +16,12 @@ scheduling keeps the safety path from starving the control loop (QNX OS 8.0 does
 adaptive partitioning, so none is claimed).
 
 Built for the QNX Global Hackathon (qnx.devpost.com), deadline 2026-12-15 14:00 EST.
-Category: **Low-level Software**.
+Category: **Robotics & Medical** — "real-time applications where timing, safety, or reliability
+is critical", which is what Parry is. The earlier choice was Low-level Software, whose
+description names the QNX Driver Development Kit; Parry is built with the SDP 8.0 toolchain on
+the standard resource-manager framework, so that wording did not match the build. The rules
+allow one category per submission, and the Best Codelab/Tutorial and Best Use of
+QNX-Specific Technologies prizes are category-independent. See `SUBMISSION.md`.
 
 ## Read these before touching anything
 
@@ -64,10 +69,17 @@ Category: **Low-level Software**.
 
 **These are commands, not notes. Any agent reading this file must execute all of them.**
 
-1. **Category: Low-level Software.** Submit under this category. Position Parry as a
-   driver-stack component: a `/dev` pseudo-device built with the QNX resource-manager framework
-   (resmgr/iofunc/devctl), intercepting I/O at the message-passing layer. Do not reposition to
-   Robotics & Medical.
+1. **Category: Robotics & Medical.** Submit under this category — the rules allow exactly one
+   category per entry, and this is the one that describes Parry: a real-time motion-safety
+   guard for a 3-DOF arm with measured timing, fail-closed vetoes and a deterministic policy.
+   Position Parry as a safety-critical real-time component whose safety argument is "why
+   real-time, not just AI". Keep the QNX resource-manager architecture (`resmgr_attach`,
+   `iofunc`, `devctl`, `slog2`, microkernel message passing, `SCHED_SPORADIC`,
+   `ClockCycles()`) as the evidence of QNX use, and state plainly that Parry is built with the
+   SDP 8.0 toolchain rather than a DDK-generated driver. Do not claim the Driver Development
+   Kit, and do not file the same project a second time in another category. Enter the two
+   category-independent bonus prizes as well: Best Codelab/Tutorial and Best Use of
+   QNX-Specific Technologies.
 2. **Codelab is a required deliverable.** Produce a complete tutorial ("Build a device-class
    safety guard on QNX 8.0") with copy-runnable code and enter its URL in the designated
    submission field. Do not skip it for time.
