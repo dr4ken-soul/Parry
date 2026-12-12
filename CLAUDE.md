@@ -89,7 +89,8 @@ Category: **Low-level Software**.
 
 ## Functional guardrails
 
-- Every number the product shows is measured (from `bench/results.json` or live telemetry) or
+- Every number the product shows is measured (from `bench/results.json`, the QNX target
+  artifacts `bench/results-qnx.json` and `bench/results-qnx-sched.json`, or live telemetry) or
   labelled `measurement pending`. Never invent a latency, a percentage, a benchmark, or a
   screenshot. If a number is not from a real run, it does not ship.
 - Replay/fixture data is labelled `REPLAY` with its source run date everywhere it appears. No
@@ -108,7 +109,7 @@ Category: **Low-level Software**.
 - The model is a tiny C inference core with weights exported from the offline Python trainer.
   No heavy ML runtime on the target. WCET of the forward pass is measured and reported.
 - Demo evidence must show: one veto event live in the console, the latency histogram (QNX),
-  the Linux baseline comparison, and an adaptive-partitioning stress run where control timing
+  the Linux baseline comparison, and a priority-isolation stress run where control timing
   holds. If a piece cannot be produced, say so; never fake it.
 - Accessibility equivalents (reduced motion, keyboard paths, text alternatives for charts) are
   required states of the same component, not degraded fallbacks and not optional

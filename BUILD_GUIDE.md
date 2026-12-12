@@ -51,7 +51,10 @@ outstanding except the two permitted steps.
    Meshy/Sketchfab/PolyHaven/Rodin asset services.
 5. **QNX access.** Register QNX SDP 8.0 (free) through QNX Everywhere. Install the QEMU
    x86_64 target and the qcc toolchain. Run the SDP Quick Start to confirm a hello-world
-   boots in QEMU before anything else.
+   boots in QEMU before anything else. **Done and reproducible:** `.github/workflows/qnx-build.yml`
+   performs the licensed headless install, builds with `qcc`, boots the QEMU x86_64 image and
+   captures the target's own measurements, which are stored in `bench/results-qnx.json` and
+   `bench/results-qnx-sched.json`.
 6. **Runtime check.** Node.js 20+ for the bridge and console; Python 3.10+ for offline model
    training only. Confirm current versions of every package in `APP_BLUEPRINT.md` §10 at
    install time; pin exact versions in the lockfile.

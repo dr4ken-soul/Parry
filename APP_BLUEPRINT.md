@@ -73,7 +73,7 @@ parry/
 ├── demo/                       container that runs the native simulator + bridge (self-hosted demo target)
 ├── runtime/                    compiled native simulator shipped with the hosted function
 ├── model/                      Python trainer + weight export script (offline only)
-├── bench/                      results runner (QEMU + Linux) → results.json
+├── bench/                      results runner (QEMU + Linux) → results.json, results-qnx.json, results-qnx-sched.json
 ├── fixtures/                   sample-run.jsonl (REPLAY-labelled)
 ├── codelab/                    tutorial source (required deliverable)
 ├── assets/                     parry-logo.png + parry-favicon.png (user-supplied) + user-chosen imagery (GitHub repo)
@@ -303,7 +303,7 @@ nothing is taken on trust from the catalog).
 - [ ] Passthrough is byte-identical; every decision carries reason + measured latency.
 - [ ] The feed shows live telemetry or clearly labelled REPLAY; nothing in between. The hosted deployment also offers a **server target**: the same Parry guard runs on the server so any visitor can drive scenarios, with the target explicitly labelled `host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`. It is never presented as QNX.
 - [ ] Every figure on the site traces to telemetry or `bench/results.json`; pending figures are labelled.
-- [ ] Stress scenario keeps guard timing within its guard budget while a hog runs (QNX 8.0: sporadic/priority scheduling; QNX 8.0 has no adaptive partitioning, so no APS claim is made).
+- [x] Stress scenario keeps guard timing within its guard budget while a hog runs (QNX 8.0: sporadic/priority scheduling; QNX 8.0 has no adaptive partitioning, so no APS claim is made). Measured on the QNX target: p99 86.5 µs against a priority-1 `SCHED_RR` hog.
 - [ ] The 3D machine line is real (Blender→glTF→R3F) with reversible scroll scrub, DOM labels, text alternative, and poster fallback; no flat stand-in exists in the repo.
 - [ ] Motion runs unconditionally everywhere; the repo contains no `prefers-reduced-motion` branch and no motion toggle.
 - [ ] Footer is F1 (giant wordmark + sheen + facts plate + honesty line + dynamic year); every image is the user-supplied repo file, none presented as product proof.

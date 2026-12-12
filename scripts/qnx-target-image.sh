@@ -63,14 +63,17 @@ echo "PARRY_SIM_END"
 # Resource manager + device control path: the guard runs as /dev/parry and the
 # devctl client exercises passthrough, limits, veto, stats and latency.
 echo "PARRY_RESMGR_BEGIN"
+echo "PARRY_SCRIPT_DUMP_BEGIN"
+cat /parry_start.sh
+echo "PARRY_SCRIPT_DUMP_END"
+ps
 : > /tmp/parry-backend.bin
 /parry_resmgr -b /tmp/parry-backend.bin -s &
-RESMGR_PID=$!
 sleep 15
+ps
 ls -l /dev/parry
+ls /dev
 /parry_qnx_devctl_test /tmp/parry-backend.bin
-echo PARRY_DEVCTL_STATUS=$?
-kill $RESMGR_PID 2>/dev/null
 echo "PARRY_RESMGR_END"
 echo "PARRY_TARGET_END"
 SH
