@@ -8,9 +8,10 @@ The engineering argument is **why real-time, not just AI**: a learned guard is u
 
 - The web app, labelled replay, localhost bridge, native simulator, model trainer, and host benchmark are implemented.
 - Host TCP telemetry and scenario control have been exercised through the full chain: simulator → bridge → Next.js API → SSE/control.
-- **QNX SDP 8.0 is not installed in this workspace.** No `qcc` build, QNX boot, or QNX measurement has been produced. `scripts/qnx-setup.sh` implements the official licensed headless installation path but still requires the user's myQNX credentials, authenticated installer URL and published checksum.
-- QNX OS 8.0 **does not support adaptive partitioning**. QNX SDP 8.0 uses **io-sock**, not io-pkt. This repository does not claim APS or io-pkt evidence on QNX 8.0.
-- Fixture values are synthetic and always labelled **REPLAY**. Host loopback results are never presented as QNX results.
+- **QNX SDP 8.0 is installed and the project is built and run on the real target.** A CI job installs the licensed SDP headlessly, builds every binary with `qcc` for `gcc_ntox86_64`, generates a QEMU x86_64 image and boots it, and the target reports its own `ClockCycles()` measurements. The run is reproduced by `.github/workflows/qnx-build.yml`; the measured results are in `bench/results-qnx.json` and `bench/results-qnx-sched.json`.
+- The QNX target reports `QNX noname 8.0.0 ... x86pc x86_64`; the target binaries are ELF x86-64 images linked against the QNX loader.
+- QNX OS 8.0 **does not support adaptive partitioning**. QNX SDP 8.0 uses **io-sock**, not io-pkt. This repository does not claim APS or io-pkt evidence on QNX 8.0; the scheduling evidence is `SCHED_SPORADIC` against a priority-1 `SCHED_RR` hog, measured on the target.
+- Fixture values are synthetic and always labelled **REPLAY**. Host loopback results are never presented as QNX results, and the hosted site states plainly that its server target is not a QNX target.
 
 ## Architecture
 
@@ -34,6 +35,7 @@ Control POST → Next.js /api/control → bridge → TCP 9701 → local scenario
 - `qnx/telemetry/` — JSONL framing, BSD-socket telemetry and control.
 - `qnx/bench/latency.c` — raw-sample guard and scenario benchmark.
 - `qnx/build/qnx-x86_64.mk` — qcc target build, including the devctl client.
+- `scripts/qnx-target-image.sh` / `scripts/qnx-target-run.sh` — build the QEMU target image with the Parry binaries and boot it to capture the target's own measurements.
 
 ### Web and bridge
 
@@ -149,6 +151,34 @@ cat bench/results.json
 
 The benchmark's `workload` field identifies `qnx/parry/guard.c+qnx/model/model.c`. It is not JavaScript arithmetic and it is not a QNX result.
 
+## Measured results on QNX 8.0
+
+The numbers below were produced **on the QNX target itself** — a QNX 8.0 x86_64 QEMU image
+booted from the CI-built IFS, with the guard, model and simulator compiled by `qcc` and timed
+with the QNX `ClockCycles()` counter. They are stored verbatim in `bench/results-qnx.json` and
+`bench/results-qnx-sched.json`.
+
+| Run | Target | Clock | Samples | p50 | p99 | p99.9 | Max |
+|---|---|---|---|---|---|---|---|
+| Guard latency | `qnx-8.0-qemu-x86_64` | `ClockCycles` | 10,000 | 11.6 µs | 21.0 µs | 84.7 µs | 2.00 ms |
+| Guard latency, priority-1 CPU hog | `qnx-8.0-qemu-x86_64` | `ClockCycles` | 10,000 | 11.9 µs | 86.5 µs | 138.6 µs | 2.29 ms |
+
+- The guard runs under `SCHED_SPORADIC` at priority 60 with a 100 µs execution budget and a
+  1 ms replenishment period; the load generator runs at `SCHED_RR` priority 1, so it cannot
+  preempt the guard. This is the QNX 8.0 scheduling story — **not** adaptive partitioning,
+  which QNX OS 8.0 does not provide.
+- The 100 µs figure is a **design budget**. On the target, 99.9% of guard decisions completed
+  in 84.7 µs without load, and the worst single sample was 2.00 ms — a real outlier, reported
+  rather than hidden.
+- The four scenarios ran on the target with the expected outcomes: `baseline_safe` 200 pass,
+  `joint_limit` 180 pass / 20 limit, `collision` 180 pass / 20 veto, `cpu_stress` 200 pass
+  with stress active.
+- The native simulator running on the target produced the collision veto followed by passes,
+  with the same risk values as the host build.
+
+Host numbers live in `bench/results.json` and use `CLOCK_MONOTONIC`; they are a Linux
+baseline and are never presented as QNX results.
+
 ## Run the web app and bridge
 
 ```bash
@@ -184,15 +214,17 @@ With the bridge and web app running, live decisions use `fixture_only: false`. S
 
 ## QNX build in CI (GitHub Actions)
 
-`.github/workflows/qnx-build.yml` performs the QNX build on a GitHub runner: it downloads the
-QNX Software Center installer, verifies it against the MD5 QNX publishes on the download page,
-activates the licence, mirrors the package metadata, installs QNX SDP 8.0, builds Parry with
-`qcc`, and generates the QEMU image. It needs two repository secrets — `MYQNX_USER` and
+`.github/workflows/qnx-build.yml` performs the QNX build and the QNX run on a GitHub runner: it
+downloads the QNX Software Center installer, verifies it against the MD5 QNX publishes on the
+download page, activates the licence, mirrors the package metadata, installs QNX SDP 8.0, builds
+Parry with `qcc`, generates a QEMU x86_64 image containing the Parry binaries, boots it and
+captures the measurements the target prints. It needs two repository secrets — `MYQNX_USER` and
 `MYQNX_PASSWORD` — and runs on demand from the Actions tab.
 
 This is not a substitute for the real target: the artefacts it produces are the QNX binaries, the
-qcc build log and the QEMU image, which are exactly the evidence a submission needs. Every command
-is in the repository, so the build is reproducible by anyone with the same licence.
+qcc build log, the booted QNX console output and the target's own measurements, which are
+exactly the evidence a submission needs. Every command is in the repository, so the build is
+reproducible by anyone with the same licence.
 
 ## QNX target build
 

@@ -209,8 +209,37 @@ static int configure_sporadic(void)
 
 static void usage(const char *program)
 {
-    fprintf(stderr, "usage: %s --backend /dev/actuator [--partition parry_guard] [--sporadic]\n",
-            program);
+    fprintf(stderr,
+            "usage: %s --backend /dev/actuator [--partition parry_guard] [--sporadic]\n"
+            "       %s -b /dev/actuator [-p parry_guard] [-s]\n",
+            program, program);
+}
+
+/* QNX's getopt handles short options only, so the long options are matched here.
+ * Both forms are accepted: --backend PATH | -b PATH, --partition NAME | -p NAME,
+ * --sporadic | -s. */
+static int parse_options(int argc, char **argv, const char **backend,
+                         const char **partition, int *sporadic)
+{
+    int index = 1;
+    while (index < argc) {
+        const char *argument = argv[index];
+        if (strcmp(argument, "--backend") == 0 || strcmp(argument, "-b") == 0) {
+            if (index + 1 >= argc) return -1;
+            *backend = argv[++index];
+        } else if (strcmp(argument, "--partition") == 0 || strcmp(argument, "-p") == 0) {
+            if (index + 1 >= argc) return -1;
+            *partition = argv[++index];
+        } else if (strcmp(argument, "--sporadic") == 0 || strcmp(argument, "-s") == 0) {
+            *sporadic = 1;
+        } else if (strcmp(argument, "--help") == 0 || strcmp(argument, "-h") == 0) {
+            return 1;
+        } else {
+            return -1;
+        }
+        ++index;
+    }
+    return 0;
 }
 
 int main(int argc, char **argv)
@@ -225,13 +254,11 @@ int main(int argc, char **argv)
     resmgr_io_funcs_t io_funcs;
     iofunc_attr_t attr;
     parry_guard_config config;
-    int option;
+    int parsed = parse_options(argc, argv, &backend, &partition, &sporadic);
 
-    while ((option = getopt(argc, argv, "b:p:s")) != -1) {
-        if (option == 'b') backend = optarg;
-        else if (option == 'p') partition = optarg;
-        else if (option == 's') sporadic = 1;
-        else { usage(argv[0]); return EXIT_FAILURE; }
+    if (parsed != 0) {
+        usage(argv[0]);
+        return parsed > 0 ? EXIT_SUCCESS : EXIT_FAILURE;
     }
     if (backend == NULL) { usage(argv[0]); return EXIT_FAILURE; }
     memset(&device, 0, sizeof(device));
