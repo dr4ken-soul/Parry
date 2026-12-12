@@ -36,6 +36,19 @@ if command -v brctl >/dev/null 2>&1; then
   sudo ip addr add 172.31.1.1/24 dev br0 >/dev/null 2>&1 || true
 fi
 
+# QEMU attaches to the host bridge through qemu-bridge-helper, which has to be setuid
+# root. Without it the emulator refuses to start with "not setuid".
+HELPER="$(ls /usr/lib/qemu/qemu-bridge-helper 2>/dev/null || true)"
+if [ -n "$HELPER" ]; then
+  sudo chmod u+s "$HELPER" && echo "bridge helper: setuid ok"
+fi
+if [ ! -f /etc/qemu/bridge.conf ]; then
+  echo 'allow br0' | sudo tee /etc/qemu/bridge.conf >/dev/null 2>&1 || true
+else
+  grep -q '^allow br0$' /etc/qemu/bridge.conf || \
+    echo 'allow br0' | sudo tee -a /etc/qemu/bridge.conf >/dev/null 2>&1 || true
+fi
+
 echo "== booting with mkqnximage --run =="
 sudo -E timeout "$TIMEOUT" "$MKQNximage" --run 2>&1 | tee "$WORK/console.log"
 echo "mkqnximage --run exit: ${PIPESTATUS[0]}"
