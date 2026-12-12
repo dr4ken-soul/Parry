@@ -306,7 +306,9 @@ A5/A6 are original Blender outputs authored for this project. A7 is a derived so
 
 ## Submission notes
 
-- Intended category: **Low-level Software**.
+- Intended category: **Robotics & Medical** — "real-time applications where timing, safety, or
+  reliability is critical" — which is what Parry is; see `SUBMISSION.md` for the rationale and
+  the form text.
 - Required codelab: [`codelab/README.md`](codelab/README.md), titled **Build a device-class safety guard on QNX 8.0**.
 - Demo plan: [`DEMO.md`](DEMO.md). The final public MP4 and YouTube URL are deliberately deferred until after the build is complete; the recorder script and verification steps are ready.
 - Before submission, install QNX SDP 8.0 and capture a real qcc build, QNX boot, devctl run, target telemetry and latency artifact, or label those items pending.

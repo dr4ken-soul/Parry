@@ -16,8 +16,8 @@
   mobile to 360px. **[D]**
 - **Out of scope:** accounts, analytics, hardware demo (Raspberry Pi 5 optional later),
   photography (stock), video backgrounds.
-- **Event:** QNX Global Hackathon. Deadline 2026-12-15 14:00 EST. Category: Low-level
-  Software. **[D]**
+- **Event:** QNX Global Hackathon. Deadline 2026-12-15 14:00 EST. Category: **Robotics &
+  Medical** (changed 2026-12-12 after review of the official rules — see `SUBMISSION.md`). **[D]**
 
 ### Decided inputs that shape this spec
 

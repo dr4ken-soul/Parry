@@ -162,7 +162,14 @@ user-supplied repo file at its canonical name; none is presented as product proo
 
 ## 5. Submission plan (winning strategy — execute all)
 
-1. **Category:** Low-level Software (decided). Repo README carries an "Evidence of QNX use"
+1. **Category:** **Robotics & Medical** (re-decided 2026-12-12 after review of the official
+   rules). The earlier choice was Low-level Software, whose description names the QNX Driver
+   Development Kit; Parry is built with the SDP 8.0 toolchain on the standard resource-manager
+   framework, so that wording did not match the build, while Robotics & Medical — "real-time
+   applications where timing, safety, or reliability is critical" — describes Parry exactly.
+   Judging criteria are identical across categories, and the Best Codelab/Tutorial and Best
+   Use of QNX-Specific Technologies prizes are category-independent. The paste-ready form text
+   for both options is in [`SUBMISSION.md`](SUBMISSION.md). Repo README carries an "Evidence of QNX use"
    section naming: resmgr framework (`resmgr_attach`), `iofunc`/`devctl` command path,
    microkernel message passing, sporadic/priority scheduling, `ClockCycles()`, `slog2`, io-sock
    BSD sockets, QEMU x86_64, qcc. QNX OS 8.0 does not support adaptive partitioning, so
@@ -188,7 +195,8 @@ user-supplied repo file at its canonical name; none is presented as product proo
    under 3 minutes, public repo, MIT licence, codelab linked, public live demo target
    deployed so judges can run LIVE scenario/stress controls from the hosted site — either the
    built-in server target or `demo/Dockerfile` labelled `host-simulator` — with no fabricated
-   claims.
+   claims. The paste-ready form text, the category rationale and the two bonus-prize entries
+   are in [`SUBMISSION.md`](SUBMISSION.md).
 
 ## 6. Blockers to disclose rather than paper over
 

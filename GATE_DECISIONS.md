@@ -9,7 +9,7 @@
 
 - **Project:** Parry (renamed from the working title "Reflex Layer" per the naming convention: one word, abstract-to-meaning).
 - **Event:** QNX Global Hackathon (qnx.devpost.com). Submission deadline **2026-12-15 14:00 EST / 20:00 GMT+1**.
-- **Category (approved): Low-level Software.**
+- **Category (approved, re-decided 2026-12-12): Robotics & Medical.** See `SUBMISSION.md`.
 - **Files read:** 18/18 attached files, every file to its final line. The Terse documents are format examples only; none of their identity or behaviour carries over.
 - **Missing from the bundle: `SOURCE_AUDIT_LEDGER.md`** (named as instructed; tools verified independently at install).
 - **"Step 3D specification-output requirements":** not present in any attached file; reported, not invented. The spec satisfies the brief's stated output requirements + `FRONTEND_SPEC_TEMPLATE.md` §6–§7.
@@ -114,7 +114,7 @@ silently: anything not explicitly approved is marked **proposed**.
 |---|---|---|
 | Stack | Next.js + TS + Tailwind; Node 20+ bridge; QNX SDP 8.0 + QEMU; Python offline training; Blender + R3F for 3D | proposed — **BUILT AND VERIFIED 2026-12-12** (every component installed and exercised) |
 | Footer | **F1 giant wordmark + pointer-tracked light sheen + facts plate + honesty line + legal** (researched 2026 pattern) | approved |
-| Submission category | Low-level Software | approved |
+| Submission category | **Robotics & Medical** — "real-time applications where timing, safety, or reliability is critical" — which is what Parry is. The earlier choice was Low-level Software, whose description names the QNX Driver Development Kit; Parry is built with the SDP 8.0 toolchain on the standard resource-manager framework, so the category wording did not match the build | **changed 2026-12-12 after review of the official rules** — judging criteria are identical across categories, and the two bonus prizes are category-independent. Rationale and the alternate Low-level Software paragraph are in `SUBMISSION.md` |
 | Codelab | Mandatory deliverable | approved rule |
 | Submission evidence | Name exact QNX APIs; "why real-time, not just AI" framing | approved rule |
 | Hosted demo target | The deployed app may run the guard itself so any visitor can drive scenarios: compiled native `parry_sim` when the platform can execute it, otherwise a TypeScript port proven identical to the native C guard. The active engine is always named and is never presented as QNX | approved — **BUILT AND VERIFIED 2026-12-11** (`lib/native-guard.ts`, `tests/guard-parity.test.ts`, `scripts/browser-server-target.mjs`) |
