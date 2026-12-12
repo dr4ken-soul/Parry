@@ -264,7 +264,7 @@ int main(int argc, char **argv)
     }
     if (backend == NULL) { usage(argv[0]); return EXIT_FAILURE; }
     memset(&device, 0, sizeof(device));
-    device.backend_fd = open(backend, O_WRONLY);
+    device.backend_fd = open(backend, O_WRONLY | O_CREAT, 0644);
     if (device.backend_fd < 0) { perror(backend); return EXIT_FAILURE; }
     parry_guard_config_init(&config);
     if (parry_guard_init(&device.guard, &config) != 0 || configure_log() != 0) {
