@@ -51,7 +51,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 
 1. Create/deploy the free myQNX licence, supply the four installer inputs in ignored `.env`, and run `npm run qnx:setup`; or install QNX SDP 8.0 manually. Supply an x86_64 QEMU image.
 2. Build with `make -C qnx qnx`, boot QNX, run the codelab's devctl and byte-capture checks, capture target telemetry, and run `parry_sched_stress` on the target.
-3. Replace the pending QNX benchmark entry with measured target results.
+3. The QNX benchmark entries are now measured target results (`bench/results-qnx.json`, `bench/results-qnx-sched.json`), published on `/benchmarks`.
 4. Resolve the APS contradiction explicitly: either obtain an approved QNX 7.1 APS target or remove that acceptance claim for QNX 8.0. The repository now states the limitation and makes no APS claim.
 5. Record the final demo video (`npm run demo:record`, then `npm run demo:encode`), upload it to YouTube, and add the public URL to the submission.
 

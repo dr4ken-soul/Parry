@@ -21,4 +21,4 @@ Raw WebM and per-run directories are ignored by Git; the finished MP4 is ignored
 
 - Under three minutes.
 - Public YouTube upload after the final build.
-- No invented QNX measurements: QNX target figures stay pending until a real SDP/QEMU run exists.
+- No invented measurements: the QNX figures shown are from a real SDP build and QEMU target run, and the host figures are from a real host run. The two are never mixed.

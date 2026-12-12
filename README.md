@@ -278,7 +278,7 @@ No QNX target result is implied by this list. Run `make -C qnx qnx` and the code
 
 | Mechanism | Source / status |
 | --- | --- |
-| Resource manager | `resmgr_attach()` in `qnx/parry/resmgr.c`; target build pending qcc |
+| Resource manager | `resmgr_attach()` in `qnx/parry/resmgr.c`; built with qcc and verified on the QNX target |
 | I/O and devctl | `iofunc_func_init()`, `io_write`, `PARRY_DEVCTL_GUARD`, `PARRY_DEVCTL_GET_STATS` |
 | Message passing | QNX resmgr dispatch path; no invented hand-written MsgSend/MsgReceive claim |
 | Timing | `ClockCycles()` on QNX; `clock_gettime(CLOCK_MONOTONIC)` on Linux |
