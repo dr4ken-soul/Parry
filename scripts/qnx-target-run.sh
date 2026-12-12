@@ -14,18 +14,22 @@ TIMEOUT="${QNX_TARGET_TIMEOUT:-420}"
 
 cd "$WORK" || exit 1
 
-echo "== image options =="
-mkqnximage --options 2>&1 | head -40 || true
-
-echo "== generated build files =="
-find output/build -maxdepth 2 -type f 2>/dev/null | head -30 || true
+echo "== mkqnximage qemu options =="
+cat output/build/qemu_options 2>/dev/null || echo "(no qemu_options file)"
 
 echo "== Parry files placed in the image =="
 grep -a -n 'parry' output/inc/_ifs_files.inc 2>/dev/null | head -20 || true
-grep -a -n 'parry' output/build/ifs.build 2>/dev/null | head -20 || true
+
+# mkqnximage --run expects a host bridge for the guest network. Parry's measurements do
+# not need networking, but the bridge has to exist for the launcher to start.
+if command -v brctl >/dev/null 2>&1; then
+  sudo brctl addbr br0 >/dev/null 2>&1 || true
+  sudo ip link set br0 up >/dev/null 2>&1 || true
+  sudo ip addr add 172.31.1.1/24 dev br0 >/dev/null 2>&1 || true
+fi
 
 echo "== booting with mkqnximage --run =="
-timeout "$TIMEOUT" mkqnximage --run 2>&1 | tee "$WORK/console.log"
+sudo -E timeout "$TIMEOUT" mkqnximage --run 2>&1 | tee "$WORK/console.log"
 echo "mkqnximage --run exit: ${PIPESTATUS[0]}"
 
 if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
@@ -33,11 +37,12 @@ if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
   IMAGE="$(find output -maxdepth 2 -type f -name 'disk-*' | head -1)"
   echo "image=$IMAGE"
   if [ -n "$IMAGE" ]; then
-    timeout "$TIMEOUT" qemu-system-x86_64 \
-      -machine q35 -accel tcg -m 2048 -smp 2 \
+    # Reuse the emulator options that mkqnximage generated, then attach the console.
+    mapfile -t QOPTS < <(grep -a '^-' output/build/qemu_options 2>/dev/null || true)
+    echo "qemu_opts=${QOPTS[*]:-<none>}"
+    timeout "$TIMEOUT" qemu-system-x86_64 "${QOPTS[@]}" \
       -display none -serial stdio -monitor none \
-      -net none \
-      -drive file="$IMAGE",format=vmdk,if=ide \
+      -drive file="$IMAGE",format=vmdk \
       2>&1 | tee -a "$WORK/console.log"
   fi
 fi
