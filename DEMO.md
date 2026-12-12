@@ -1,8 +1,11 @@
 # Parry demo recording
 
-The submitted demo video will be recorded properly after the build is final. The current repository deliberately does **not** contain a pre-made MP4.
+The demo video is **recorded** against the final build: 94.5 seconds, 1920×1080, 3.2 MB.
+It drives the production Next.js build through the real Node bridge to the native simulator, so
+every decision, verdict and latency figure in the video comes from a real run. The finished MP4
+is kept out of Git on purpose (see `.gitignore`) and is uploaded to YouTube for the submission.
 
-## How to record when the build is final
+## How to re-record
 
 The recorder script is retained and reproducible:
 
@@ -12,6 +15,8 @@ ffmpeg -y -i artifacts/parry-demo.webm -an -c:v libx264 -preset medium \
   -crf 23 -pix_fmt yuv420p -movflags +faststart artifacts/parry-demo.mp4
 ffprobe -v error -show_entries format=duration,size -of json artifacts/parry-demo.mp4
 ```
+
+Recorded output of the final build: `duration 94.48`, `size 3,239,916` bytes.
 
 It drives the production Next.js build through the real Node bridge to the native simulator: live landing, 3D pipeline, live console, collision scenario with automatic veto evidence, scenario stop, stress request controls, benchmarks, docs and footer.
 
