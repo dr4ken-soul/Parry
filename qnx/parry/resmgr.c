@@ -191,7 +191,7 @@ static int configure_sporadic(void)
     parameters.sched_ss_repl_period.tv_nsec = 1000000;
     result = pthread_setschedparam(pthread_self(), SCHED_SPORADIC, &parameters);
     if (result == 0) {
-        fprintf(stderr, "parry_resmgr: scheduling=SCHED_SPORADIC priority=%d low=%d budget=100ms period=1000ms\n",
+        fprintf(stderr, "parry_resmgr: scheduling=SCHED_SPORADIC priority=%d low=%d budget=100us period=1000us\n",
                 (int)parameters.sched_priority, (int)parameters.sched_ss_low_priority);
         return 0;
     }

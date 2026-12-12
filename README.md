@@ -160,21 +160,25 @@ with the QNX `ClockCycles()` counter. They are stored verbatim in `bench/results
 
 | Run | Target | Clock | Samples | p50 | p99 | p99.9 | Max |
 |---|---|---|---|---|---|---|---|
-| Guard latency | `qnx-8.0-qemu-x86_64` | `ClockCycles` | 10,000 | 11.6 µs | 21.0 µs | 84.7 µs | 2.00 ms |
-| Guard latency, priority-1 CPU hog | `qnx-8.0-qemu-x86_64` | `ClockCycles` | 10,000 | 11.9 µs | 86.5 µs | 138.6 µs | 2.29 ms |
+| Guard latency | `qnx-8.0-qemu-x86_64` | `ClockCycles` | 10,000 | 9.8 µs | 17.2 µs | 66.1 µs | 1.53 ms |
+| Guard latency, priority-1 CPU hog | `qnx-8.0-qemu-x86_64` | `ClockCycles` | 10,000 | 9.3 µs | 37.2 µs | 89.3 µs | 1.50 ms |
 
 - The guard runs under `SCHED_SPORADIC` at priority 60 with a 100 µs execution budget and a
   1 ms replenishment period; the load generator runs at `SCHED_RR` priority 1, so it cannot
   preempt the guard. This is the QNX 8.0 scheduling story — **not** adaptive partitioning,
   which QNX OS 8.0 does not provide.
 - The 100 µs figure is a **design budget**. On the target, 99.9% of guard decisions completed
-  in 84.7 µs without load, and the worst single sample was 2.00 ms — a real outlier, reported
+  in 66.1 µs without load, and the worst single sample was 1.53 ms — a real outlier, reported
   rather than hidden.
 - The four scenarios ran on the target with the expected outcomes: `baseline_safe` 200 pass,
   `joint_limit` 180 pass / 20 limit, `collision` 180 pass / 20 veto, `cpu_stress` 200 pass
   with stress active.
 - The native simulator running on the target produced the collision veto followed by passes,
   with the same risk values as the host build.
+- The device path works on the target: the resource manager attaches `/dev/parry` (a QNX
+  character device), applies `SCHED_SPORADIC` at priority 60, and the devctl client reports
+  `raw passthrough, safe pass, exact limit, veto, stats: PASS`. The raw target console is
+  committed at `artifacts/qnx-target-console.log`.
 
 Host numbers live in `bench/results.json` and use `CLOCK_MONOTONIC`; they are a Linux
 baseline and are never presented as QNX results.

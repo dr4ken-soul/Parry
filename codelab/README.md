@@ -318,12 +318,14 @@ bash scripts/qnx-target-run.sh
 The booted target reports `QNX noname 8.0.0 ... x86pc x86_64` and its own `ClockCycles()`
 measurements, which are stored in `bench/results-qnx.json` and `bench/results-qnx-sched.json`:
 
-- guard latency over 10,000 samples: p50 11.6 µs, p99 21.0 µs, p99.9 84.7 µs, max 2.00 ms;
+- guard latency over 10,000 samples: p50 9.8 µs, p99 17.2 µs, p99.9 66.1 µs, max 1.53 ms;
 - the same guard under `SCHED_SPORADIC` priority 60 against an `SCHED_RR` priority-1 hog:
-  p50 11.9 µs, p99 86.5 µs, p99.9 138.6 µs, max 2.29 ms;
+  p50 9.3 µs, p99 37.2 µs, p99.9 89.3 µs, max 1.50 ms;
 - all four scenarios produced the expected verdicts on the target;
-- the devctl client exercises `/dev/parry` on the target: raw passthrough, safe pass, exact
-  limit, veto with no forwarded bytes, and the statistics counters.
+- the devctl client exercises `/dev/parry` on the target and reports
+  `raw passthrough, safe pass, exact limit, veto, stats: PASS` — the raw passthrough bytes,
+  the exact clamp, the veto that forwards nothing, and the statistics counters;
+- the raw console output of that target run is committed at `artifacts/qnx-target-console.log`.
 
 Two defects only the real toolchain could reveal are fixed in this repository: the target
 build used `-std=c11`, which hides QNX's POSIX and extension declarations, and the
