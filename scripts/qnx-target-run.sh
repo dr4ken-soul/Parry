@@ -23,7 +23,16 @@ find local output -maxdepth 2 -type d 2>/dev/null | head -20 || true
 find local -maxdepth 3 -type f 2>/dev/null | head -25 || true
 
 echo "== mkqnximage qemu options =="
+ls -l output/build/qemu_options 2>/dev/null || true
 cat output/build/qemu_options 2>/dev/null || echo "(no qemu_options file)"
+
+echo "== bridge configuration =="
+sudo cat /etc/qemu/bridge.conf 2>/dev/null || echo "(no bridge.conf)"
+ip link show br0 2>/dev/null || echo "(no br0)"
+
+echo "== qemu command template inside mkqnximage =="
+grep -rn "qemu-system" "$SDP/host/common/mkqnximage" 2>/dev/null | head -25 || true
+grep -rn "qemu-system" "$SDP/host/common/bin/mkqnximage" 2>/dev/null | head -10 || true
 
 echo "== Parry files placed in the image =="
 grep -a -n 'parry' output/inc/_ifs_files.inc 2>/dev/null | head -20 || true
