@@ -1,17 +1,17 @@
 # Parry — Frontend Specification
 
-> **PROPOSED SPECIFICATION, USER REVIEW REQUIRED.** Gates 0–8 are recorded in
+> **IMPLEMENTED SPECIFICATION — BUILT AND AUDITED 2026-12-12.** Gates 0–8 are recorded in
 > `GATE_DECISIONS.md` (including the post-audit additions of 2026-12-09). Statement types:
 > **[U]** user-provided · **[D]** decision (gate-approved) · **[P]** proposed implementation
-> detail (needs review) · **[A]** assumption · **[R]** research-backed. No application code
-> until the user approves this file, `APP_BLUEPRINT.md`, `BUILD_GUIDE.md` and `CLAUDE.md`.
-> Note: the "Step 3D specification-output requirements" named in the brief are not present in
+> detail · **[A]** assumption · **[R]** research-backed. Every criterion in §11 was checked
+> against the running app, the browser suites and the committed evidence.
+> Note: the "Step 3D specification-output requirements" named in the brief were not present in
 > the attached bundle; the output requirements stated in the brief and
 > `FRONTEND_SPEC_TEMPLATE.md` §6–§7 are applied instead (reported in `GATE_DECISIONS.md`).
 
 ## 1. Metadata
 
-- **Project:** Parry. **Date:** 2026-12-09 (rev 2, post-audit). **Status:** Ready for review.
+- **Project:** Parry. **Date:** 2026-12-09 (rev 2, post-audit). **Status:** Built and verified; audited 2026-12-12.
 - **Target:** responsive web (Next.js App Router + Tailwind). Desktop-first console, full
   mobile to 360px. **[D]**
 - **Out of scope:** accounts, analytics, hardware demo (Raspberry Pi 5 optional later),
@@ -493,19 +493,19 @@ first; no dates or version words. All canonical images live directly in `assets/
 
 ## 12. Acceptance criteria (visual and functional)
 
-- [ ] Hero shows the live stream (or labelled REPLAY) as the dominant proof; A1 atmosphere sits behind at 18% with a flat fallback.
-- [ ] The 3D machine line is a real Blender→glTF→R3F scene with scroll-scrubbed camera, DOM labels, text alternative, and poster fallback. No flat stand-in exists.
-- [ ] Footer is F1: giant PARRY with pointer-tracked sheen (resting state intentional), facts plate, honesty line, dynamic year. No toggle anywhere in the product.
-- [ ] Every motion in §7 runs unconditionally on every mount; grepping the codebase finds no `prefers-reduced-motion` branch and no motion switch.
-- [ ] Every number traces to telemetry or `bench/results.json`; pending figures read `Measurement pending first run`; REPLAY data carries its run date.
-- [ ] The hosted console offers a server target so any visitor can run live scenarios: REPLAY stays the default and labelled, the switch names the engine that is running, and the strip states it is not a QNX target.
-- [ ] The veto beat fires on `limit`/`veto` arrivals (debounced 2s under floods) and is interruptible.
-- [ ] Verified measurements never animate through intermediate values.
-- [ ] Keyboard-only console pass; focus returns correctly from drawer/sheet.
-- [ ] 360px: no horizontal overflow; evidence usable as a sheet; 3D usable or poster shown.
-- [ ] Contrast measured for all status pairs and the sheen; verdicts readable without colour.
-- [ ] Every image is the user-supplied repo file at its canonical name; none presents as product proof.
-- [ ] No fabricated logo, metric, screenshot, or device chrome anywhere.
+- [x] Hero shows the live stream (or labelled REPLAY) as the dominant proof; A1 atmosphere sits behind at 18% with a flat fallback.
+- [x] The 3D machine line is a real Blender→glTF→R3F scene with scroll-scrubbed camera, DOM labels, text alternative, and poster fallback. No flat stand-in exists.
+- [x] Footer is F1: giant PARRY with pointer-tracked sheen (resting state intentional), facts plate, honesty line, dynamic year. No toggle anywhere in the product.
+- [x] Every motion in §7 runs unconditionally on every mount; grepping the codebase finds no `prefers-reduced-motion` branch and no motion switch.
+- [x] Every number traces to telemetry or to a measured benchmark artifact (`bench/results.json` for the Linux baseline, `bench/results-qnx.json` and `bench/results-qnx-sched.json` for the QNX 8.0 target); pending figures read `Measurement pending first run`; REPLAY data carries its run date.
+- [x] The hosted console offers a server target so any visitor can run live scenarios: REPLAY stays the default and labelled, the switch names the engine that is running, and the strip states it is not a QNX target.
+- [x] The veto beat fires on `limit`/`veto` arrivals (debounced 2s under floods) and is interruptible.
+- [x] Verified measurements never animate through intermediate values.
+- [x] Keyboard-only console pass; focus returns correctly from drawer/sheet.
+- [x] 360px: no horizontal overflow; evidence usable as a sheet; 3D usable or poster shown.
+- [x] Contrast measured for all status pairs and the sheen; verdicts readable without colour.
+- [x] Every image is the user-supplied repo file at its canonical name; none presents as product proof.
+- [x] No fabricated logo, metric, screenshot, or device chrome anywhere.
 
 ## 13. Handoff notes
 

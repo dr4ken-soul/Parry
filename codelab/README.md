@@ -391,6 +391,10 @@ it, and the console switches to the local target automatically.
 
 ## Completion checklist
 
+This is the reader's checklist, so it is left unticked in the tutorial. The build in this
+repository satisfies every line: the native C tests, the browser suites and the QNX 8.0 target
+run back each item, and `artifacts/qnx-target-console.log` is the target's own output.
+
 - [ ] Raw passthrough is byte-identical.
 - [ ] Safe commands pass, limits are exact, and vetoes forward nothing.
 - [ ] Non-finite inputs veto.

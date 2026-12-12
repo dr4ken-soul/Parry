@@ -1,8 +1,10 @@
 # Parry — Build and verification guide
 
-> **PROPOSED FINAL HANDOFF. USER REVIEW REQUIRED.** No app code, dependency installation,
-> deployment, or submission until the user approves `FRONTEND_SPEC.md`, `APP_BLUEPRINT.md`,
-> `CLAUDE.md` and this guide. This is a plan, not a log. Nothing below has been built.
+> **BUILT AND VERIFIED 2026-12-12.** This file is now the build and verification record, not
+> a plan. The application, the native C target, the QNX 8.0 build and target run, the hosted
+> deployment and the documentation are all built and evidenced in this repository; see §5 and
+> `AUDIT.md` for what is verified and what still needs the account owner (the demo video and
+> the submission form).
 
 ## 0. Complete implementation rule
 
@@ -74,8 +76,8 @@ outstanding except the two permitted steps.
    Decision policy: pass / limit (clamp) / veto with reason codes `joint_limit`, `velocity`,
    `collision`, `workspace`, `payload`.
 4. **Sim and scenarios.** 3-DOF arm plant + scripted controller on QEMU as QNX processes.
-   Scenarios: `baseline_safe`, `joint_limit`, `collision`, `cpu_stress` (aps hog).
-5. **Telemetry + bridge.** Target publishes newline-delimited JSON over TCP (io-pkt sockets);
+   Scenarios: `baseline_safe`, `joint_limit`, `collision`, `cpu_stress` (priority-1 CPU hog).
+5. **Telemetry + bridge.** Target publishes newline-delimited JSON over TCP (io-sock sockets);
    QEMU `hostfwd` to host; Node bridge relays to SSE `/api/stream` and forwards control POSTs
    to the target's control port.
 6. **Console.** Shell + live stream + gate band + evidence drawer + latency panel + partition
@@ -190,7 +192,8 @@ user-supplied repo file at its canonical name; none is presented as product proo
 
 ## 6. Blockers to disclose rather than paper over
 
-- Logo file absent at build time → typeset wordmark + logged gap.
+- Logo file absent at build time → typeset wordmark + logged gap. **Resolved:** `parry-logo.png`
+  and `parry-favicon.png` ship in `assets/` and are used by the app.
 - Any measured figure that cannot be produced → label "measurement pending", never invent.
 - QEMU timing noise that invalidates a measurement → report and fix the harness, never round
   into a claim.

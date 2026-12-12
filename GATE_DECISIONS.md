@@ -36,9 +36,9 @@ silently: anything not explicitly approved is marked **proposed**.
 
 | Decision | Value | Status |
 |---|---|---|
-| Primary audience | Hackathon judges first; robotics safety engineers second | proposed |
-| Primary task | Watch a dangerous command stopped in real time; trust the numbers | proposed |
-| Success | Judge verifies QNX evidence and believes every measured claim | proposed |
+| Primary audience | Hackathon judges first; robotics safety engineers second | proposed — **BUILT 2026-12-12** (judges-first landing, console, evidence drawer) |
+| Primary task | Watch a dangerous command stopped in real time; trust the numbers | proposed — **BUILT 2026-12-12** (veto beat, live feed, measured evidence) |
+| Success | Judge verifies QNX evidence and believes every measured claim | proposed — **ACHIEVED 2026-12-12** (QNX 8.0 target measurements published with source and clock) |
 | Data truth | No invented metrics; measured or labelled only | approved rule |
 
 ## Gate 2 — Platform and product grammar
@@ -46,9 +46,9 @@ silently: anything not explicitly approved is marked **proposed**.
 | Decision | Value | Status |
 |---|---|---|
 | Platform | Responsive web (Next.js + Tailwind), desktop-first, to 360px | approved (scope) |
-| Native side | QNX 8.0 C/C++ on QEMU x86_64 | proposed |
-| Telemetry | QNX → TCP (hostfwd) → bridge → SSE | proposed |
-| Charts | Hand-authored SVG | proposed |
+| Native side | QNX 8.0 C/C++ on QEMU x86_64 | proposed — **BUILT AND VERIFIED 2026-12-12** (qcc build, booted target, `/dev/parry` devctl PASS) |
+| Telemetry | QNX → TCP (hostfwd) → bridge → SSE | proposed — **BUILT 2026-12-12** (host chain exercised; hosted target uses its own SSE route) |
+| Charts | Hand-authored SVG | proposed — **BUILT 2026-12-12** (latency histogram and percentile bars are hand-authored SVG) |
 | 3D stack | **Blender (authoring) → glTF → three + @react-three/fiber (runtime)** | approved |
 
 ## Gate 3 — Information architecture, copy, naming
@@ -59,15 +59,15 @@ silently: anything not explicitly approved is marked **proposed**.
 | Naming | Parry; `/dev/parry` | approved |
 | Navigation | **Slim top bar; scrollable link strip on narrow screens; no hamburger** | approved |
 | Voice / impact framing | Plain engineering; "why real-time, not just AI" | approved rule |
-| Interface copy (H1 etc.) | Written per copy rules in the spec | proposed (open for edits) |
+| Interface copy (H1 etc.) | Written per copy rules in the spec | proposed — **BUILT 2026-12-12** (copy live in the app) |
 
 ## Gate 4 — Interaction and UX contracts
 
 | Decision | Value | Status |
 |---|---|---|
-| Console flow | connect → stream → inspect → scenario → stress | proposed |
-| States | offline / connecting / live / replay / empty / error | proposed |
-| Keyboard | ↑↓ feed, Enter opens evidence, Esc closes | proposed |
+| Console flow | connect → stream → inspect → scenario → stress | proposed — **BUILT 2026-12-12** (verified by the browser suites) |
+| States | offline / connecting / live / replay / empty / error | proposed — **BUILT 2026-12-12** (all states implemented and exercised) |
+| Keyboard | ↑↓ feed, Enter opens evidence, Esc closes | proposed — **BUILT 2026-12-12** (keyboard pass verified in the browser suite) |
 | Fixtures | REPLAY always labelled | approved rule |
 | Signature | Veto beat | approved |
 | Row → drawer | Shared expansion (320ms) desktop; sheet mobile | approved (cinematic) |
@@ -112,7 +112,7 @@ silently: anything not explicitly approved is marked **proposed**.
 
 | Decision | Value | Status |
 |---|---|---|
-| Stack | Next.js + TS + Tailwind; Node 20+ bridge; QNX SDP 8.0 + QEMU; Python offline training; Blender + R3F for 3D | proposed (verified at install) |
+| Stack | Next.js + TS + Tailwind; Node 20+ bridge; QNX SDP 8.0 + QEMU; Python offline training; Blender + R3F for 3D | proposed — **BUILT AND VERIFIED 2026-12-12** (every component installed and exercised) |
 | Footer | **F1 giant wordmark + pointer-tracked light sheen + facts plate + honesty line + legal** (researched 2026 pattern) | approved |
 | Submission category | Low-level Software | approved |
 | Codelab | Mandatory deliverable | approved rule |
@@ -120,7 +120,7 @@ silently: anything not explicitly approved is marked **proposed**.
 | Hosted demo target | The deployed app may run the guard itself so any visitor can drive scenarios: compiled native `parry_sim` when the platform can execute it, otherwise a TypeScript port proven identical to the native C guard. The active engine is always named and is never presented as QNX | approved — **BUILT AND VERIFIED 2026-12-11** (`lib/native-guard.ts`, `tests/guard-parity.test.ts`, `scripts/browser-server-target.mjs`) |
 | Demo target engine selection | Chosen by an execution probe, never by file presence | approved rule |
 | QNX 8.0 scheduling claim | QNX OS 8.0 does not support adaptive partitioning; the target uses sporadic/priority scheduling and the repository says so plainly | approved — no APS claim anywhere |
-| QNX build in CI | A GitHub Actions workflow installs the licensed SDP, verifies the published installer checksum, builds with `qcc` and generates the QEMU image | approved — reproducible build evidence |
+| QNX build in CI | A GitHub Actions workflow installs the licensed SDP, verifies the published installer checksum, builds with `qcc`, generates the QEMU image, boots it and captures the target measurements | approved — **BUILT AND VERIFIED 2026-12-12** (`.github/workflows/qnx-build.yml`) |
 
 ## Guidance applied (principles, recipes, patterns — and why)
 
@@ -138,7 +138,10 @@ silently: anything not explicitly approved is marked **proposed**.
    1254×1254 RGBA — header, footer) and `parry-favicon.png` (white guard glyph on dark chip,
    1254×1254 — favicon; user supplied a dedicated favicon, so no derived variant needed) in
    the GitHub repo. Both verified. Favicon downscale variants at build (no design change).
-2. **`bench/results.json`** — first harness run; every figure read from it or labelled pending.
+2. **Benchmark artifacts** — **RESOLVED 2026-12-12**: three measured runs are committed —
+   `bench/results.json` (Linux baseline, `CLOCK_MONOTONIC`), `bench/results-qnx.json` and
+   `bench/results-qnx-sched.json` (QNX 8.0 target, `ClockCycles`). Every published figure is
+   read from one of them; nothing is invented.
 3. **Step 3D document** — attach if it exists, for reconciliation.
 4. **Imagery** — **A1–A4 SUPPLIED and VERIFIED 2026-12-09** at
    https://github.com/dr4ken-soul/Parry/tree/main/assets (canonical names per FRONTEND_SPEC

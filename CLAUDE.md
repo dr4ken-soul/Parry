@@ -1,9 +1,9 @@
 # CLAUDE.md — Parry
 
-> **HOLD: USER REVIEW.** This is a proposed handoff. Do not write application code, install
-> dependencies, deploy, or call the product complete until the user approves
-> `FRONTEND_SPEC.md`, `APP_BLUEPRINT.md`, `BUILD_GUIDE.md` and this file.
-> Approved planning decisions are not build authorisation.
+> **APPROVED AND BUILT (2026-12-12).** The build below is implemented and verified, including a
+> real QNX 8.0 target build and run. The rules in this file still govern any further change:
+> edits to this file need the user's explicit approval, every published number must be measured
+> or labelled, and nothing may be presented as QNX evidence unless it came from the QNX target.
 
 ## What Parry is
 
@@ -11,8 +11,9 @@ Parry is a transparent AI motion-safety guard for QNX 8.0. It is a resource mana
 the message path between a robot controller and its actuators at `/dev/parry`. Every command
 passes one last gate: a small learned forward-dynamics model predicts the physical outcome, and
 the guard passes the command, reshapes it (clamp/limit), or vetoes it. The added latency is
-measured on every command and kept inside a 100µs design budget; adaptive partitioning and
-sporadic/priority scheduling guarantee the safety path can never starve the control loop.
+measured on every command and kept inside a 100µs design budget; QNX 8.0's sporadic/priority
+scheduling keeps the safety path from starving the control loop (QNX OS 8.0 does not provide
+adaptive partitioning, so none is claimed).
 
 Built for the QNX Global Hackathon (qnx.devpost.com), deadline 2026-12-15 14:00 EST.
 Category: **Low-level Software**.

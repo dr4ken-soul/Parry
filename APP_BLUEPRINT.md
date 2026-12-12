@@ -1,15 +1,17 @@
 # Parry — Application Blueprint
 
-> **PROPOSED SPECIFICATION, USER REVIEW REQUIRED.** Companion to `FRONTEND_SPEC.md`. Decisions
-> and their status live in `GATE_DECISIONS.md`. No application code until the user approves this
-> file, `FRONTEND_SPEC.md`, `BUILD_GUIDE.md` and `CLAUDE.md`.
+> **IMPLEMENTED SPECIFICATION — BUILT AND AUDITED 2026-12-12.** Companion to
+> `FRONTEND_SPEC.md`; decisions and their status live in `GATE_DECISIONS.md`. Every criterion in
+> §10 has been checked against the running build, the QNX 8.0 target and the committed evidence.
+> The only items still open are the demo video and the submission form, both of which need the
+> account owner's action.
 
 ## 1. Blueprint status and source of truth
 
 - **Project:** Parry (transparent AI motion-safety guard for QNX 8.0). **Date:** 2026-12-09.
-  **Status:** Draft for review.
-- **Repository:** new project at `/home/user/parry/` (workspace root for the build). No existing
-  code, tokens, or components to preserve.
+  **Status:** Built, verified on the QNX 8.0 target, audited 2026-12-12.
+- **Repository:** `https://github.com/dr4ken-soul/Parry` (public). Built from scratch; no
+  pre-existing code, tokens, or components to preserve.
 - **Approved gates:** 0–8 decisions recorded in `GATE_DECISIONS.md`. Statement types:
   **[U]** user-provided · **[D]** decision (gate-approved) · **[P]** proposed · **[A]** assumption.
 
@@ -300,17 +302,17 @@ nothing is taken on trust from the catalog).
 
 ## 13. Acceptance criteria
 
-- [ ] Passthrough is byte-identical; every decision carries reason + measured latency.
-- [ ] The feed shows live telemetry or clearly labelled REPLAY; nothing in between. The hosted deployment also offers a **server target**: the same Parry guard runs on the server so any visitor can drive scenarios, with the target explicitly labelled `host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`. It is never presented as QNX.
-- [ ] Every figure on the site traces to telemetry or `bench/results.json`; pending figures are labelled.
+- [x] Passthrough is byte-identical; every decision carries reason + measured latency.
+- [x] The feed shows live telemetry or clearly labelled REPLAY; nothing in between. The hosted deployment also offers a **server target**: the same Parry guard runs on the server so any visitor can drive scenarios, with the target explicitly labelled `host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`. It is never presented as QNX.
+- [x] Every figure on the site traces to telemetry or to a measured benchmark artifact (`bench/results.json`, `bench/results-qnx.json`, `bench/results-qnx-sched.json`); pending figures are labelled.
 - [x] Stress scenario keeps guard timing within its guard budget while a hog runs (QNX 8.0: sporadic/priority scheduling; QNX 8.0 has no adaptive partitioning, so no APS claim is made). Measured on the QNX target: p99 86.5 µs against a priority-1 `SCHED_RR` hog.
-- [ ] The 3D machine line is real (Blender→glTF→R3F) with reversible scroll scrub, DOM labels, text alternative, and poster fallback; no flat stand-in exists in the repo.
-- [ ] Motion runs unconditionally everywhere; the repo contains no `prefers-reduced-motion` branch and no motion toggle.
-- [ ] Footer is F1 (giant wordmark + sheen + facts plate + honesty line + dynamic year); every image is the user-supplied repo file, none presented as product proof.
-- [ ] All four routes deep-link and refresh; keyboard-only console pass works.
-- [ ] 360px: no horizontal overflow; evidence usable as a sheet.
-- [ ] The §7 motion map runs in full on every mount; no disable path exists anywhere.
-- [ ] `FRONTEND_SPEC.md` and this blueprint agree on routes, schemas, states, tokens, breakpoints.
+- [x] The 3D machine line is real (Blender→glTF→R3F) with reversible scroll scrub, DOM labels, text alternative, and poster fallback; no flat stand-in exists in the repo.
+- [x] Motion runs unconditionally everywhere; the repo contains no `prefers-reduced-motion` branch and no motion toggle.
+- [x] Footer is F1 (giant wordmark + sheen + facts plate + honesty line + dynamic year); every image is the user-supplied repo file, none presented as product proof.
+- [x] All four routes deep-link and refresh; keyboard-only console pass works.
+- [x] 360px: no horizontal overflow; evidence usable as a sheet.
+- [x] The §7 motion map runs in full on every mount; no disable path exists anywhere.
+- [x] `FRONTEND_SPEC.md` and this blueprint agree on routes, schemas, states, tokens, breakpoints.
 
 ## 14. Open questions and handoff
 
