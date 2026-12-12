@@ -64,11 +64,16 @@ echo "PARRY_SIM_END"
 # devctl client exercises passthrough, limits, veto, stats and latency.
 echo "PARRY_RESMGR_BEGIN"
 : > /tmp/parry-backend.bin
-/parry_resmgr --backend /tmp/parry-backend.bin --sporadic &
+/parry_resmgr --backend /tmp/parry-backend.bin --sporadic > /tmp/parry-resmgr.log 2>&1 &
 RESMGR_PID=$!
-sleep 3
+sleep 12
+echo "PARRY_RESMGR_LOG_BEGIN"
+cat /tmp/parry-resmgr.log 2>/dev/null
+echo "PARRY_RESMGR_LOG_END"
+ls -l /dev/parry 2>&1 | head -2
 /parry_qnx_devctl_test /tmp/parry-backend.bin
-echo "PARRY_DEVCTL_EXIT=$?"
+DEVCTL_EXIT=$?
+echo "PARRY_DEVCTL_EXIT=$DEVCTL_EXIT"
 kill $RESMGR_PID 2>/dev/null
 echo "PARRY_RESMGR_END"
 echo "PARRY_TARGET_END"

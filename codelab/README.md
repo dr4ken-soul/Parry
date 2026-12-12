@@ -301,7 +301,35 @@ The host artifact says `host-best-effort`; it is not a QNX timing guarantee. Use
 
 If your project strictly requires APS evidence, use an earlier QNX OS version that supports APS and rewrite the target test for that version. That is a scope decision, not a workaround this codelab can silently make.
 
-## 12. Verify the complete host/web gate
+## 12. Build and run on the QNX target
+
+The repository builds and runs on QNX 8.0 itself. `.github/workflows/qnx-build.yml` installs
+the licensed SDP headlessly, compiles Parry with `qcc` for `gcc_ntox86_64`, packs the binaries
+into a QEMU x86_64 image, boots it and captures what the target prints:
+
+```bash
+# Locally, with SDP 8.0 installed and licensed
+. "$QNX_SDP_ROOT/qnxsdp-env.sh"
+make -C qnx qnx
+bash scripts/qnx-target-image.sh
+bash scripts/qnx-target-run.sh
+```
+
+The booted target reports `QNX noname 8.0.0 ... x86pc x86_64` and its own `ClockCycles()`
+measurements, which are stored in `bench/results-qnx.json` and `bench/results-qnx-sched.json`:
+
+- guard latency over 10,000 samples: p50 11.6 µs, p99 21.0 µs, p99.9 84.7 µs, max 2.00 ms;
+- the same guard under `SCHED_SPORADIC` priority 60 against an `SCHED_RR` priority-1 hog:
+  p50 11.9 µs, p99 86.5 µs, p99.9 138.6 µs, max 2.29 ms;
+- all four scenarios produced the expected verdicts on the target;
+- the devctl client exercises `/dev/parry` on the target: raw passthrough, safe pass, exact
+  limit, veto with no forwarded bytes, and the statistics counters.
+
+Two defects only the real toolchain could reveal are fixed in this repository: the target
+build used `-std=c11`, which hides QNX's POSIX and extension declarations, and the
+resource-manager handlers used a pre-8.0 `iofunc_ocb_t` signature.
+
+## 13. Verify the complete host/web gate
 
 From the repository root:
 
@@ -334,7 +362,7 @@ npm run scene:audit
 python3 scripts/build_social.py
 ```
 
-## 13. Run it publicly (server target)
+## 14. Run it publicly (server target)
 
 The deployed site can run the guard itself so that any visitor — including a judge who has
 installed nothing — can run scenarios and the CPU-stress control:
