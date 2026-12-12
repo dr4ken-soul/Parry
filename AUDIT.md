@@ -29,7 +29,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - **Benchmark transparency — PASS.** The host and QNX artifacts each identify workload, clock, design budget and scenario counts. `/benchmarks` refuses to invent figures for any target that has not been measured.
 - **Docs and codelab — PASS.** `codelab/README.md` has the required title and target workflow. `/docs` exposes build/run, API, integration, benchmark and codelab content.
 - **MIT licence — PASS.** `LICENSE` is present.
-- **Demo under three minutes — RECORDED.** The final build was recorded end to end: 94.5 seconds, 1920×1080, 3.2 MB, driven through the real bridge and native simulator. The MP4 is deliberately kept out of Git; only the public YouTube URL is still outstanding.
+- **Demo under three minutes — DEFERRED to the project owner.** The build is final and the recorder script is committed and reproducible; the final MP4 and public YouTube URL are produced by the owner after the build, as planned.
 - **Production build — PASS.** Next.js typecheck and optimized production build succeed for all four pages and three API routes.
 - **Secret hygiene — PASS.** `.env` and credential patterns are ignored; `.env.example` remains trackable. No secret values are printed or committed intentionally.
 
@@ -53,7 +53,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 2. Build with `make -C qnx qnx`, boot QNX, run the codelab's devctl and byte-capture checks, capture target telemetry, and run `parry_sched_stress` on the target.
 3. The QNX benchmark entries are now measured target results (`bench/results-qnx.json`, `bench/results-qnx-sched.json`), published on `/benchmarks`.
 4. Resolve the APS contradiction explicitly: either obtain an approved QNX 7.1 APS target or remove that acceptance claim for QNX 8.0. The repository now states the limitation and makes no APS claim.
-5. **Video recorded** (`npm run demo:record`, then `npm run demo:encode`, 94.5 s). Upload it to
-   YouTube and add the public URL to the submission.
+5. Record the final demo video (`npm run demo:record`, then `npm run demo:encode`), upload it to
+   YouTube, and add the public URL to the submission.
 
 The web and host-native deliverables are implemented and verified. The repository must not be described as QNX-target verified until items 1–3 are actually run.
