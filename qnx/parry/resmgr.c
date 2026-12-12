@@ -235,7 +235,9 @@ static int parse_options(int argc, char **argv, const char **backend,
         } else if (strcmp(argument, "--help") == 0 || strcmp(argument, "-h") == 0) {
             return 1;
         } else {
-            return -1;
+            /* Unknown arguments are ignored: the QNX startup script may pass its own
+             * arguments to the script that launches the resource manager. */
+            fprintf(stderr, "parry_resmgr: ignoring unknown argument '%s'\n", argument);
         }
         ++index;
     }

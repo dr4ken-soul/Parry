@@ -22,6 +22,56 @@ describe('host benchmark statistics', () => {
   });
 });
 
+describe('published QNX target measurements', () => {
+  const host = JSON.parse(readFileSync(join(process.cwd(), 'bench', 'results.json'), 'utf8'));
+  const qnx = JSON.parse(readFileSync(join(process.cwd(), 'bench', 'results-qnx.json'), 'utf8'));
+  const stress = JSON.parse(readFileSync(join(process.cwd(), 'bench', 'results-qnx-sched.json'), 'utf8'));
+
+  it('is an actual QNX run measured with ClockCycles, not a host result', () => {
+    expect(qnx.target).toBe('qnx-8.0-qemu-x86_64');
+    expect(qnx.source).toBe('actual-qnx-run');
+    expect(qnx.latency_clock).toBe('ClockCycles');
+    expect(qnx.workload).toBe(host.workload);
+    expect(qnx.samples).toBe(10_000);
+    expect(host.latency_clock).not.toBe('ClockCycles');
+  });
+
+  it('keeps percentiles ordered and inside the sample budget', () => {
+    for (const run of [qnx, stress]) {
+      expect(run.p50_ns).toBeGreaterThan(0);
+      expect(run.p99_ns).toBeGreaterThanOrEqual(run.p50_ns);
+      expect(run.p999_ns).toBeGreaterThanOrEqual(run.p99_ns);
+      expect(run.max_ns).toBeGreaterThanOrEqual(run.p999_ns);
+    }
+    expect(qnx.budget_ns).toBe(100_000);
+  });
+
+  it('produces the same verdicts on the QNX target as on the host', () => {
+    // The latency percentiles differ between the two targets by definition; the guard's
+    // decisions must not.
+    const verdicts = (run: { scenarios: Record<string, Record<string, unknown>> }, scenario: string) => ({
+      samples: run.scenarios[scenario].samples,
+      pass: run.scenarios[scenario].pass,
+      limit: run.scenarios[scenario].limit,
+      veto: run.scenarios[scenario].veto,
+      stress_active: run.scenarios[scenario].stress_active,
+    });
+    for (const scenario of ['baseline_safe', 'joint_limit', 'collision', 'cpu_stress']) {
+      expect(verdicts(qnx, scenario)).toEqual(verdicts(host, scenario));
+    }
+  });
+
+  it('labels the scheduling strategy honestly for QNX 8.0', () => {
+    expect(stress.source).toBe('actual-qnx-sched-stress-run');
+    expect(stress.target).toBe('qnx-8.0-qemu-x86_64');
+    expect(stress.strategy).toBe('priority-scheduling-not-aps');
+    expect(stress.guard_policy).toBe('SCHED_SPORADIC');
+    expect(stress.hog_policy).toBe('SCHED_RR');
+    expect(stress.guard_priority).toBeGreaterThan(stress.hog_priority);
+    expect(stress.latency_clock).toBe('ClockCycles');
+  });
+});
+
 describe('actual host benchmark runs', () => {
   it('times real work, excludes warmup, and writes only an actual linux-baseline result', () => {
     let calls = 0;
