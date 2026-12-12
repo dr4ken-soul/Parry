@@ -105,6 +105,8 @@ jobs:
       - name: Boot the QNX target and capture measurements
         id: target-run
         continue-on-error: true
+        env:
+          QNX_TARGET_TIMEOUT: 300
         run: |
           chmod +x scripts/qnx-target-run.sh
           bash scripts/qnx-target-run.sh

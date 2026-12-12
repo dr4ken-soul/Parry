@@ -51,15 +51,18 @@ HELPER="$(ls /usr/lib/qemu/qemu-bridge-helper 2>/dev/null || true)"
 if [ -n "$HELPER" ]; then
   sudo chmod u+s "$HELPER" && echo "bridge helper: setuid ok"
 fi
-if [ ! -f /etc/qemu/bridge.conf ]; then
-  echo 'allow br0' | sudo tee /etc/qemu/bridge.conf >/dev/null 2>&1 || true
-else
-  grep -q '^allow br0$' /etc/qemu/bridge.conf || \
-    echo 'allow br0' | sudo tee -a /etc/qemu/bridge.conf >/dev/null 2>&1 || true
+sudo mkdir -p /etc/qemu
+if ! grep -q '^allow br0$' /etc/qemu/bridge.conf 2>/dev/null; then
+  echo 'allow br0' | sudo tee -a /etc/qemu/bridge.conf >/dev/null 2>&1 || true
 fi
+echo 'bridge.conf:'
+sudo cat /etc/qemu/bridge.conf 2>/dev/null || echo '(none)'
+sudo brctl addbr br0 2>&1 | head -2 || true
+sudo ip link set br0 up 2>&1 | head -2 || true
+echo "== runimage launcher (first 80 lines) =="
+sed -n "1,80p" "$SDP/host/common/mkqnximage/qemu/runimage" 2>/dev/null || echo "(no runimage)"
 
-echo "== booting with mkqnximage --run =="
-sudo -E timeout "$TIMEOUT" "$MKQNximage" --run 2>&1 | tee "$WORK/console.log"
+echo "== booting with mkqnximage --run =="sudo -E timeout "$TIMEOUT" "$MKQNximage" --run 2>&1 | tee "$WORK/console.log"
 echo "mkqnximage --run exit: ${PIPESTATUS[0]}"
 
 if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
@@ -77,7 +80,11 @@ if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
   fi
 fi
 
-echo "== captured console =="
-grep -a -E 'PARRY_TARGET_START|PARRY_LATENCY|PARRY_SCHED|PARRY_TARGET_END|decision|veto|pass|latency' \
+if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
+  echo "== trying the mkqnximage runimage launcher directly =="
+  ( cd "$WORK" && timeout "$TIMEOUT" bash "$SDP/host/common/mkqnximage/qemu/runimage" 2>&1 ) | tee -a "$WORK/console.log"
+fi
+
+echo "== captured console =="grep -a -E 'PARRY_TARGET_START|PARRY_LATENCY|PARRY_SCHED|PARRY_TARGET_END|decision|veto|pass|latency' \
   "$WORK/console.log" | head -60 || true
 echo "PARRY_TARGET_RUN_DONE"
