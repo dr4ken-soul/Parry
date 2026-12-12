@@ -49,6 +49,7 @@ cp "$BIN/parry_latency" "$BIN/parry_sched_stress" "$BIN/parry_sim" \
 cat > "$WORK/parry_start.sh" <<'SH'
 #!/bin/sh
 echo "PARRY_TARGET_START"
+uname -a
 /parry_latency --output /tmp/parry-latency.json
 echo "PARRY_LATENCY_BEGIN"
 cat /tmp/parry-latency.json
@@ -58,6 +59,17 @@ echo "PARRY_SCHED_BEGIN"
 cat /tmp/parry-sched.json
 echo "PARRY_SCHED_END"
 /parry_sim --scenario collision --steps 3
+echo "PARRY_SIM_END"
+# Resource manager + device control path: the guard runs as /dev/parry and the
+# devctl client exercises passthrough, limits, veto, stats and latency.
+echo "PARRY_RESMGR_BEGIN"
+/parry_resmgr --backend /dev/zero --sporadic &
+RESMGR_PID=$!
+sleep 2
+/parry_qnx_devctl_test
+echo "PARRY_DEVCTL_EXIT=$?"
+kill $RESMGR_PID 2>/dev/null
+echo "PARRY_RESMGR_END"
 echo "PARRY_TARGET_END"
 SH
 chmod +x "$WORK/parry_start.sh"
