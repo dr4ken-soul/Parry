@@ -14,6 +14,14 @@ TIMEOUT="${QNX_TARGET_TIMEOUT:-420}"
 
 cd "$WORK" || exit 1
 
+# sudo resets PATH, so the tool path is resolved before privileges are dropped.
+MKQNximage="$(command -v mkqnximage)"
+echo "mkqnximage=$MKQNximage"
+
+echo "== local and output trees =="
+find local output -maxdepth 2 -type d 2>/dev/null | head -20 || true
+find local -maxdepth 3 -type f 2>/dev/null | head -25 || true
+
 echo "== mkqnximage qemu options =="
 cat output/build/qemu_options 2>/dev/null || echo "(no qemu_options file)"
 
@@ -29,7 +37,7 @@ if command -v brctl >/dev/null 2>&1; then
 fi
 
 echo "== booting with mkqnximage --run =="
-sudo -E timeout "$TIMEOUT" mkqnximage --run 2>&1 | tee "$WORK/console.log"
+sudo -E timeout "$TIMEOUT" "$MKQNximage" --run 2>&1 | tee "$WORK/console.log"
 echo "mkqnximage --run exit: ${PIPESTATUS[0]}"
 
 if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
@@ -42,7 +50,7 @@ if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
     echo "qemu_opts=${QOPTS[*]:-<none>}"
     timeout "$TIMEOUT" qemu-system-x86_64 "${QOPTS[@]}" \
       -display none -serial stdio -monitor none \
-      -drive file="$IMAGE",format=vmdk \
+      -drive file="$IMAGE",format=vmdk,if=ide \
       2>&1 | tee -a "$WORK/console.log"
   fi
 fi
