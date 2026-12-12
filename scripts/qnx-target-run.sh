@@ -59,9 +59,16 @@ echo 'bridge.conf:'
 sudo cat /etc/qemu/bridge.conf 2>/dev/null || echo '(none)'
 sudo brctl addbr br0 2>&1 | head -2 || true
 sudo ip link set br0 up 2>&1 | head -2 || true
-echo "== runimage launcher (first 80 lines) =="
-sed -n "1,80p" "$SDP/host/common/mkqnximage/qemu/runimage" 2>/dev/null || echo "(no runimage)"
+echo "== runimage launcher (lines 80-200) =="
+sed -n "80,200p" "$SDP/host/common/mkqnximage/qemu/runimage" 2>/dev/null || echo "(no runimage)"
 
+echo "== check-net (first 60 lines) =="
+sed -n "1,60p" "$SDP/host/common/mkqnximage/qemu/check-net" 2>/dev/null || echo "(no check-net)"
+
+echo "== host interfaces =="
+ls /sys/class/net 2>/dev/null || true
+sudo brctl addbr br0 2>&1 | head -3 || true
+ls /sys/class/net 2>/dev/null || true
 echo "== booting with mkqnximage --run =="sudo -E timeout "$TIMEOUT" "$MKQNximage" --run 2>&1 | tee "$WORK/console.log"
 echo "mkqnximage --run exit: ${PIPESTATUS[0]}"
 
@@ -82,7 +89,7 @@ fi
 
 if ! grep -aq 'PARRY_TARGET_START' "$WORK/console.log" 2>/dev/null; then
   echo "== trying the mkqnximage runimage launcher directly =="
-  ( cd "$WORK" && timeout "$TIMEOUT" bash "$SDP/host/common/mkqnximage/qemu/runimage" 2>&1 ) | tee -a "$WORK/console.log"
+  ( cd "$WORK" && HOST_UNAME=Darwin timeout "$TIMEOUT" bash "$SDP/host/common/mkqnximage/qemu/runimage" 2>&1 ) | tee -a "$WORK/console.log"
 fi
 
 echo "== captured console =="grep -a -E 'PARRY_TARGET_START|PARRY_LATENCY|PARRY_SCHED|PARRY_TARGET_END|decision|veto|pass|latency' \
