@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "01-stock-trade",
+    "transition_events": 15,
+    "dense_sample_references": 75,
+    "unique_dense_frames": 75,
+    "transition_sheets": 4
+  },
+  {
+    "slug": "02-pos-agent",
+    "transition_events": 27,
+    "dense_sample_references": 135,
+    "unique_dense_frames": 135,
+    "transition_sheets": 7
+  },
+  {
+    "slug": "03-steady",
+    "transition_events": 43,
+    "dense_sample_references": 215,
+    "unique_dense_frames": 214,
+    "transition_sheets": 11
+  },
+  {
+    "slug": "04-exploit",
+    "transition_events": 19,
+    "dense_sample_references": 95,
+    "unique_dense_frames": 95,
+    "transition_sheets": 5
+  },
+  {
+    "slug": "05-ripcord",
+    "transition_events": 39,
+    "dense_sample_references": 195,
+    "unique_dense_frames": 194,
+    "transition_sheets": 10
+  },
+  {
+    "slug": "06-plinth",
+    "transition_events": 27,
+    "dense_sample_references": 135,
+    "unique_dense_frames": 134,
+    "transition_sheets": 7
+  }
+]

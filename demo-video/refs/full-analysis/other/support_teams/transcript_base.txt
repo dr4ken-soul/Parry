@@ -1,0 +1,38 @@
+[0000.460 --> 0003.740] Support teams solve the same problems again and again.
+[0003.740 --> 0007.060] A customer finds a fix, the ticket closes,
+[0007.060 --> 0009.460] and the next customer starts from zero.
+[0009.460 --> 0011.460] What if support could remember?
+[0011.460 --> 0017.280] This is Maros, a support platform
+[0017.280 --> 0020.280] where confirmed resolutions can become shared memory
+[0020.280 --> 0023.280] while every customer's private context stays separate.
+[0023.280 --> 0031.190] Alice's CSV import fails with HTTP 422.
+[0031.190 --> 0034.220] Maros knows the file type and size are allowed
+[0034.220 --> 0036.220] so it asks for the actual error.
+[0036.220 --> 0040.220] The culprit, semi-colons instead of commas.
+[0040.220 --> 0042.220] Alice re-exports the file.
+[0042.220 --> 0044.800] It works.
+[0044.800 --> 0047.800] Now Maros proposes a fixed card,
+[0047.800 --> 0051.800] the symptom, the cause, and the verified resolution.
+[0051.800 --> 0053.800] Nothing is published automatically.
+[0053.800 --> 0055.800] A staff member reviews the fix
+[0055.800 --> 0057.800] and decides what the team should remember.
+[0057.800 --> 0065.990] The approved fix is stored in shared memory on Walrus.
+[0065.990 --> 0067.990] Here is the actual memory entry.
+[0067.990 --> 0071.990] It's blob reference and an auditable revision history.
+[0071.990 --> 0082.330] Later, Bob runs into HTTP 422.
+[0082.330 --> 0084.330] He asks whether it's happened before
+[0084.330 --> 0087.330] without mentioning semi-colons or commas.
+[0087.330 --> 0089.330] Maros recalls the approved fix
+[0089.330 --> 0091.330] and explains exactly what worked.
+[0091.330 --> 0093.330] The answer shows its sources,
+[0093.330 --> 0096.330] shared support memory, and product knowledge.
+[0096.330 --> 0102.820] Now, take the memory away.
+[0102.820 --> 0105.820] The same question produces generic troubleshooting.
+[0105.820 --> 0108.820] With memory, Maros knows the proven fix.
+[0108.820 --> 0112.820] Without it, the model has no historical resolution to draw from.
+[0112.820 --> 0114.820] That's the difference.
+[0114.820 --> 0122.420] Bob gets the answer.
+[0122.420 --> 0124.420] Alice's private details stay private.
+[0124.420 --> 0127.420] One solution becomes useful to everyone.
+[0127.420 --> 0129.420] Maros, solve it once.
+[0129.420 --> 0131.420] Remember it for everyone.

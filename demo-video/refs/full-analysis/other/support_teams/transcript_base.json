@@ -1,0 +1,314 @@
+{
+  "slug": "support_teams",
+  "language": "en",
+  "language_probability": 0.9996598958969116,
+  "duration": 135.04725,
+  "duration_after_vad": 105.344,
+  "model": "faster-whisper-base-int8",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.46,
+      "end": 3.74,
+      "text": " Support teams solve the same problems again and again.",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 2,
+      "start": 3.74,
+      "end": 7.06,
+      "text": " A customer finds a fix, the ticket closes,",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 3,
+      "start": 7.06,
+      "end": 9.46,
+      "text": " and the next customer starts from zero.",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 4,
+      "start": 9.46,
+      "end": 11.46,
+      "text": " What if support could remember?",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 5,
+      "start": 11.46,
+      "end": 17.28,
+      "text": " This is Maros, a support platform",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 6,
+      "start": 17.28,
+      "end": 20.28,
+      "text": " where confirmed resolutions can become shared memory",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 7,
+      "start": 20.28,
+      "end": 23.28,
+      "text": " while every customer's private context stays separate.",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 8,
+      "start": 23.28,
+      "end": 31.19,
+      "text": " Alice's CSV import fails with HTTP 422.",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 9,
+      "start": 31.19,
+      "end": 34.22,
+      "text": " Maros knows the file type and size are allowed",
+      "avg_logprob": -0.2014048586086351,
+      "no_speech_prob": 0.021580198779702187
+    },
+    {
+      "id": 10,
+      "start": 34.22,
+      "end": 36.22,
+      "text": " so it asks for the actual error.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 11,
+      "start": 36.22,
+      "end": 40.22,
+      "text": " The culprit, semi-colons instead of commas.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 12,
+      "start": 40.22,
+      "end": 42.22,
+      "text": " Alice re-exports the file.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 13,
+      "start": 42.22,
+      "end": 44.8,
+      "text": " It works.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 14,
+      "start": 44.8,
+      "end": 47.8,
+      "text": " Now Maros proposes a fixed card,",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 15,
+      "start": 47.8,
+      "end": 51.8,
+      "text": " the symptom, the cause, and the verified resolution.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 16,
+      "start": 51.8,
+      "end": 53.8,
+      "text": " Nothing is published automatically.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 17,
+      "start": 53.8,
+      "end": 55.8,
+      "text": " A staff member reviews the fix",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 18,
+      "start": 55.8,
+      "end": 57.8,
+      "text": " and decides what the team should remember.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 19,
+      "start": 57.8,
+      "end": 65.99,
+      "text": " The approved fix is stored in shared memory on Walrus.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 20,
+      "start": 65.99,
+      "end": 67.99,
+      "text": " Here is the actual memory entry.",
+      "avg_logprob": -0.10375646574307332,
+      "no_speech_prob": 0.0007433627033606172
+    },
+    {
+      "id": 21,
+      "start": 67.99,
+      "end": 71.99,
+      "text": " It's blob reference and an auditable revision history.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 22,
+      "start": 71.99,
+      "end": 82.33,
+      "text": " Later, Bob runs into HTTP 422.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 23,
+      "start": 82.33,
+      "end": 84.33,
+      "text": " He asks whether it's happened before",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 24,
+      "start": 84.33,
+      "end": 87.33,
+      "text": " without mentioning semi-colons or commas.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 25,
+      "start": 87.33,
+      "end": 89.33,
+      "text": " Maros recalls the approved fix",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 26,
+      "start": 89.33,
+      "end": 91.33,
+      "text": " and explains exactly what worked.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 27,
+      "start": 91.33,
+      "end": 93.33,
+      "text": " The answer shows its sources,",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 28,
+      "start": 93.33,
+      "end": 96.33,
+      "text": " shared support memory, and product knowledge.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 29,
+      "start": 96.33,
+      "end": 102.82,
+      "text": " Now, take the memory away.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 30,
+      "start": 102.82,
+      "end": 105.82,
+      "text": " The same question produces generic troubleshooting.",
+      "avg_logprob": -0.062448863345797696,
+      "no_speech_prob": 0.0016161894891411066
+    },
+    {
+      "id": 31,
+      "start": 105.82,
+      "end": 108.82,
+      "text": " With memory, Maros knows the proven fix.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 32,
+      "start": 108.82,
+      "end": 112.82,
+      "text": " Without it, the model has no historical resolution to draw from.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 33,
+      "start": 112.82,
+      "end": 114.82,
+      "text": " That's the difference.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 34,
+      "start": 114.82,
+      "end": 122.42,
+      "text": " Bob gets the answer.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 35,
+      "start": 122.42,
+      "end": 124.42,
+      "text": " Alice's private details stay private.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 36,
+      "start": 124.42,
+      "end": 127.42,
+      "text": " One solution becomes useful to everyone.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 37,
+      "start": 127.42,
+      "end": 129.42,
+      "text": " Maros, solve it once.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    },
+    {
+      "id": 38,
+      "start": 129.42,
+      "end": 131.42,
+      "text": " Remember it for everyone.",
+      "avg_logprob": -0.04866835906317359,
+      "no_speech_prob": 0.0012286747805774212
+    }
+  ]
+}

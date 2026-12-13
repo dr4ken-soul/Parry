@@ -1,0 +1,27 @@
+[0004.340 --> 0010.340] This is Ebron, a cash officer for businesses that hold USDC.
+[0010.340 --> 0016.440] Companies that pay contractors and AI agents in USDC keep weeks of payroll sitting idle,
+[0016.440 --> 0018.440] and it earns nothing.
+[0018.440 --> 0022.280] Park it in a vault, and you'd better get it back before payday.
+[0022.280 --> 0023.680] Models make mistakes.
+[0023.680 --> 0036.630] In testing, serve counted our payroll twice, Ebron caught it, and nothing moved.
+[0036.630 --> 0041.990] I enter my balance, my payouts, and my cash rules in plain English.
+[0041.990 --> 0046.630] Payroll on the first and 15th, agent top-ups every day.
+[0046.630 --> 0051.590] Then two hard limits that code enforces whatever the rules say.
+[0051.590 --> 0060.650] Then I ask for a plan.
+[0060.650 --> 0066.430] Serve reasoning from open-served draftsit using Kronos and multi-path with a shadow agent
+[0066.430 --> 0068.290] reviewing the draft.
+[0068.290 --> 0071.210] Every reason quotes the rule it followed.
+[0071.210 --> 0076.550] Then Ebron's own code runs eight checks, eight of eight passed.
+[0076.550 --> 0090.820] The withdrawal is time to land a day before payroll.
+[0090.820 --> 0093.060] Here's why the checks exist.
+[0093.060 --> 0095.660] This is a real plan served gave us.
+[0095.660 --> 0102.000] It kept payroll ready and also scheduled a withdrawal for it, funded twice, rejected,
+[0102.000 --> 0112.660] and nothing can be signed.
+[0112.660 --> 0117.460] IXS builds the real transactions for its live main net vault.
+[0117.460 --> 0122.360] Ebron checks the contract, and that the approval is exactly the deposit, and each withdrawal
+[0122.360 --> 0124.400] gets a calendar reminder.
+[0124.400 --> 0129.840] On this public demo, signing is locked, so no one's real money moves by accident.
+[0129.840 --> 0141.000] In your own setup, you sign it from your wallet.
+[0141.000 --> 0146.160] Ebron keeps 15% of the yield, and nothing when there's no yield.
+[0146.160 --> 0151.890] Serve plans, code checks, IXS builds, you sign.
+[0151.890 --> 0154.390] Ebron, cash that comes back on time.

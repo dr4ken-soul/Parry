@@ -1,0 +1,60 @@
+[Script Info]
+Title: Parry demo evidence furniture
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Step,IBM Plex Mono,22,&H00BBB2A7,&H000000FF,&H00100D0A,&H00100D0A,0,0,0,0,100,100,2,0,1,1,1,7,96,96,34,1
+Style: Evidence,IBM Plex Mono,20,&H008D8374,&H000000FF,&H00100D0A,&H00100D0A,0,0,0,0,100,100,1,0,1,1,1,9,96,96,34,1
+Style: Title,Instrument Sans,44,&H00F4F0EA,&H000000FF,&H00100D0A,&H00100D0A,0,0,0,0,100,100,0,0,1,2,2,7,96,96,86,1
+Style: Plate,IBM Plex Mono,25,&H00F4F0EA,&H000000FF,&H00100D0A,&H00100D0A,0,0,0,0,100,100,1,0,3,11,0,1,96,96,72,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:07.90,Step,,0,0,0,,{\fad(180,180)}01 HOOK
+Dialogue: 0,0:00:00.20,0:00:07.90,Evidence,,0,0,0,,{\fad(180,180)}ILLUSTRATED COMMAND PATH
+Dialogue: 0,0:00:00.35,0:00:07.85,Plate,,0,0,0,,{\fad(160,160)}EVERY COMMAND PASSES ONE GATE
+Dialogue: 0,0:00:00.35,0:00:07.80,Title,,0,0,0,,{\fad(180,180)}Every command meets the gate.
+Dialogue: 0,0:00:08.10,0:00:21.90,Step,,0,0,0,,{\fad(180,180)}02 THE RISK
+Dialogue: 0,0:00:08.20,0:00:21.90,Evidence,,0,0,0,,{\fad(180,180)}DESIGN CONSTRAINT
+Dialogue: 0,0:00:08.35,0:00:21.85,Plate,,0,0,0,,{\fad(160,160)}100 µs IS A DESIGN BUDGET
+Dialogue: 0,0:00:08.35,0:00:21.80,Title,,0,0,0,,{\fad(180,180)}A guard is useful only if it answers in time.
+Dialogue: 0,0:00:22.10,0:00:31.90,Step,,0,0,0,,{\fad(180,180)}03 THE DEVICE
+Dialogue: 0,0:00:22.20,0:00:31.90,Evidence,,0,0,0,,{\fad(180,180)}VERIFIED ARCHITECTURE
+Dialogue: 0,0:00:22.35,0:00:31.85,Plate,,0,0,0,,{\fad(160,160)}PASS · LIMIT · VETO
+Dialogue: 0,0:00:22.35,0:00:31.80,Title,,0,0,0,,{\fad(180,180)}One device. Three answers.
+Dialogue: 0,0:00:32.10,0:00:55.40,Step,,0,0,0,,{\fad(180,180)}04 LIVE VETO
+Dialogue: 0,0:00:32.20,0:00:55.40,Evidence,,0,0,0,,{\fad(180,180)}SERVER LIVE · HOST SIMULATOR · NOT QNX
+Dialogue: 0,0:00:32.35,0:00:55.35,Plate,,0,0,0,,{\fad(160,160)}NATIVE C GUARD · HOST TELEMETRY
+Dialogue: 0,0:00:32.35,0:00:55.30,Title,,0,0,0,,{\fad(180,180)}A collision is refused.
+Dialogue: 0,0:00:55.60,0:01:21.90,Step,,0,0,0,,{\fad(180,180)}05 LIMIT · PASS
+Dialogue: 0,0:00:55.70,0:01:21.90,Evidence,,0,0,0,,{\fad(180,180)}SERVER LIVE · HOST SIMULATOR · NOT QNX
+Dialogue: 0,0:00:55.85,0:01:21.85,Plate,,0,0,0,,{\fad(160,160)}LIMIT CLAMPS · PASS PRESERVES BYTES
+Dialogue: 0,0:00:55.85,0:01:21.80,Title,,0,0,0,,{\fad(180,180)}Limit, then pass.
+Dialogue: 0,0:01:22.10,0:01:29.90,Step,,0,0,0,,{\fad(180,180)}06 ON TARGET
+Dialogue: 0,0:01:22.20,0:01:29.90,Evidence,,0,0,0,,{\fad(180,180)}QNX TARGET · COMMITTED CI OUTPUT
+Dialogue: 0,0:01:22.35,0:01:29.85,Plate,,0,0,0,,{\fad(160,160)}SELECTED TARGET OUTPUT · VALUES VERBATIM
+Dialogue: 0,0:01:22.35,0:01:29.80,Title,,0,0,0,,{\fad(180,180)}The device path passes on QNX.
+Dialogue: 0,0:01:30.10,0:01:37.90,Step,,0,0,0,,{\fad(180,180)}06 ON TARGET
+Dialogue: 0,0:01:30.20,0:01:37.90,Evidence,,0,0,0,,{\fad(180,180)}REAL APP · COMMITTED QNX RESULTS
+Dialogue: 0,0:01:30.35,0:01:37.85,Plate,,0,0,0,,{\fad(160,160)}QNX 8.0 · CLOCKCYCLES · 10,000 SAMPLES
+Dialogue: 0,0:01:30.35,0:01:37.80,Title,,0,0,0,,{\fad(180,180)}Target measurements, not host estimates.
+Dialogue: 0,0:01:38.10,0:01:46.90,Step,,0,0,0,,{\fad(180,180)}06 ON TARGET
+Dialogue: 0,0:01:38.20,0:01:46.90,Evidence,,0,0,0,,{\fad(180,180)}QNX 8.0 · QEMU x86_64
+Dialogue: 0,0:01:38.35,0:01:46.85,Plate,,0,0,0,,{\fad(160,160)}P99.9 66.1 µs · MAX 1.53 ms
+Dialogue: 0,0:01:38.35,0:01:46.80,Title,,0,0,0,,{\fad(180,180)}The outlier stays on screen.
+Dialogue: 0,0:01:47.10,0:01:54.90,Step,,0,0,0,,{\fad(180,180)}07 SCOPE
+Dialogue: 0,0:01:47.20,0:01:54.90,Evidence,,0,0,0,,{\fad(180,180)}VERIFIED SOURCE ARCHITECTURE
+Dialogue: 0,0:01:47.35,0:01:54.85,Plate,,0,0,0,,{\fad(160,160)}RESMGR · IOFUNC · DEVCTL
+Dialogue: 0,0:01:47.35,0:01:54.80,Title,,0,0,0,,{\fad(180,180)}A QNX resource manager.
+Dialogue: 0,0:01:55.10,0:02:01.90,Step,,0,0,0,,{\fad(180,180)}07 SCOPE
+Dialogue: 0,0:01:55.20,0:02:01.90,Evidence,,0,0,0,,{\fad(180,180)}REAL APP · HOST TELEMETRY
+Dialogue: 0,0:01:55.35,0:02:01.85,Plate,,0,0,0,,{\fad(160,160)}REAL 3D PIPELINE SCENE
+Dialogue: 0,0:01:55.35,0:02:01.80,Title,,0,0,0,,{\fad(180,180)}One command path. One interception line.
+Dialogue: 0,0:02:02.10,0:02:13.90,Step,,0,0,0,,{\fad(180,180)}07 SCOPE
+Dialogue: 0,0:02:02.20,0:02:13.90,Evidence,,0,0,0,,{\fad(180,180)}HONEST SCOPE
+Dialogue: 0,0:02:02.35,0:02:13.85,Plate,,0,0,0,,{\fad(160,160)}PRIORITY SCHEDULING · NOT APS

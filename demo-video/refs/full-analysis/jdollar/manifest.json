@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "01-stock-trade",
+    "source": "/tmp/hackathon-demo/JDollar___-_entering_a_stock_trade_can_make_sense_and_still_be_too_big_for_the_we_dZjKe1.mp4",
+    "dir": "/tmp/refs-jdollar/01-stock-trade"
+  },
+  {
+    "slug": "02-pos-agent",
+    "source": "/tmp/hackathon-demo/JDollar___-_my_mum_asked_a_POS_agent_for__20_000._he_typed__25_000_on_a_screen_s_JP09IK.mp4",
+    "dir": "/tmp/refs-jdollar/02-pos-agent"
+  },
+  {
+    "slug": "03-steady",
+    "source": "/tmp/hackathon-demo/JDollar___-_submitted_Steady_to_the_Telegraphprotoc_Season_II_for_the_past_week_jAe5Zc.mp4",
+    "dir": "/tmp/refs-jdollar/03-steady"
+  },
+  {
+    "slug": "04-exploit",
+    "source": "/tmp/hackathon-demo/JDollar___-_submitted_proof_of_exploit_to_the_MidnightNtwrk_korea_hackathon._pr_gG2sVx.mp4",
+    "dir": "/tmp/refs-jdollar/04-exploit"
+  },
+  {
+    "slug": "05-ripcord",
+    "source": "/tmp/hackathon-demo/JDollar___-_submitted_ripcord_to_the_Kane_CLi_hackathon_by_testmuai_AI_coding_4GKAEk.mp4",
+    "dir": "/tmp/refs-jdollar/05-ripcord"
+  },
+  {
+    "slug": "06-plinth",
+    "source": "/tmp/hackathon-demo/JDollar___-_we_built_Plinth_for_the_BNB_Hack_Tokenized_Stocks_Edition._Plinth_i_kcVXaC.mp4",
+    "dir": "/tmp/refs-jdollar/06-plinth"
+  }
+]

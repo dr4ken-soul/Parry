@@ -1,0 +1,512 @@
+[
+  {
+    "event": 1,
+    "peak_s": 0.0333333,
+    "scene_score": 0.172943,
+    "times_s": [
+      0,
+      0,
+      0,
+      0.0333333,
+      0.23333330000000002,
+      0.43333330000000003,
+      0.6333333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_001_0000.033s"
+  },
+  {
+    "event": 2,
+    "peak_s": 4.0,
+    "scene_score": 1.0,
+    "times_s": [
+      3.4,
+      3.6,
+      3.8,
+      4.0,
+      4.2,
+      4.4,
+      4.6
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_002_0004.000s"
+  },
+  {
+    "event": 3,
+    "peak_s": 16.7,
+    "scene_score": 0.31982,
+    "times_s": [
+      16.099999999999998,
+      16.3,
+      16.5,
+      16.7,
+      16.9,
+      17.099999999999998,
+      17.3
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_003_0016.700s"
+  },
+  {
+    "event": 4,
+    "peak_s": 21.633333,
+    "scene_score": 0.242847,
+    "times_s": [
+      21.033333,
+      21.233333000000002,
+      21.433333,
+      21.633333,
+      21.833333,
+      22.033333,
+      22.233333000000002
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_004_0021.633s"
+  },
+  {
+    "event": 5,
+    "peak_s": 25.566667,
+    "scene_score": 0.241316,
+    "times_s": [
+      24.966666999999998,
+      25.166667,
+      25.366667,
+      25.566667,
+      25.766666999999998,
+      25.966666999999998,
+      26.166667
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_005_0025.567s"
+  },
+  {
+    "event": 6,
+    "peak_s": 33.566667,
+    "scene_score": 1.0,
+    "times_s": [
+      32.966667,
+      33.166667000000004,
+      33.366667,
+      33.566667,
+      33.766667000000005,
+      33.966667,
+      34.166667000000004
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_006_0033.567s"
+  },
+  {
+    "event": 7,
+    "peak_s": 38.766667,
+    "scene_score": 0.16851,
+    "times_s": [
+      38.166667,
+      38.366667,
+      38.566666999999995,
+      38.766667,
+      38.966667,
+      39.166667,
+      39.366667
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_007_0038.767s"
+  },
+  {
+    "event": 8,
+    "peak_s": 41.9,
+    "scene_score": 0.167801,
+    "times_s": [
+      41.3,
+      41.5,
+      41.699999999999996,
+      41.9,
+      42.1,
+      42.3,
+      42.5
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_008_0041.900s"
+  },
+  {
+    "event": 9,
+    "peak_s": 46.033333,
+    "scene_score": 0.06564,
+    "times_s": [
+      45.433333,
+      45.633333,
+      45.833332999999996,
+      46.033333,
+      46.233333,
+      46.433333,
+      46.633333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_009_0046.033s"
+  },
+  {
+    "event": 10,
+    "peak_s": 51.733333,
+    "scene_score": 0.064805,
+    "times_s": [
+      51.133333,
+      51.333333,
+      51.533333,
+      51.733333,
+      51.933333000000005,
+      52.133333,
+      52.333333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_010_0051.733s"
+  },
+  {
+    "event": 11,
+    "peak_s": 54.766667,
+    "scene_score": 0.220394,
+    "times_s": [
+      54.166667,
+      54.366667,
+      54.566666999999995,
+      54.766667,
+      54.966667,
+      55.166667,
+      55.366667
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_011_0054.767s"
+  },
+  {
+    "event": 12,
+    "peak_s": 58.233333,
+    "scene_score": 0.098082,
+    "times_s": [
+      57.633333,
+      57.833333,
+      58.033333,
+      58.233333,
+      58.433333000000005,
+      58.633333,
+      58.833333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_012_0058.233s"
+  },
+  {
+    "event": 13,
+    "peak_s": 60.6,
+    "scene_score": 0.107942,
+    "times_s": [
+      60.0,
+      60.2,
+      60.4,
+      60.6,
+      60.800000000000004,
+      61.0,
+      61.2
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_013_0060.600s"
+  },
+  {
+    "event": 14,
+    "peak_s": 63.133333,
+    "scene_score": 0.114215,
+    "times_s": [
+      62.533333,
+      62.733333,
+      62.933333,
+      63.133333,
+      63.333333,
+      63.533333,
+      63.733333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_014_0063.133s"
+  },
+  {
+    "event": 15,
+    "peak_s": 68.133333,
+    "scene_score": 0.172591,
+    "times_s": [
+      67.533333,
+      67.73333299999999,
+      67.93333299999999,
+      68.133333,
+      68.333333,
+      68.533333,
+      68.73333299999999
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_015_0068.133s"
+  },
+  {
+    "event": 16,
+    "peak_s": 71.733333,
+    "scene_score": 0.121879,
+    "times_s": [
+      71.13333300000001,
+      71.333333,
+      71.533333,
+      71.733333,
+      71.933333,
+      72.13333300000001,
+      72.333333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_016_0071.733s"
+  },
+  {
+    "event": 17,
+    "peak_s": 74.633333,
+    "scene_score": 0.258283,
+    "times_s": [
+      74.033333,
+      74.23333299999999,
+      74.43333299999999,
+      74.633333,
+      74.833333,
+      75.033333,
+      75.23333299999999
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_017_0074.633s"
+  },
+  {
+    "event": 18,
+    "peak_s": 78.2,
+    "scene_score": 0.253202,
+    "times_s": [
+      77.60000000000001,
+      77.8,
+      78.0,
+      78.2,
+      78.4,
+      78.60000000000001,
+      78.8
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_018_0078.200s"
+  },
+  {
+    "event": 19,
+    "peak_s": 84.233333,
+    "scene_score": 0.098655,
+    "times_s": [
+      83.63333300000001,
+      83.833333,
+      84.033333,
+      84.233333,
+      84.433333,
+      84.63333300000001,
+      84.833333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_019_0084.233s"
+  },
+  {
+    "event": 20,
+    "peak_s": 89.733333,
+    "scene_score": 0.332113,
+    "times_s": [
+      89.13333300000001,
+      89.333333,
+      89.533333,
+      89.733333,
+      89.933333,
+      90.13333300000001,
+      90.333333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_020_0089.733s"
+  },
+  {
+    "event": 21,
+    "peak_s": 96.833333,
+    "scene_score": 0.130518,
+    "times_s": [
+      96.233333,
+      96.43333299999999,
+      96.633333,
+      96.833333,
+      97.033333,
+      97.233333,
+      97.43333299999999
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_021_0096.833s"
+  },
+  {
+    "event": 22,
+    "peak_s": 101.7,
+    "scene_score": 0.261575,
+    "times_s": [
+      101.10000000000001,
+      101.3,
+      101.5,
+      101.7,
+      101.9,
+      102.10000000000001,
+      102.3
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_022_0101.700s"
+  },
+  {
+    "event": 23,
+    "peak_s": 109.566667,
+    "scene_score": 0.418265,
+    "times_s": [
+      108.966667,
+      109.16666699999999,
+      109.36666699999999,
+      109.566667,
+      109.766667,
+      109.966667,
+      110.16666699999999
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_023_0109.567s"
+  },
+  {
+    "event": 24,
+    "peak_s": 112.5,
+    "scene_score": 0.316786,
+    "times_s": [
+      111.9,
+      112.1,
+      112.3,
+      112.5,
+      112.7,
+      112.9,
+      113.1
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_024_0112.500s"
+  },
+  {
+    "event": 25,
+    "peak_s": 116.5,
+    "scene_score": 0.068192,
+    "times_s": [
+      115.9,
+      116.1,
+      116.3,
+      116.5,
+      116.7,
+      116.9,
+      117.1
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_025_0116.500s"
+  },
+  {
+    "event": 26,
+    "peak_s": 123.8,
+    "scene_score": 0.69615,
+    "times_s": [
+      123.2,
+      123.39999999999999,
+      123.6,
+      123.8,
+      124.0,
+      124.2,
+      124.39999999999999
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_026_0123.800s"
+  },
+  {
+    "event": 27,
+    "peak_s": 126.966667,
+    "scene_score": 0.100061,
+    "times_s": [
+      126.366667,
+      126.566667,
+      126.766667,
+      126.966667,
+      127.166667,
+      127.366667,
+      127.566667
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_027_0126.967s"
+  },
+  {
+    "event": 28,
+    "peak_s": 129.766667,
+    "scene_score": 0.079211,
+    "times_s": [
+      129.16666700000002,
+      129.366667,
+      129.56666700000002,
+      129.766667,
+      129.966667,
+      130.16666700000002,
+      130.366667
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_028_0129.767s"
+  },
+  {
+    "event": 29,
+    "peak_s": 131.533333,
+    "scene_score": 0.103482,
+    "times_s": [
+      130.933333,
+      131.133333,
+      131.333333,
+      131.533333,
+      131.733333,
+      131.933333,
+      132.133333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_029_0131.533s"
+  },
+  {
+    "event": 30,
+    "peak_s": 137.933333,
+    "scene_score": 0.066672,
+    "times_s": [
+      137.333333,
+      137.533333,
+      137.73333300000002,
+      137.933333,
+      138.133333,
+      138.333333,
+      138.533333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_030_0137.933s"
+  },
+  {
+    "event": 31,
+    "peak_s": 140.4,
+    "scene_score": 0.117038,
+    "times_s": [
+      139.8,
+      140.0,
+      140.20000000000002,
+      140.4,
+      140.6,
+      140.8,
+      141.0
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_031_0140.400s"
+  },
+  {
+    "event": 32,
+    "peak_s": 150.633333,
+    "scene_score": 0.102877,
+    "times_s": [
+      150.033333,
+      150.233333,
+      150.433333,
+      150.633333,
+      150.83333299999998,
+      151.033333,
+      151.233333
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_032_0150.633s"
+  },
+  {
+    "event": 33,
+    "peak_s": 158.0,
+    "scene_score": 1.0,
+    "times_s": [
+      157.4,
+      157.6,
+      157.8,
+      158.0,
+      158.2,
+      158.4,
+      158.6
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_033_0158.000s"
+  },
+  {
+    "event": 34,
+    "peak_s": 163.533333,
+    "scene_score": 0.14614,
+    "times_s": [
+      162.933333,
+      163.133333,
+      163.333333,
+      163.533333,
+      163.733333,
+      163.933333,
+      163.95
+    ],
+    "dir": "/tmp/refs-other-analysis/ebbryn/dense_transitions/event_034_0163.533s"
+  }
+]

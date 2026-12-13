@@ -1,0 +1,715 @@
+{
+  "threshold": 0.05,
+  "min_separation_s": 0.8,
+  "offsets_s": [
+    -0.4,
+    -0.2,
+    0.0,
+    0.2,
+    0.4
+  ],
+  "events": [
+    {
+      "event": 0,
+      "detected_time": 8.833333,
+      "score": 0.174286,
+      "sample_times": [
+        8.433333333333334,
+        8.633333333333333,
+        8.833333333333334,
+        9.033333333333333,
+        9.233333333333333
+      ],
+      "sample_frames": [
+        253,
+        259,
+        265,
+        271,
+        277
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000001.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000002.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000003.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000004.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000005.jpg"
+      ]
+    },
+    {
+      "event": 1,
+      "detected_time": 12.033333,
+      "score": 1.0,
+      "sample_times": [
+        11.633333333333333,
+        11.833333333333334,
+        12.033333333333333,
+        12.233333333333333,
+        12.433333333333334
+      ],
+      "sample_frames": [
+        349,
+        355,
+        361,
+        367,
+        373
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000006.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000007.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000008.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000009.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000010.jpg"
+      ]
+    },
+    {
+      "event": 2,
+      "detected_time": 17.6,
+      "score": 1.0,
+      "sample_times": [
+        17.2,
+        17.4,
+        17.6,
+        17.8,
+        18.0
+      ],
+      "sample_frames": [
+        516,
+        522,
+        528,
+        534,
+        540
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000011.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000012.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000013.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000014.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000015.jpg"
+      ]
+    },
+    {
+      "event": 3,
+      "detected_time": 30.766667,
+      "score": 1.0,
+      "sample_times": [
+        30.366666666666667,
+        30.566666666666666,
+        30.766666666666666,
+        30.966666666666665,
+        31.166666666666668
+      ],
+      "sample_frames": [
+        911,
+        917,
+        923,
+        929,
+        935
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000016.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000017.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000018.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000019.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000020.jpg"
+      ]
+    },
+    {
+      "event": 4,
+      "detected_time": 40.966667,
+      "score": 0.057035,
+      "sample_times": [
+        40.56666666666667,
+        40.766666666666666,
+        40.96666666666667,
+        41.166666666666664,
+        41.36666666666667
+      ],
+      "sample_frames": [
+        1217,
+        1223,
+        1229,
+        1235,
+        1241
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000021.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000022.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000023.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000024.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000025.jpg"
+      ]
+    },
+    {
+      "event": 5,
+      "detected_time": 47.866667,
+      "score": 0.123778,
+      "sample_times": [
+        47.46666666666667,
+        47.666666666666664,
+        47.86666666666667,
+        48.06666666666667,
+        48.266666666666666
+      ],
+      "sample_frames": [
+        1424,
+        1430,
+        1436,
+        1442,
+        1448
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000026.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000027.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000028.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000029.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000030.jpg"
+      ]
+    },
+    {
+      "event": 6,
+      "detected_time": 49.8,
+      "score": 0.529624,
+      "sample_times": [
+        49.4,
+        49.6,
+        49.8,
+        50.0,
+        50.2
+      ],
+      "sample_frames": [
+        1482,
+        1488,
+        1494,
+        1500,
+        1506
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000031.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000032.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000033.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000034.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000035.jpg"
+      ]
+    },
+    {
+      "event": 7,
+      "detected_time": 55.3,
+      "score": 0.270353,
+      "sample_times": [
+        54.9,
+        55.1,
+        55.3,
+        55.5,
+        55.7
+      ],
+      "sample_frames": [
+        1647,
+        1653,
+        1659,
+        1665,
+        1671
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000036.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000037.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000038.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000039.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_00_000040.jpg"
+      ]
+    },
+    {
+      "event": 8,
+      "detected_time": 60.1,
+      "score": 1.0,
+      "sample_times": [
+        59.7,
+        59.9,
+        60.1,
+        60.3,
+        60.5
+      ],
+      "sample_frames": [
+        1791,
+        1797,
+        1803,
+        1809,
+        1815
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000001.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000002.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000003.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000004.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000005.jpg"
+      ]
+    },
+    {
+      "event": 9,
+      "detected_time": 72.566667,
+      "score": 0.109485,
+      "sample_times": [
+        72.16666666666667,
+        72.36666666666666,
+        72.56666666666666,
+        72.76666666666667,
+        72.96666666666667
+      ],
+      "sample_frames": [
+        2165,
+        2171,
+        2177,
+        2183,
+        2189
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000006.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000007.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000008.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000009.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000010.jpg"
+      ]
+    },
+    {
+      "event": 10,
+      "detected_time": 79.533333,
+      "score": 0.050767,
+      "sample_times": [
+        79.13333333333334,
+        79.33333333333333,
+        79.53333333333333,
+        79.73333333333333,
+        79.93333333333334
+      ],
+      "sample_frames": [
+        2374,
+        2380,
+        2386,
+        2392,
+        2398
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000011.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000012.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000013.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000014.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000015.jpg"
+      ]
+    },
+    {
+      "event": 11,
+      "detected_time": 80.833333,
+      "score": 0.064295,
+      "sample_times": [
+        80.43333333333334,
+        80.63333333333334,
+        80.83333333333333,
+        81.03333333333333,
+        81.23333333333333
+      ],
+      "sample_frames": [
+        2413,
+        2419,
+        2425,
+        2431,
+        2437
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000016.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000017.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000018.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000019.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000020.jpg"
+      ]
+    },
+    {
+      "event": 12,
+      "detected_time": 82.133333,
+      "score": 0.090501,
+      "sample_times": [
+        81.73333333333333,
+        81.93333333333334,
+        82.13333333333334,
+        82.33333333333333,
+        82.53333333333333
+      ],
+      "sample_frames": [
+        2452,
+        2458,
+        2464,
+        2470,
+        2476
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000021.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000022.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000023.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000024.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000025.jpg"
+      ]
+    },
+    {
+      "event": 13,
+      "detected_time": 82.966667,
+      "score": 0.093895,
+      "sample_times": [
+        82.56666666666666,
+        82.76666666666667,
+        82.96666666666667,
+        83.16666666666667,
+        83.36666666666666
+      ],
+      "sample_frames": [
+        2477,
+        2483,
+        2489,
+        2495,
+        2501
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000026.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000027.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000028.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000029.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000030.jpg"
+      ]
+    },
+    {
+      "event": 14,
+      "detected_time": 95.566667,
+      "score": 0.111343,
+      "sample_times": [
+        95.16666666666667,
+        95.36666666666666,
+        95.56666666666666,
+        95.76666666666667,
+        95.96666666666667
+      ],
+      "sample_frames": [
+        2855,
+        2861,
+        2867,
+        2873,
+        2879
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000031.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000032.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000033.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000034.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000035.jpg"
+      ]
+    },
+    {
+      "event": 15,
+      "detected_time": 99.633333,
+      "score": 0.08787,
+      "sample_times": [
+        99.23333333333333,
+        99.43333333333334,
+        99.63333333333334,
+        99.83333333333333,
+        100.03333333333333
+      ],
+      "sample_frames": [
+        2977,
+        2983,
+        2989,
+        2995,
+        3001
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000036.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000037.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000038.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000039.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_01_000040.jpg"
+      ]
+    },
+    {
+      "event": 16,
+      "detected_time": 101.566667,
+      "score": 0.329855,
+      "sample_times": [
+        101.16666666666667,
+        101.36666666666666,
+        101.56666666666666,
+        101.76666666666667,
+        101.96666666666667
+      ],
+      "sample_frames": [
+        3035,
+        3041,
+        3047,
+        3053,
+        3059
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000001.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000002.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000003.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000004.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000005.jpg"
+      ]
+    },
+    {
+      "event": 17,
+      "detected_time": 115.566667,
+      "score": 0.127268,
+      "sample_times": [
+        115.16666666666667,
+        115.36666666666666,
+        115.56666666666666,
+        115.76666666666667,
+        115.96666666666667
+      ],
+      "sample_frames": [
+        3455,
+        3461,
+        3467,
+        3473,
+        3479
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000006.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000007.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000008.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000009.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000010.jpg"
+      ]
+    },
+    {
+      "event": 18,
+      "detected_time": 122.8,
+      "score": 1.0,
+      "sample_times": [
+        122.4,
+        122.6,
+        122.8,
+        123.0,
+        123.2
+      ],
+      "sample_frames": [
+        3672,
+        3678,
+        3684,
+        3690,
+        3696
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000011.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000012.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000013.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000014.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000015.jpg"
+      ]
+    },
+    {
+      "event": 19,
+      "detected_time": 123.833333,
+      "score": 0.565716,
+      "sample_times": [
+        123.43333333333334,
+        123.63333333333334,
+        123.83333333333333,
+        124.03333333333333,
+        124.23333333333333
+      ],
+      "sample_frames": [
+        3703,
+        3709,
+        3715,
+        3721,
+        3727
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000016.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000017.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000018.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000019.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000020.jpg"
+      ]
+    },
+    {
+      "event": 20,
+      "detected_time": 128.566667,
+      "score": 0.225996,
+      "sample_times": [
+        128.16666666666666,
+        128.36666666666667,
+        128.56666666666666,
+        128.76666666666668,
+        128.96666666666667
+      ],
+      "sample_frames": [
+        3845,
+        3851,
+        3857,
+        3863,
+        3869
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000021.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000022.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000023.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000024.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000025.jpg"
+      ]
+    },
+    {
+      "event": 21,
+      "detected_time": 129.533333,
+      "score": 0.16661,
+      "sample_times": [
+        129.13333333333333,
+        129.33333333333334,
+        129.53333333333333,
+        129.73333333333332,
+        129.93333333333334
+      ],
+      "sample_frames": [
+        3874,
+        3880,
+        3886,
+        3892,
+        3898
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000026.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000027.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000028.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000029.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000030.jpg"
+      ]
+    },
+    {
+      "event": 22,
+      "detected_time": 131.966667,
+      "score": 1.0,
+      "sample_times": [
+        131.56666666666666,
+        131.76666666666668,
+        131.96666666666667,
+        132.16666666666666,
+        132.36666666666667
+      ],
+      "sample_frames": [
+        3947,
+        3953,
+        3959,
+        3965,
+        3971
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000031.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000032.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000033.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000034.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000035.jpg"
+      ]
+    },
+    {
+      "event": 23,
+      "detected_time": 136.066667,
+      "score": 0.074315,
+      "sample_times": [
+        135.66666666666666,
+        135.86666666666667,
+        136.06666666666666,
+        136.26666666666668,
+        136.46666666666667
+      ],
+      "sample_frames": [
+        4070,
+        4076,
+        4082,
+        4088,
+        4094
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000036.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000037.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000038.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000039.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_02_000040.jpg"
+      ]
+    },
+    {
+      "event": 24,
+      "detected_time": 137.5,
+      "score": 0.198805,
+      "sample_times": [
+        137.1,
+        137.3,
+        137.5,
+        137.7,
+        137.9
+      ],
+      "sample_frames": [
+        4113,
+        4119,
+        4125,
+        4131,
+        4137
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000001.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000002.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000003.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000004.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000005.jpg"
+      ]
+    },
+    {
+      "event": 25,
+      "detected_time": 147.133333,
+      "score": 0.144302,
+      "sample_times": [
+        146.73333333333332,
+        146.93333333333334,
+        147.13333333333333,
+        147.33333333333334,
+        147.53333333333333
+      ],
+      "sample_frames": [
+        4402,
+        4408,
+        4414,
+        4420,
+        4426
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000006.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000007.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000008.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000009.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000010.jpg"
+      ]
+    },
+    {
+      "event": 26,
+      "detected_time": 167.3,
+      "score": 0.111509,
+      "sample_times": [
+        166.9,
+        167.1,
+        167.3,
+        167.5,
+        167.7
+      ],
+      "sample_frames": [
+        5007,
+        5013,
+        5019,
+        5025,
+        5031
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000011.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000012.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000013.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000014.jpg",
+        "/tmp/refs-jdollar/02-pos-agent/frames/transitions/chunk_03_000015.jpg"
+      ]
+    }
+  ]
+}

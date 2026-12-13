@@ -1,0 +1,9 @@
+[0000.000 --> 0006.420] This year, the code we trust started turning on us.
+[0006.420 --> 0015.980] It always starts with one package, one install, one update, and it spreads everywhere.
+[0015.980 --> 0021.850] The question was never if, it's how far it goes.
+[0021.850 --> 0029.420] Blastradious traces every path, from the package to the service to the people on call
+[0029.420 --> 0037.360] when the next one hits, won't hear about it from.
+[0037.360 --> 0043.000] Blastradious watches every new advisory, and the moment one touches your stack, it tells
+[0043.000 --> 0051.940] you what happened, what's a fix first, how to check the fix.
+[0051.940 --> 0058.360] So while everyone else is calling a guard, they're already fixing it.
+[0058.360 --> 0059.460] Know how far it goes.

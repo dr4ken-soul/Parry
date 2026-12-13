@@ -1,0 +1,425 @@
+{
+  "dawn_deliberatethought.m4a": {
+    "duration": 177.4701133786848,
+    "tempo_bpm": 135.99917763157896,
+    "peak": 0.63677978515625,
+    "rms_db": -21.925243377685547,
+    "centroid_hz": 415.1110534667969,
+    "onsets_per_s": 3.646,
+    "last5s_rms_db": -55.2,
+    "tail10_rms_ratio": 0.4665895104408264,
+    "sections": [
+      {
+        "start": 0.0,
+        "rms_db": -25.6,
+        "centroid": 335.0
+      },
+      {
+        "start": 10.0,
+        "rms_db": -23.7,
+        "centroid": 372.0
+      },
+      {
+        "start": 20.0,
+        "rms_db": -23.0,
+        "centroid": 413.0
+      },
+      {
+        "start": 30.0,
+        "rms_db": -18.2,
+        "centroid": 344.0
+      },
+      {
+        "start": 40.0,
+        "rms_db": -21.8,
+        "centroid": 384.0
+      },
+      {
+        "start": 50.0,
+        "rms_db": -22.2,
+        "centroid": 410.0
+      },
+      {
+        "start": 60.0,
+        "rms_db": -21.4,
+        "centroid": 414.0
+      },
+      {
+        "start": 70.0,
+        "rms_db": -21.1,
+        "centroid": 404.0
+      },
+      {
+        "start": 80.0,
+        "rms_db": -23.7,
+        "centroid": 436.0
+      },
+      {
+        "start": 90.0,
+        "rms_db": -24.3,
+        "centroid": 462.0
+      },
+      {
+        "start": 100.0,
+        "rms_db": -23.1,
+        "centroid": 417.0
+      },
+      {
+        "start": 110.0,
+        "rms_db": -20.4,
+        "centroid": 359.0
+      },
+      {
+        "start": 120.0,
+        "rms_db": -20.6,
+        "centroid": 348.0
+      },
+      {
+        "start": 130.0,
+        "rms_db": -23.1,
+        "centroid": 383.0
+      },
+      {
+        "start": 140.0,
+        "rms_db": -21.4,
+        "centroid": 372.0
+      },
+      {
+        "start": 150.0,
+        "rms_db": -21.1,
+        "centroid": 380.0
+      },
+      {
+        "start": 160.0,
+        "rms_db": -20.8,
+        "centroid": 354.0
+      },
+      {
+        "start": 170.0,
+        "rms_db": -35.2,
+        "centroid": 1096.0
+      }
+    ]
+  },
+  "dawn_dreamculture.m4a": {
+    "duration": 214.36662131519273,
+    "tempo_bpm": 69.83741554054055,
+    "peak": 0.78131103515625,
+    "rms_db": -19.802732467651367,
+    "centroid_hz": 1113.6383056640625,
+    "onsets_per_s": 2.668,
+    "last5s_rms_db": -42.6,
+    "tail10_rms_ratio": 0.19039306044578552,
+    "sections": [
+      {
+        "start": 0.0,
+        "rms_db": -19.6,
+        "centroid": 545.0
+      },
+      {
+        "start": 10.0,
+        "rms_db": -26.3,
+        "centroid": 690.0
+      },
+      {
+        "start": 20.0,
+        "rms_db": -19.2,
+        "centroid": 1204.0
+      },
+      {
+        "start": 30.0,
+        "rms_db": -19.7,
+        "centroid": 1294.0
+      },
+      {
+        "start": 40.0,
+        "rms_db": -18.7,
+        "centroid": 1614.0
+      },
+      {
+        "start": 50.0,
+        "rms_db": -20.1,
+        "centroid": 1221.0
+      },
+      {
+        "start": 60.0,
+        "rms_db": -17.8,
+        "centroid": 1120.0
+      },
+      {
+        "start": 70.0,
+        "rms_db": -19.5,
+        "centroid": 1525.0
+      },
+      {
+        "start": 80.0,
+        "rms_db": -18.4,
+        "centroid": 1034.0
+      },
+      {
+        "start": 90.0,
+        "rms_db": -19.2,
+        "centroid": 1336.0
+      },
+      {
+        "start": 100.0,
+        "rms_db": -19.2,
+        "centroid": 1527.0
+      },
+      {
+        "start": 110.0,
+        "rms_db": -20.4,
+        "centroid": 1412.0
+      },
+      {
+        "start": 120.0,
+        "rms_db": -26.4,
+        "centroid": 690.0
+      },
+      {
+        "start": 130.0,
+        "rms_db": -19.8,
+        "centroid": 869.0
+      },
+      {
+        "start": 140.0,
+        "rms_db": -19.8,
+        "centroid": 851.0
+      },
+      {
+        "start": 150.0,
+        "rms_db": -19.4,
+        "centroid": 1237.0
+      },
+      {
+        "start": 160.0,
+        "rms_db": -17.4,
+        "centroid": 1305.0
+      },
+      {
+        "start": 170.0,
+        "rms_db": -17.9,
+        "centroid": 1373.0
+      },
+      {
+        "start": 180.0,
+        "rms_db": -17.7,
+        "centroid": 1273.0
+      },
+      {
+        "start": 190.0,
+        "rms_db": -25.2,
+        "centroid": 723.0
+      },
+      {
+        "start": 200.0,
+        "rms_db": -31.5,
+        "centroid": 450.0
+      },
+      {
+        "start": 210.0,
+        "rms_db": -50.7,
+        "centroid": 1401.0
+      }
+    ]
+  },
+  "dawn_lightthought.m4a": {
+    "duration": 162.49324263038548,
+    "tempo_bpm": 135.99917763157896,
+    "peak": 0.797576904296875,
+    "rms_db": -20.654428482055664,
+    "centroid_hz": 467.5054626464844,
+    "onsets_per_s": 1.914,
+    "last5s_rms_db": -48.2,
+    "tail10_rms_ratio": 0.2215198278427124,
+    "sections": [
+      {
+        "start": 0.0,
+        "rms_db": -20.3,
+        "centroid": 369.0
+      },
+      {
+        "start": 10.0,
+        "rms_db": -18.8,
+        "centroid": 386.0
+      },
+      {
+        "start": 20.0,
+        "rms_db": -18.9,
+        "centroid": 497.0
+      },
+      {
+        "start": 30.0,
+        "rms_db": -20.5,
+        "centroid": 486.0
+      },
+      {
+        "start": 40.0,
+        "rms_db": -24.4,
+        "centroid": 460.0
+      },
+      {
+        "start": 50.0,
+        "rms_db": -21.0,
+        "centroid": 441.0
+      },
+      {
+        "start": 60.0,
+        "rms_db": -21.9,
+        "centroid": 473.0
+      },
+      {
+        "start": 70.0,
+        "rms_db": -20.0,
+        "centroid": 440.0
+      },
+      {
+        "start": 80.0,
+        "rms_db": -17.7,
+        "centroid": 433.0
+      },
+      {
+        "start": 90.0,
+        "rms_db": -19.8,
+        "centroid": 450.0
+      },
+      {
+        "start": 100.0,
+        "rms_db": -21.0,
+        "centroid": 475.0
+      },
+      {
+        "start": 110.0,
+        "rms_db": -23.1,
+        "centroid": 423.0
+      },
+      {
+        "start": 120.0,
+        "rms_db": -23.9,
+        "centroid": 409.0
+      },
+      {
+        "start": 130.0,
+        "rms_db": -20.3,
+        "centroid": 474.0
+      },
+      {
+        "start": 140.0,
+        "rms_db": -19.9,
+        "centroid": 424.0
+      },
+      {
+        "start": 150.0,
+        "rms_db": -24.5,
+        "centroid": 488.0
+      },
+      {
+        "start": 160.0,
+        "rms_db": -67.9,
+        "centroid": 2011.0
+      }
+    ]
+  },
+  "energetic_newerwave.m4a": {
+    "duration": 174.6140589569161,
+    "tempo_bpm": 112.34714673913044,
+    "peak": 0.999969482421875,
+    "rms_db": -15.261470794677734,
+    "centroid_hz": 2555.560791015625,
+    "onsets_per_s": 5.24,
+    "last5s_rms_db": -27.0,
+    "tail10_rms_ratio": 0.5319603681564331,
+    "sections": [
+      {
+        "start": 0.0,
+        "rms_db": -16.3,
+        "centroid": 3197.0
+      },
+      {
+        "start": 10.0,
+        "rms_db": -15.3,
+        "centroid": 3054.0
+      },
+      {
+        "start": 20.0,
+        "rms_db": -14.8,
+        "centroid": 2756.0
+      },
+      {
+        "start": 30.0,
+        "rms_db": -15.2,
+        "centroid": 2590.0
+      },
+      {
+        "start": 40.0,
+        "rms_db": -16.9,
+        "centroid": 2048.0
+      },
+      {
+        "start": 50.0,
+        "rms_db": -15.2,
+        "centroid": 2447.0
+      },
+      {
+        "start": 60.0,
+        "rms_db": -13.9,
+        "centroid": 2634.0
+      },
+      {
+        "start": 70.0,
+        "rms_db": -16.8,
+        "centroid": 3518.0
+      },
+      {
+        "start": 80.0,
+        "rms_db": -15.4,
+        "centroid": 3082.0
+      },
+      {
+        "start": 90.0,
+        "rms_db": -15.1,
+        "centroid": 2986.0
+      },
+      {
+        "start": 100.0,
+        "rms_db": -14.7,
+        "centroid": 2795.0
+      },
+      {
+        "start": 110.0,
+        "rms_db": -14.4,
+        "centroid": 2734.0
+      },
+      {
+        "start": 120.0,
+        "rms_db": -13.9,
+        "centroid": 2599.0
+      },
+      {
+        "start": 130.0,
+        "rms_db": -14.0,
+        "centroid": 2624.0
+      },
+      {
+        "start": 140.0,
+        "rms_db": -13.9,
+        "centroid": 2801.0
+      },
+      {
+        "start": 150.0,
+        "rms_db": -16.5,
+        "centroid": 1489.0
+      },
+      {
+        "start": 160.0,
+        "rms_db": -17.6,
+        "centroid": 1133.0
+      },
+      {
+        "start": 170.0,
+        "rms_db": -29.9,
+        "centroid": 305.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+[
+  {
+    "file": "JDollar___-_we_built_Plinth_for_the_BNB_Hack_Tokenized_Stocks_Edition._Plinth_i_kcVXaC.mp4",
+    "slug": "JDollar___-_we_built_Plinth_for_the_BNB_Hack_Tokenized_Stock",
+    "w": 1280,
+    "h": 720,
+    "fps": 30.0,
+    "dur": 210.261333,
+    "vcodec": "h264",
+    "audio": "aac 2ch 48000Hz",
+    "mbps": 0.36,
+    "sheet": "/root/Parry/demo-video/refs/analysis/JDollar___-_we_built_Plinth_for_the_BNB_Hack_Tokenized_Stock__sheet.jpg",
+    "cut_count": null,
+    "cuts_s": null,
+    "colour_runs": [
+      {
+        "hex": "#eeebe8",
+        "start_s": 0.6,
+        "end_s": 2.0
+      },
+      {
+        "hex": "#eeebe7",
+        "start_s": 2.0,
+        "end_s": 3.6
+      },
+      {
+        "hex": "#efebe8",
+        "start_s": 4.2,
+        "end_s": 5.0
+      },
+      {
+        "hex": "#eeebe7",
+        "start_s": 5.2,
+        "end_s": 6.6
+      },
+      {
+        "hex": "#eeeae7",
+        "start_s": 6.6,
+        "end_s": 7.0
+      },
+      {
+        "hex": "#efece8",
+        "start_s": 7.6,
+        "end_s": 8.6
+      },
+      {
+        "hex": "#efebe7",
+        "start_s": 8.8,
+        "end_s": 10.0
+      },
+      {
+        "hex": "#f2eeea",
+        "start_s": 10.0,
+        "end_s": 10.8
+      },
+      {
+        "hex": "#e3deda",
+        "start_s": 11.2,
+        "end_s": 12.0
+      },
+      {
+        "hex": "#e0dcd8",
+        "start_s": 12.2,
+        "end_s": 14.6
+      },
+      {
+        "hex": "#dfdbd7",
+        "start_s": 14.6,
+        "end_s": 17.0
+      },
+      {
+        "hex": "#e5e0dc",
+        "start_s": 17.0,
+        "end_s": 18.0
+      },
+      {
+        "hex": "#e2deda",
+        "start_s": 18.0,
+        "end_s": 19.0
+      },
+      {
+        "hex": "#e9e1e0",
+        "start_s": 19.6,
+        "end_s": 20.2
+      }
+    ],
+    "activity": {
+      "sample_rate_fps": 5,
+      "window_s": 0.5,
+      "activity_pct_median": 0.0,
+      "activity_pct_mean": 5.3,
+      "activity_pct_p90": 0.0,
+      "quiet_window_share_pct": 90.9
+    },
+    "audio_profile": {
+      "audio": "yes",
+      "duration_s": 210.26,
+      "tempo_bpm_estimate": 178.2,
+      "onsets_per_s": 3.46,
+      "strong_hits_per_10s": 34.6,
+      "dynamic_range_db": 107.5,
+      "bands": {
+        "bass_lt250": 0.46,
+        "mid_250_2500": 0.52,
+        "high_gt2500": 0.02
+      },
+      "quiet_pockets_s": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          3.66,
+          4.19
+        ],
+        [
+          6.7,
+          7.23
+        ],
+        [
+          8.38,
+          8.74
+        ],
+        [
+          9.72,
+          11.19
+        ],
+        [
+          11.71,
+          12.29
+        ]
+      ]
+    },
+    "loudness": {
+      "skipped": true
+    },
+    "cut_error": "a bytes-like object is required, not 'str'"
+  }
+]

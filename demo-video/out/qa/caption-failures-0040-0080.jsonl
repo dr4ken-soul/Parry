@@ -1,0 +1,4 @@
+{"t": 43, "field": "plate", "expected": "NATIVE C GUARD \u00b7 HOST TELEMETRY", "frame": "0044.png"}
+{"t": 56, "field": "step", "expected": "05 LIMIT \u00b7 PASS", "frame": "0057.png"}
+{"t": 56, "field": "plate", "expected": "LIMIT CLAMPS \u00b7 PASS PRESERVES BYTES", "frame": "0057.png"}
+{"t": 68, "field": "plate", "expected": "LIMIT CLAMPS \u00b7 PASS PRESERVES BYTES", "frame": "0069.png"}

@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Parry demo — motion graphics</title>
+<style>
+  @font-face { font-family:'Plex Mono'; src:url('../assets/fonts/ibm-plex-mono-latin-400-normal.woff2') format('woff2'); font-weight:400; }
+  @font-face { font-family:'Plex Mono'; src:url('../assets/fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2'); font-weight:500; }
+  @font-face { font-family:'Plex Mono'; src:url('../assets/fonts/ibm-plex-mono-latin-600-normal.woff2') format('woff2'); font-weight:600; }
+  @font-face { font-family:'Instrument Sans'; src:url('../assets/fonts/instrument-sans-latin-400-normal.woff2') format('woff2'); font-weight:400; }
+  @font-face { font-family:'Instrument Sans'; src:url('../assets/fonts/instrument-sans-latin-500-normal.woff2') format('woff2'); font-weight:500; }
+  @font-face { font-family:'Instrument Sans'; src:url('../assets/fonts/instrument-sans-latin-600-normal.woff2') format('woff2'); font-weight:600; }
+
+  :root{
+    --bg:#0A0D10; --surface:#0E1318; --ink:#EAF0F4; --soft:#A7B2BB; --muted:#74838D;
+    --pass:#3DDC84; --limit:#F2B33D; --veto:#FF5C5C;
+    --line:rgba(234,240,244,0.10); --line-strong:rgba(234,240,244,0.26);
+    --field:rgba(234,240,244,0.04);
+    --mono:'Plex Mono',ui-monospace,monospace;
+    --sans:'Instrument Sans',system-ui,sans-serif;
+  }
+  html,body{margin:0;padding:0;background:#000;width:1920px;height:1080px;overflow:hidden;}
+  #stage{position:relative;width:1920px;height:1080px;background:var(--bg);overflow:hidden;
+         font-family:var(--mono);color:var(--ink);-webkit-font-smoothing:antialiased;}
+  .scene{position:absolute;inset:0;display:none;}
+  .scene.on{display:block;}
+
+  /* ground texture: a faint dot grid + a corner vignette, so MG and app footage share a ground */
+  .grid{position:absolute;inset:0;
+    background-image:radial-gradient(rgba(234,240,244,0.085) 1px, transparent 1px);
+    background-size:64px 64px;opacity:.55;}
+  .vignette{position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(120% 95% at 50% 42%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.55) 100%);}
+
+  .mono{font-family:var(--mono);}
+  .caps{text-transform:uppercase;letter-spacing:.14em;}
+  .label{font-size:30px;color:var(--muted);letter-spacing:.06em;}
+
+  /* Explicit scene geometry. Nothing is allowed to rely on absolute-position
+     static flow: deterministic rendering must produce the same layout in every browser. */
+  #hook-type{left:96px;top:660px;width:1500px;z-index:2;}
+  #stakes-crop{position:absolute;left:944px;top:150px;width:880px;height:720px;
+    overflow:hidden;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);}
+  #stakes-img{position:absolute;left:-300px;top:-430px;width:1920px;height:1080px;
+    max-width:none;transform-origin:800px 540px;}
+  #stakes-mask{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,13,16,.25),transparent 22%);pointer-events:none;}
+  #stakes-bar{position:absolute;left:0;top:90px;width:4px;height:0;background:var(--pass);}
+  #stakes-claim{left:96px;top:160px;width:790px;z-index:2;}
+  #stakes-num{position:absolute;left:96px;top:520px;font-size:96px;line-height:1;color:var(--ink);z-index:2;}
+  #stakes-hl{position:absolute;left:88px;top:610px;width:0;height:18px;background:rgba(167,178,187,.22);z-index:1;}
+  #stakes-cap{position:absolute;left:96px;top:654px;width:700px;font-size:25px;z-index:2;}
+  #scope-r1{left:96px;top:286px;width:1728px;}
+  #scope-r2{left:96px;top:442px;width:1728px;}
+  #scope-r3{left:96px;top:598px;width:1728px;}
+  #scope-r4{left:96px;top:786px;width:1728px;}
+  #term-meta{position:absolute;left:96px;top:890px;width:1728px;font-size:25px;}
+  #end-links{white-space:pre-line;}
+  #end-credit{position:absolute;left:560px;top:820px;width:1160px;font-size:22px;
+    line-height:1.55;color:var(--muted);white-space:pre-line;}
+
+  /* ---- hero type ---- */
+  .hero{position:absolute;font-family:var(--mono);font-size:76px;line-height:1.24;font-weight:400;}
+  .hero .em{color:var(--ink);}
+  .hero .dim{color:var(--soft);}
+  .hero .accent{color:var(--veto);}
+
+  /* ---- terminal ---- */
+  #term{position:absolute;left:96px;top:150px;width:1728px;height:700px;background:var(--surface);
+        border:1px solid var(--line-strong);border-radius:10px;overflow:hidden;}
+  #term .bar{height:46px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 20px;}
+  #term .dot{width:11px;height:11px;border-radius:50%;background:var(--line-strong);}
+  #term .title{margin-left:14px;font-size:22px;color:var(--muted);letter-spacing:.06em;}
+  #term .pre{position:absolute;left:28px;top:66px;font-size:23px;line-height:1.40;color:var(--soft);
+             white-space:pre;letter-spacing:.01em;}
+  #term .pre .k{color:var(--muted);}
+  #term .pre .g{color:var(--pass);}
+  #term .pre .w{color:var(--ink);}
+  #term .flash{position:absolute;left:0;right:0;top:46px;bottom:0;background:rgba(61,220,132,.12);opacity:0;pointer-events:none;}
+
+  /* ---- data beat ---- */
+  .barwrap{position:absolute;bottom:0;width:118px;background:rgba(234,240,244,.07);}
+  .barlabel{position:absolute;font-size:30px;color:var(--muted);letter-spacing:.04em;}
+  .barval{position:absolute;font-family:var(--mono);font-size:52px;color:var(--ink);font-weight:500;}
+
+  /* ---- scope panel ---- */
+  .row{position:absolute;display:grid;grid-template-columns:420px 1fr;gap:36px;align-items:baseline;}
+  .row .k{font-size:30px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;}
+  .row .v{font-size:34px;color:var(--soft);line-height:1.42;}
+  .row .v em{font-style:normal;color:var(--ink);}
+
+  svg{display:block;}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- ============================ S1 HOOK ============================ -->
+  <div class="scene" id="s-hook">
+    <div class="grid" id="hook-grid"></div>
+    <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+      <line id="hook-path" x1="96" y1="470" x2="1470" y2="470" stroke="#74838D" stroke-width="2"/>
+      <line id="hook-line" x1="1470" y1="330" x2="1470" y2="610" stroke="#EAF0F4" stroke-width="2"/>
+      <rect id="hook-packet" x="86" y="460" width="20" height="20" fill="#EAF0F4"/>
+      <rect id="hook-flash" x="1462" y="330" width="16" height="280" fill="#EAF0F4" opacity="0"/>
+    </svg>
+    <div class="hero" id="hook-type">
+      <div class="dim">Every joint command</div>
+      <div class="dim">passes <span class="em">one gate</span></div>
+      <div class="dim">before the actuator.</div>
+    </div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S2 STAKES ============================ -->
+  <div class="scene" id="s-stakes">
+    <div class="grid"></div>
+    <div id="stakes-crop">
+      <img id="stakes-img" src="../../captures/still-console.png" alt="">
+      <div id="stakes-mask"></div>
+      <div id="stakes-bar"></div>
+    </div>
+    <div class="hero" id="stakes-claim" style="font-size:52px;line-height:1.34;">
+      <div class="dim">A robot arm will happily</div>
+      <div class="dim">execute a command that</div>
+      <div class="dim">should <span class="em">never</span> have been sent.</div>
+    </div>
+    <div id="stakes-num" class="mono">100 µs</div>
+    <div id="stakes-hl"></div>
+    <div id="stakes-cap" class="label">design budget, not a guarantee</div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S3 DIAGRAM ============================ -->
+  <div class="scene" id="s-diagram">
+    <div class="grid"></div>
+    <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+      <g id="dg-nodes"></g>
+      <g id="dg-links"></g>
+      <g id="dg-verdicts"></g>
+    </svg>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S6 TERMINAL ============================ -->
+  <div class="scene" id="s-terminal">
+    <div class="grid" style="opacity:.35"></div>
+    <div id="term">
+      <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="title">qnx-target-console.log · selected QNX 8.0.0 x86_64 target output</span></div>
+      <div class="pre" id="term-pre"></div>
+      <div class="flash" id="term-flash"></div>
+    </div>
+    <div class="label" id="term-meta">artifacts/qnx-target-console.log · selected values verbatim · built by qcc for gcc_ntox86_64</div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S6 DATA BEAT ============================ -->
+  <div class="scene" id="s-data">
+    <div class="grid" style="opacity:.4"></div>
+    <div class="mono" id="data-title" style="position:absolute;left:96px;top:150px;font-size:38px;color:var(--soft);">
+      Guard latency on the target
+    </div>
+    <div class="mono" id="data-sub" style="position:absolute;left:96px;top:206px;font-size:26px;color:var(--muted);">
+      qnx-8.0-qemu-x86_64 · ClockCycles · 10,000 samples · 2026-12-12
+    </div>
+    <div id="data-bars"></div>
+    <div class="mono" id="data-budget" style="position:absolute;font-size:24px;color:var(--muted);">100 µs design budget</div>
+    <div class="mono" id="data-hog" style="position:absolute;left:96px;top:840px;font-size:28px;color:var(--muted);">
+      under a priority-1 CPU hog: p50 9.3 µs · p99 37.2 µs · p99.9 89.3 µs
+    </div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S7 ARCHITECTURE ============================ -->
+  <div class="scene" id="s-arch">
+    <div class="grid"></div>
+    <svg width="1920" height="1080" viewBox="0 0 1920 1080"><g id="arch-g"></g></svg>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S7 SCOPE ============================ -->
+  <div class="scene" id="s-scope">
+    <div class="grid" style="opacity:.5"></div>
+    <div class="mono" id="scope-head" style="position:absolute;left:96px;top:170px;font-size:40px;color:var(--soft);">
+      What Parry does not claim
+    </div>
+    <div class="row" id="scope-r1"><div class="k">What it uses</div><div class="v">
+      QNX resource manager: <em>attach</em>, <em>write</em>, <em>dev control</em> · guard scheduled sporadically at priority 60</div></div>
+    <div class="row" id="scope-r2"><div class="k">What it is not</div><div class="v">
+      <em>not adaptive partitioning</em> · QNX OS 8.0 does not provide it</div></div>
+    <div class="row" id="scope-r3"><div class="k">What is measured</div><div class="v">
+      the target's own clock: p50 9.8 µs, p99 17.2 µs, p99.9 66.1 µs · the worst sample was 1.53 ms</div></div>
+    <div class="row" id="scope-r4"><div class="k">Where to check</div><div class="v">
+      the repository: CI builds six QNX binaries, boots the target, and commits its own measurements</div></div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- ============================ S8 ENDCARD ============================ -->
+  <div class="scene" id="s-end">
+    <div class="grid" style="opacity:.5"></div>
+    <div class="mono" id="end-hero" style="position:absolute;left:96px;top:300px;font-size:66px;color:var(--ink);line-height:1.24;">
+      Every command, checked<br>before it moves.
+    </div>
+    <svg id="end-mark" width="360" height="360" viewBox="0 0 360 360" style="position:absolute;left:96px;top:520px;">
+      <line id="em-path" x1="20" y1="180" x2="330" y2="180" stroke="#74838D" stroke-width="6"/>
+      <line id="em-line" x1="250" y1="40" x2="250" y2="320" stroke="#EAF0F4" stroke-width="6"/>
+      <rect id="em-packet" x="10" y="168" width="24" height="24" fill="#EAF0F4"/>
+    </svg>
+    <div class="mono" id="end-links" style="position:absolute;left:560px;top:540px;font-size:36px;color:var(--soft);line-height:1.7;">
+      github.com/dr4ken-soul/Parry<br>parry-xi.vercel.app
+    </div>
+    <div class="mono" id="end-restraint" style="position:absolute;left:560px;top:700px;font-size:28px;color:var(--muted);">
+      Device class motion safety guard for QNX 8.0
+    </div>
+    <div class="mono" id="end-credit">MUSIC  Deliberate Thought · Kevin MacLeod (incompetech.com)
+CC BY 4.0 · source excerpt preserves the original ending</div>
+    <img id="end-logo" src="../../assets/parry-logo.png" alt="Parry"
+         style="position:absolute;left:96px;top:900px;width:104px;height:104px;object-fit:contain;opacity:0;">
+    <div class="vignette"></div>
+  </div>
+
+</div>
+
+<script>
+/* =========================================================================
+   Deterministic renderer. Every frame is a pure function of (scene, time):
+   the page is seeked, never played. Easing and motion match the storyboard.
+   ========================================================================= */
+const $ = (id) => document.getElementById(id);
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - Math.pow(2, -10 * t));
+const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const easeInCubic = (t) => t * t * t;
+// window of effect: 0 before start, 1 after end, eased in between
+const win = (t, start, dur, ease = easeOutCubic) => ease(clamp((t - start) / dur));
+const set = (id, prop, val) => { const e = $(id); if (e) e.style[prop] = val; };
+const setAttr = (id, name, val) => { const e = $(id); if (e) e.setAttribute(name, val); };
+const opacity = (id, v) => set(id, 'opacity', String(clamp(v)));
+
+const SVGNS = 'http://www.w3.org/2000/svg';
+function svgEl(tag, attrs) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  return e;
+}
+
+/* ---------------- S1 HOOK ---------------- */
+function renderHook(t) {
+  const path = 0.30, pathDur = 0.60;
+  const p = win(t, path, pathDur, easeOutExpo);
+  setAttr('hook-path', 'x2', String(lerp(96, 1470, p)));
+  // packet travels, decelerating into the gate
+  const travel = clamp((t - 0.95) / 2.05);
+  const px = lerp(96, 1460, easeInOutCubic(travel));
+  setAttr('hook-packet', 'x', String(px));
+  const l = win(t, 2.55, 0.40, easeOutCubic);
+  setAttr('hook-line', 'y1', '330');
+  setAttr('hook-line', 'y2', String(lerp(610, 330, l)));
+  // impact
+  const impact = t >= 3.00;
+  const flash = impact ? clamp(1 - (t - 3.00) / 0.12) : 0;
+  opacity('hook-flash', flash * 0.9);
+  opacity('hook-packet', impact ? clamp(1 - (t - 3.00) / 0.07) : 1);
+  // type
+  const ty = win(t, 1.55, 0.48, easeOutExpo);
+  set('hook-type', 'opacity', String(ty));
+  set('hook-type', 'transform', `translateY(${lerp(24, 0, ty)}px)`);
+  const lines = $('hook-type').children;
+  for (let i = 0; i < lines.length; i++) {
+    const l2 = win(t, 1.55 + i * 0.13, 0.48, easeOutExpo);
+    lines[i].style.opacity = String(l2);
+    lines[i].style.transform = `translateY(${lerp(20, 0, l2)}px)`;
+  }
+  // grid breathes on the downbeat (96 BPM = 1.6 s per bar)
+  const beat = (t % 1.6) / 1.6;
+  const breath = 1 + 0.015 * Math.sin(beat * Math.PI);
+  set('hook-grid', 'transform', `scale(${breath})`);
+}
+
+/* ---------------- S2 STAKES ---------------- */
+function renderStakes(t) {
+  const ty = win(t, 0.35, 0.55, easeOutExpo);
+  set('stakes-claim', 'opacity', String(ty));
+  set('stakes-claim', 'transform', `translateY(${lerp(26, 0, ty)}px)`);
+  const kids = $('stakes-claim').children;
+  for (let i = 0; i < kids.length; i++) {
+    const a = win(t, 0.35 + i * 0.10, 0.55, easeOutExpo);
+    kids[i].style.opacity = String(a);
+    kids[i].style.transform = `translateY(${lerp(16, 0, a)}px)`;
+  }
+  // console crop: a slow push-in toward the decision feed
+  const pz = win(t, 0.9, 4.6, easeInOutCubic);
+  set('stakes-crop', 'opacity', String(win(t, 0.9, 0.5)));
+  set('stakes-img', 'transform', `scale(${lerp(1.60, 1.50, pz)}) translateX(${lerp(-24, 0, pz)}px)`);
+  // active row marker draws down the feed
+  const bp = win(t, 3.9, 0.47, easeOutCubic);
+  set('stakes-bar', 'height', `${lerp(0, 420, bp)}px`);
+  // the number
+  const np = win(t, 6.1, 0.5, easeOutExpo);
+  set('stakes-num', 'opacity', String(np));
+  set('stakes-num', 'transform', `translateY(${lerp(18, 0, np)}px)`);
+  const hp = win(t, 6.9, 0.6, easeOutCubic);
+  set('stakes-hl', 'width', `${lerp(0, 268, hp)}px`);
+  set('stakes-cap', 'opacity', String(win(t, 7.3, 0.4)));
+}
+
+/* ---------------- S3 DEVICE-PATH DIAGRAM ---------------- */
+const NODES = [
+  { x: 250, label: 'CONTROLLER', sub: '3 joint commands' },
+  { x: 690, label: '/dev/parry', sub: 'resource manager' },
+  { x: 1130, label: 'GUARD', sub: 'predict · decide' },
+  { x: 1570, label: 'ACTUATOR', sub: 'plant' },
+];
+let dgBuilt = false;
+function buildDiagram() {
+  if (dgBuilt) return; dgBuilt = true;
+  const nodes = $('dg-nodes'), links = $('dg-links'), verdicts = $('dg-verdicts');
+  NODES.forEach((n, i) => {
+    const g = svgEl('g', { id: 'dg-node-' + i });
+    g.appendChild(svgEl('rect', { x: n.x - 150, y: 330, width: 300, height: 104, rx: 8,
+      fill: '#0E1318', stroke: '#EAF0F4', 'stroke-width': 2, 'stroke-opacity': 0.34 }));
+    const t1 = svgEl('text', { x: n.x, y: 372, 'text-anchor': 'middle', fill: '#EAF0F4',
+      'font-family': 'Plex Mono', 'font-size': 34, 'letter-spacing': 2, id: 'dg-lab-' + i });
+    t1.textContent = n.label;
+    const t2 = svgEl('text', { x: n.x, y: 408, 'text-anchor': 'middle', fill: '#74838D',
+      'font-family': 'Plex Mono', 'font-size': 22, id: 'dg-sub-' + i });
+    t2.textContent = n.sub;
+    g.appendChild(t1); g.appendChild(t2);
+    nodes.appendChild(g);
+  });
+  for (let i = 0; i < NODES.length - 1; i++) {
+    const a = NODES[i], b = NODES[i + 1];
+    links.appendChild(svgEl('line', { x1: a.x + 150, y1: 382, x2: b.x - 150, y2: 382,
+      stroke: '#74838D', 'stroke-width': 2, id: 'dg-link-' + i }));
+  }
+  const V = [
+    { y: 560, label: 'PASS', colour: '#3DDC84', note: 'original bytes' },
+    { y: 660, label: 'LIMIT', colour: '#F2B33D', note: 'clamped command' },
+    { y: 760, label: 'VETO', colour: '#FF5C5C', note: 'nothing forwarded' },
+  ];
+  V.forEach((v, i) => {
+    const g = svgEl('g', { id: 'dg-verdict-' + i });
+    g.appendChild(svgEl('rect', { x: 830, y: v.y, width: 600, height: 74, rx: 6,
+      fill: '#0E1318', stroke: v.colour, 'stroke-width': 2, 'stroke-opacity': 0.55, id: 'dg-vbox-' + i }));
+    const t1 = svgEl('text', { x: 866, y: v.y + 48, fill: v.colour, 'font-family': 'Plex Mono',
+      'font-size': 40, 'letter-spacing': 3, id: 'dg-vlab-' + i });
+    t1.textContent = v.label;
+    const t2 = svgEl('text', { x: 1394, y: v.y + 46, 'text-anchor': 'end', fill: '#74838D',
+      'font-family': 'Plex Mono', 'font-size': 24, id: 'dg-vnote-' + i });
+    t2.textContent = v.note;
+    g.appendChild(t1); g.appendChild(t2);
+    verdicts.appendChild(g);
+  });
+  verdicts.appendChild(svgEl('path', { id: 'dg-fan', d: 'M1130 436 L1130 500 M1130 500 L880 597 M1130 500 L880 697 M1130 500 L880 797',
+    stroke: '#74838D', 'stroke-width': 2, fill: 'none', 'stroke-opacity': 0.7 }));
+  verdicts.appendChild(svgEl('rect', { id: 'dg-veto-stamp', x: 830, y: 760, width: 600, height: 74, rx: 6,
+    fill: 'none', stroke: '#FF5C5C', 'stroke-width': 3, opacity: 0 }));
+}
+function renderDiagram(t) {
+  buildDiagram();
+  for (let i = 0; i < NODES.length; i++) {
+    const a = win(t, 0.6 + i * 0.27, 0.47, easeOutCubic);
+    const g = $('dg-node-' + i);
+    g.setAttribute('opacity', String(a));
+    const rect = g.querySelector('rect');
+    rect.setAttribute('stroke-opacity', String(0.34 * a));
+    $('dg-lab-' + i).setAttribute('fill-opacity', String(a));
+    $('dg-sub-' + i).setAttribute('fill-opacity', String(a * 0.9));
+  }
+  for (let i = 0; i < 3; i++) {
+    const a = win(t, 1.9 + i * 0.2, 0.4, easeOutCubic);
+    $('dg-link-' + i).setAttribute('stroke-opacity', String(a));
+    $('dg-link-' + i).setAttribute('x2', String(lerp(NODES[i].x + 150, NODES[i + 1].x - 150, a)));
+  }
+  // command packet runs the first two hops. Reuse one node so seeking is idempotent.
+  const run = clamp((t - 3.2) / 1.1);
+  let pkg = $('dg-packet');
+  if (!pkg) {
+    pkg = svgEl('rect', { id: 'dg-packet', width: 18, height: 18, fill: '#EAF0F4', opacity: 0 });
+    $('dg-verdicts').appendChild(pkg);
+  }
+  if (run > 0 && run < 1) {
+    const x = run < 0.5 ? lerp(400, 540, run * 2) : lerp(840, 980, (run - 0.5) * 2);
+    pkg.setAttribute('x', String(x)); pkg.setAttribute('y', '373');
+    pkg.setAttribute('opacity', '1');
+  } else {
+    pkg.setAttribute('opacity', '0');
+  }
+  // fan-out to the three verdicts
+  const fan = win(t, 4.6, 0.6, easeOutCubic);
+  const fanEl = $('dg-fan');
+  fanEl.setAttribute('stroke-opacity', String(0.7 * fan));
+  for (let i = 0; i < 3; i++) {
+    const a = win(t, 4.9 + i * 0.12, 0.4, easeOutCubic);
+    const g = $('dg-verdict-' + i);
+    g.setAttribute('opacity', String(a));
+    $('dg-vbox-' + i).setAttribute('stroke-opacity', String(0.55 * a));
+    if (i === 2) {
+      // VETO slams in
+      const s = win(t, 5.5, 0.3, easeOutExpo);
+      g.setAttribute('transform', `rotate(-4 1130 797) translate(${(1 - s) * 18}px, ${(1 - s) * -10}px) scale(${lerp(1.06, 1, s)})`);
+      const st = $('dg-veto-stamp');
+      st.setAttribute('opacity', String(win(t, 5.5, 0.18) * (1 - clamp((t - 7.4) / 0.5))));
+    }
+  }
+  // the command stops at VETO: the actuator link never receives it
+}
+
+/* ---------------- S6 TERMINAL ---------------- */
+const TERM_LINES = [
+  ['k', 'QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64'],
+  ['k', 'PARRY_TARGET_START'],
+  ['k', 'PARRY_LATENCY_BEGIN'],
+  ['w', '"source":"actual-qnx-run", "samples":10000'],
+  ['w', '"p50_ns":9835, "p99_ns":17194, "p999_ns":66060'],
+  ['w', '"max_ns":1528413'],
+  ['k', 'PARRY_LATENCY_END'],
+  ['k', 'PARRY_SCHED_BEGIN'],
+  ['w', '"strategy":"priority-scheduling-not-aps"'],
+  ['w', '"guard_policy":"SCHED_SPORADIC", "guard_priority":60'],
+  ['w', '"p50_ns":9323, "p99_ns":37205, "p999_ns":89329'],
+  ['k', 'PARRY_SCHED_END'],
+  ['k', 'PARRY_RESMGR_BEGIN'],
+  ['w', 'parry_resmgr: scheduling=SCHED_SPORADIC priority=60'],
+  ['w', '/dev/parry'],
+  ['g', 'qnx_devctl_client: raw passthrough, safe pass, exact limit, veto, stats: PASS'],
+  ['k', 'PARRY_RESMGR_END'],
+  ['k', 'PARRY_TARGET_END'],
+];
+function renderTerminal(t) {
+  const per = 0.42;            // seconds per line
+  const shown = Math.floor(t / per);
+  let html = '';
+  for (let i = 0; i < Math.min(shown, TERM_LINES.length); i++) {
+    const [cls, txt] = TERM_LINES[i];
+    const partial = (i === shown - 1) ? Math.floor(((t % per) / per) * txt.length) : txt.length;
+    html += `<span class="${cls}">${txt.slice(0, partial)}</span>\n`;
+  }
+  $('term-pre').innerHTML = html;
+  const passLine = TERM_LINES.findIndex(([c]) => c === 'g');
+  const flash = shown > passLine ? clamp(1 - (t - (passLine + 1) * per) / 0.25) : 0;
+  opacity('term-flash', flash * 0.85);
+  set('term-meta', 'opacity', String(win(t, 1.2, 0.5)));
+}
+
+/* ---------------- S6 DATA BEAT ---------------- */
+const DATA = [
+  { label: 'p50', value: 9.8, text: '9.8 µs' },
+  { label: 'p99', value: 17.2, text: '17.2 µs' },
+  { label: 'p99.9', value: 66.1, text: '66.1 µs' },
+];
+let dataBuilt = false;
+function buildData() {
+  if (dataBuilt) return; dataBuilt = true;
+  const host = $('data-bars');
+  const baseY = 700, maxH = 380, scale = maxH / 100; // 100 µs axis
+  DATA.forEach((d, i) => {
+    const x = 240 + i * 300;
+    const wrap = document.createElement('div');
+    wrap.className = 'barwrap';
+    wrap.id = 'db-wrap-' + i;
+    wrap.style.left = x + 'px'; wrap.style.height = (d.value * scale) + 'px';
+    wrap.style.bottom = (1080 - baseY) + 'px';
+    host.appendChild(wrap);
+    const lab = document.createElement('div');
+    lab.className = 'barlabel'; lab.id = 'db-lab-' + i;
+    lab.style.left = x + 'px'; lab.style.top = (baseY + 22) + 'px';
+    lab.textContent = d.label;
+    host.appendChild(lab);
+    const val = document.createElement('div');
+    val.className = 'barval'; val.id = 'db-val-' + i;
+    val.style.left = x + 'px'; val.style.top = (baseY - d.value * scale - 78) + 'px';
+    val.textContent = d.text;
+    host.appendChild(val);
+  });
+  // budget line at 100 µs
+  const line = document.createElement('div');
+  line.id = 'db-budget'; line.style.position = 'absolute';
+  line.style.left = '160px'; line.style.top = (baseY - maxH - 18) + 'px';
+  line.style.width = '1000px'; line.style.height = '1px';
+  line.style.background = 'rgba(234,240,244,.26)';
+  host.appendChild(line);
+  const lab = document.createElement('div');
+  lab.id = 'db-budget-lab'; lab.style.position = 'absolute';
+  lab.style.left = '160px'; lab.style.top = (baseY - maxH - 52) + 'px';
+  lab.style.font = '24px "Plex Mono"'; lab.style.color = '#74838D';
+  lab.textContent = '100 µs design budget';
+  host.appendChild(lab);
+  // worst sample marker, beyond the axis, in veto colour
+  const mx = document.createElement('div');
+  mx.id = 'db-max'; mx.style.position = 'absolute';
+  mx.style.left = '1180px'; mx.style.top = (baseY - 210) + 'px';
+  mx.style.width = '3px'; mx.style.height = '150px'; mx.style.background = '#FF5C5C';
+  host.appendChild(mx);
+  const mt = document.createElement('div');
+  mt.id = 'db-max-text'; mt.style.position = 'absolute';
+  mt.style.left = '1200px'; mt.style.top = (baseY - 240) + 'px';
+  mt.style.font = '30px "Plex Mono"'; mt.style.color = '#FF5C5C';
+  mt.innerHTML = 'max 1.53 ms<br><span style="color:#74838D;font-size:24px">worst single sample</span>';
+  host.appendChild(mt);
+}
+function renderData(t) {
+  buildData();
+  set('data-title', 'opacity', String(win(t, 0.2, 0.5, easeOutExpo)));
+  set('data-sub', 'opacity', String(win(t, 0.35, 0.5, easeOutExpo)));
+  const scale = 380 / 100, baseY = 700;
+  DATA.forEach((d, i) => {
+    const a = win(t, 0.9 + i * 0.2, 0.67, easeOutExpo);
+    const h = d.value * scale * a;
+    $('db-wrap-' + i).style.height = h + 'px';
+    $('db-wrap-' + i).style.background = (i === 2) ? 'rgba(234,240,244,.55)' : 'rgba(234,240,244,.20)';
+    $('db-val-' + i).style.top = (baseY - h - 78) + 'px';
+    $('db-val-' + i).style.opacity = String(win(t, 1.1 + i * 0.2, 0.4));
+    $('db-lab-' + i).style.opacity = String(win(t, 0.9 + i * 0.2, 0.4));
+  });
+  const bl = win(t, 1.2, 0.5);
+  $('db-budget').style.opacity = String(bl);
+  $('db-budget-lab').style.opacity = String(bl);
+  const mx = win(t, 2.6, 0.5, easeOutExpo);
+  $('db-max').style.height = (150 * mx) + 'px';
+  $('db-max').style.opacity = String(mx);
+  $('db-max-text').style.opacity = String(win(t, 2.7, 0.45));
+  $('db-max-text').style.transform = `translateX(${lerp(24, 0, mx)}px)`;
+  set('data-hog', 'opacity', String(win(t, 3.4, 0.6)));
+}
+
+/* ---------------- S7 ARCHITECTURE ---------------- */
+let archBuilt = false;
+function buildArch() {
+  if (archBuilt) return; archBuilt = true;
+  const g = $('arch-g');
+  const N = [
+    { x: 300, label: 'CONTROLLER', sub: 'motion commands' },
+    { x: 960, label: '/dev/parry', sub: 'resmgr_attach · iofunc · devctl\nSCHED_SPORADIC · priority 60' },
+    { x: 1620, label: 'PLANT', sub: 'actuator path' },
+  ];
+  N.forEach((n, i) => {
+    const gg = svgEl('g', { id: 'ar-node-' + i });
+    gg.appendChild(svgEl('rect', { x: n.x - 250, y: 330, width: 500, height: 140, rx: 8,
+      fill: '#0E1318', stroke: '#EAF0F4', 'stroke-width': 2, 'stroke-opacity': 0.34 }));
+    const t1 = svgEl('text', { x: n.x, y: 378, 'text-anchor': 'middle', fill: '#EAF0F4',
+      'font-family': 'Plex Mono', 'font-size': 36, 'letter-spacing': 2, id: 'ar-lab-' + i });
+    t1.textContent = n.label;
+    gg.appendChild(t1);
+    n.sub.split('\n').forEach((s, j) => {
+      const t2 = svgEl('text', { x: n.x, y: 420 + j * 32, 'text-anchor': 'middle', fill: '#74838D',
+        'font-family': 'Plex Mono', 'font-size': 24, id: 'ar-sub-' + i + '-' + j });
+      t2.textContent = s;
+      gg.appendChild(t2);
+    });
+    g.appendChild(gg);
+  });
+  g.appendChild(svgEl('line', { id: 'ar-link-0', x1: 550, y1: 400, x2: 710, y2: 400, stroke: '#74838D', 'stroke-width': 2 }));
+  g.appendChild(svgEl('line', { id: 'ar-link-1', x1: 1210, y1: 400, x2: 1370, y2: 400, stroke: '#74838D', 'stroke-width': 2 }));
+  const notes = [
+    { x: 960, y: 560, text: 'ClockCycles() timing', id: 'ar-n0' },
+    { x: 960, y: 606, text: 'slog2 structured logging', id: 'ar-n1' },
+  ];
+  notes.forEach((n) => {
+    const t = svgEl('text', { x: n.x, y: n.y, 'text-anchor': 'middle', fill: '#A7B2BB',
+      'font-family': 'Plex Mono', 'font-size': 26, id: n.id, opacity: 0 });
+    t.textContent = n.text;
+    g.appendChild(t);
+  });
+}
+function renderArch(t) {
+  buildArch();
+  for (let i = 0; i < 3; i++) {
+    const a = win(t, 0.5 + i * 0.3, 0.5, easeOutCubic);
+    $('ar-node-' + i).setAttribute('opacity', String(a));
+  }
+  for (let i = 0; i < 2; i++) {
+    const a = win(t, 1.6 + i * 0.25, 0.4, easeOutCubic);
+    $('ar-link-' + i).setAttribute('stroke-opacity', String(a));
+  }
+  $('ar-n0').setAttribute('opacity', String(win(t, 2.6, 0.5)));
+  $('ar-n1').setAttribute('opacity', String(win(t, 2.9, 0.5)));
+}
+
+/* ---------------- S7 SCOPE ---------------- */
+function renderScope(t) {
+  set('scope-head', 'opacity', String(win(t, 0.2, 0.5, easeOutExpo)));
+  const rows = [['scope-r1', 0.9], ['scope-r2', 2.0], ['scope-r3', 3.1], ['scope-r4', 7.6]];
+  rows.forEach(([id, at]) => {
+    const a = win(t, at, 0.4, easeOutExpo);
+    const e = $(id);
+    e.style.opacity = String(a);
+    e.style.transform = `translateY(${lerp(16, 0, a)}px)`;
+  });
+}
+
+/* ---------------- S8 ENDCARD ---------------- */
+function renderEnd(t) {
+  const hp = win(t, 0.3, 0.5, easeOutExpo);
+  set('end-hero', 'opacity', String(hp));
+  set('end-hero', 'transform', `translateY(${lerp(18, 0, hp)}px)`);
+  // the mark is built: command path, then the interception line crosses it
+  const p = win(t, 1.2, 0.4, easeOutCubic);
+  setAttr('em-path', 'x2', String(lerp(20, 330, p)));
+  const l = win(t, 1.9, 0.27, easeOutCubic);
+  setAttr('em-line', 'y1', '40');
+  setAttr('em-line', 'y2', String(lerp(40, 320, l)));
+  const run = clamp((t - 1.5) / 1.0);
+  setAttr('em-packet', 'x', String(lerp(20, 236, easeInOutCubic(run))));
+  const impact = t >= 2.5;
+  opacity('em-packet', impact ? clamp(1 - (t - 2.5) / 0.08) : 1);
+  // links type on
+  const txt = 'github.com/dr4ken-soul/Parry\nparry-xi.vercel.app';
+  const total = txt.length;
+  const n = Math.floor(clamp((t - 3.1) / 1.4) * total);
+  $('end-links').textContent = txt.slice(0, n);
+  $('end-links').style.opacity = String(win(t, 3.1, 0.3));
+  set('end-restraint', 'opacity', String(win(t, 4.2, 0.5)));
+  set('end-credit', 'opacity', String(win(t, 4.4, 0.5)));
+  set('end-logo', 'opacity', String(win(t, 4.6, 0.6)));
+}
+
+/* ---------------- registry ---------------- */
+const RENDERERS = {
+  hook: renderHook, stakes: renderStakes, diagram: renderDiagram, terminal: renderTerminal,
+  data: renderData, arch: renderArch, scope: renderScope, end: renderEnd,
+};
+window.SCENES = Object.keys(RENDERERS);
+window.seek = function (name, t) {
+  document.querySelectorAll('.scene').forEach((s) => s.classList.remove('on'));
+  const scene = $('s-' + name);
+  if (!scene) throw new Error('unknown scene ' + name);
+  scene.classList.add('on');
+  RENDERERS[name](t);
+  return true;
+};
+window.seek('hook', 0);
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+frame:0    pts:844800  pts_time:0.55
+lavfi.scene_score=0.436607
+frame:1    pts:870400  pts_time:0.566667
+lavfi.scene_score=0.108872
+frame:2    pts:1612800 pts_time:1.05
+lavfi.scene_score=0.181438
+frame:3    pts:2739200 pts_time:1.783333
+lavfi.scene_score=0.915895
+frame:4    pts:2764800 pts_time:1.8
+lavfi.scene_score=0.099140
+frame:5    pts:3660800 pts_time:2.383333
+lavfi.scene_score=0.462002
+frame:6    pts:3686400 pts_time:2.4
+lavfi.scene_score=0.112692
+frame:7    pts:5452800 pts_time:3.55
+lavfi.scene_score=0.182835
+frame:8    pts:6169600 pts_time:4.016667
+lavfi.scene_score=0.967678
+frame:9    pts:6195200 pts_time:4.033333
+lavfi.scene_score=0.096803
+frame:10   pts:6681600 pts_time:4.35
+lavfi.scene_score=0.383983
+frame:11   pts:6707200 pts_time:4.366667
+lavfi.scene_score=0.092954
+frame:12   pts:7603200 pts_time:4.95
+lavfi.scene_score=0.543009
+frame:13   pts:8089600 pts_time:5.266667
+lavfi.scene_score=0.124403
+frame:14   pts:32947200 pts_time:21.45
+lavfi.scene_score=0.066146
+frame:15   pts:51686400 pts_time:33.65
+lavfi.scene_score=0.998896
+frame:16   pts:51712000 pts_time:33.666667
+lavfi.scene_score=0.134807
+frame:17   pts:52531200 pts_time:34.2
+lavfi.scene_score=0.369124
+frame:18   pts:52556800 pts_time:34.216667
+lavfi.scene_score=0.088102
+frame:19   pts:53376000 pts_time:34.75
+lavfi.scene_score=0.572447
+frame:20   pts:53401600 pts_time:34.766667
+lavfi.scene_score=0.142495
+frame:21   pts:54220800 pts_time:35.3
+lavfi.scene_score=0.425996
+frame:22   pts:54246400 pts_time:35.316667
+lavfi.scene_score=0.085804
+frame:23   pts:55065600 pts_time:35.85
+lavfi.scene_score=0.347347
+frame:24   pts:71270400 pts_time:46.4
+lavfi.scene_score=0.136426
+frame:25   pts:71296000 pts_time:46.416667
+lavfi.scene_score=0.069627
+frame:26   pts:79488000 pts_time:51.75
+lavfi.scene_score=0.091049
+frame:27   pts:80435200 pts_time:52.366667
+lavfi.scene_score=0.963222
+frame:28   pts:80460800 pts_time:52.383333
+lavfi.scene_score=0.084936
+frame:29   pts:81484800 pts_time:53.05
+lavfi.scene_score=0.439796
+frame:30   pts:81510400 pts_time:53.066667
+lavfi.scene_score=0.081831
+frame:31   pts:82124800 pts_time:53.466667
+lavfi.scene_score=0.172150
+frame:32   pts:82150400 pts_time:53.483333
+lavfi.scene_score=0.074016
+frame:33   pts:83686400 pts_time:54.483333
+lavfi.scene_score=0.120136

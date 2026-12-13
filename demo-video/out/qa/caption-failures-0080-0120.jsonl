@@ -1,0 +1,3 @@
+{"t": 82, "field": "title", "expected": "The device path passes on QNX.", "frame": "0083.png"}
+{"t": 86, "field": "title", "expected": "The device path passes on QNX.", "frame": "0087.png"}
+{"t": 118, "field": "evidence", "expected": "REAL APP \u00b7 HOST TELEMETRY", "frame": "0119.png"}

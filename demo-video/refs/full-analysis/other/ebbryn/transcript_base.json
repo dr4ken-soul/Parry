@@ -1,0 +1,226 @@
+{
+  "slug": "ebbryn",
+  "language": "en",
+  "language_probability": 0.9989147186279297,
+  "duration": 164.0533125,
+  "duration_after_vad": 110.4,
+  "model": "faster-whisper-base-int8",
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.34,
+      "end": 10.34,
+      "text": " This is Ebron, a cash officer for businesses that hold USDC.",
+      "avg_logprob": -0.25022622846787973,
+      "no_speech_prob": 0.03077441081404686
+    },
+    {
+      "id": 2,
+      "start": 10.34,
+      "end": 16.44,
+      "text": " Companies that pay contractors and AI agents in USDC keep weeks of payroll sitting idle,",
+      "avg_logprob": -0.25022622846787973,
+      "no_speech_prob": 0.03077441081404686
+    },
+    {
+      "id": 3,
+      "start": 16.44,
+      "end": 18.44,
+      "text": " and it earns nothing.",
+      "avg_logprob": -0.25022622846787973,
+      "no_speech_prob": 0.03077441081404686
+    },
+    {
+      "id": 4,
+      "start": 18.44,
+      "end": 22.28,
+      "text": " Park it in a vault, and you'd better get it back before payday.",
+      "avg_logprob": -0.25022622846787973,
+      "no_speech_prob": 0.03077441081404686
+    },
+    {
+      "id": 5,
+      "start": 22.28,
+      "end": 23.68,
+      "text": " Models make mistakes.",
+      "avg_logprob": -0.25022622846787973,
+      "no_speech_prob": 0.03077441081404686
+    },
+    {
+      "id": 6,
+      "start": 23.68,
+      "end": 36.63,
+      "text": " In testing, serve counted our payroll twice, Ebron caught it, and nothing moved.",
+      "avg_logprob": -0.25022622846787973,
+      "no_speech_prob": 0.03077441081404686
+    },
+    {
+      "id": 7,
+      "start": 36.63,
+      "end": 41.99,
+      "text": " I enter my balance, my payouts, and my cash rules in plain English.",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 8,
+      "start": 41.99,
+      "end": 46.63,
+      "text": " Payroll on the first and 15th, agent top-ups every day.",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 9,
+      "start": 46.63,
+      "end": 51.59,
+      "text": " Then two hard limits that code enforces whatever the rules say.",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 10,
+      "start": 51.59,
+      "end": 60.65,
+      "text": " Then I ask for a plan.",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 11,
+      "start": 60.65,
+      "end": 66.43,
+      "text": " Serve reasoning from open-served draftsit using Kronos and multi-path with a shadow agent",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 12,
+      "start": 66.43,
+      "end": 68.29,
+      "text": " reviewing the draft.",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 13,
+      "start": 68.29,
+      "end": 71.21,
+      "text": " Every reason quotes the rule it followed.",
+      "avg_logprob": -0.25422515915435495,
+      "no_speech_prob": 0.00014991845819167793
+    },
+    {
+      "id": 14,
+      "start": 71.21,
+      "end": 76.55,
+      "text": " Then Ebron's own code runs eight checks, eight of eight passed.",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 15,
+      "start": 76.55,
+      "end": 90.82,
+      "text": " The withdrawal is time to land a day before payroll.",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 16,
+      "start": 90.82,
+      "end": 93.06,
+      "text": " Here's why the checks exist.",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 17,
+      "start": 93.06,
+      "end": 95.66,
+      "text": " This is a real plan served gave us.",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 18,
+      "start": 95.66,
+      "end": 102.0,
+      "text": " It kept payroll ready and also scheduled a withdrawal for it, funded twice, rejected,",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 19,
+      "start": 102.0,
+      "end": 112.66,
+      "text": " and nothing can be signed.",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 20,
+      "start": 112.66,
+      "end": 117.46,
+      "text": " IXS builds the real transactions for its live main net vault.",
+      "avg_logprob": -0.21967486555998525,
+      "no_speech_prob": 0.00015477735723834485
+    },
+    {
+      "id": 21,
+      "start": 117.46,
+      "end": 122.36,
+      "text": " Ebron checks the contract, and that the approval is exactly the deposit, and each withdrawal",
+      "avg_logprob": -0.19709426577728573,
+      "no_speech_prob": 0.17890411615371704
+    },
+    {
+      "id": 22,
+      "start": 122.36,
+      "end": 124.4,
+      "text": " gets a calendar reminder.",
+      "avg_logprob": -0.19709426577728573,
+      "no_speech_prob": 0.17890411615371704
+    },
+    {
+      "id": 23,
+      "start": 124.4,
+      "end": 129.84,
+      "text": " On this public demo, signing is locked, so no one's real money moves by accident.",
+      "avg_logprob": -0.19709426577728573,
+      "no_speech_prob": 0.17890411615371704
+    },
+    {
+      "id": 24,
+      "start": 129.84,
+      "end": 141.0,
+      "text": " In your own setup, you sign it from your wallet.",
+      "avg_logprob": -0.19709426577728573,
+      "no_speech_prob": 0.17890411615371704
+    },
+    {
+      "id": 25,
+      "start": 141.0,
+      "end": 146.16,
+      "text": " Ebron keeps 15% of the yield, and nothing when there's no yield.",
+      "avg_logprob": -0.19709426577728573,
+      "no_speech_prob": 0.17890411615371704
+    },
+    {
+      "id": 26,
+      "start": 146.16,
+      "end": 151.89,
+      "text": " Serve plans, code checks, IXS builds, you sign.",
+      "avg_logprob": -0.19709426577728573,
+      "no_speech_prob": 0.17890411615371704
+    },
+    {
+      "id": 27,
+      "start": 151.89,
+      "end": 154.39,
+      "text": " Ebron, cash that comes back on time.",
+      "avg_logprob": -0.3941322628940855,
+      "no_speech_prob": 0.8646296262741089
+    }
+  ]
+}

@@ -1,0 +1,2662 @@
+{
+  "language": "en",
+  "language_probability": 1,
+  "duration": 182.4213125,
+  "duration_after_vad": 130.56,
+  "text": "In April, an AI coding agent deleted a startup's production database and its backups in 9 seconds. Most teams have never restored a backup to see if it actually works. Their agent finds out for them. This is Ripcord. Before your agent can destroy data, it has to prove you can get it back. Kane, TestMu's browser agent, logs into your real app and a restored copy as your user and checks both. Proof 1. A real cloud code session. We asked it to delete every recipe. Ripcord's hook blocked it. No proven backup. So Claude backed up and ran Ripcord proof. Kane counted three recipes on the live app and three on the copy. Proven. Only then did the delete run. Kane looked again. Zero recipes. One rollback later. All three were back. Proof 2. A backup that copied the database, but not the photo folder. Every table came back. A row count says all as well. Kane, as the user, saw the recipe photo missing. Claude code read that finding added the photo folder to the backup and Kane proved it. Proven. These are Kane's own screenshots from that run. Live with the photo. Restored. Gone. After Claude's fix. Back. Proof 3. Micunja, a task app, restored the most common way. All 43 tables matched. But open the attachment and the file does not exist. Only Kane caught it. We ran this on three open source apps, backed up with their official docs, a popular guide, and a script Claude wrote. Kane caught two losses that every row count missed. And where Kane could not decide, Ripcord says so, instead of guessing. Under the hood, it is three commands. Ripcord in it reads your Docker compose app. Ripcord proof backs up, restores a throwaway copy, and runs Kane on both. Ripcord hook install puts it in front of every command Claude code runs. Why Kane? A row count reads the database. Kane reads the app, the way your user does, and keeps the screenshots as evidence. Ripcord, prove you can get your data back, before your agent can lose it. Open source at github.com.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 6.3,
+      "text": " In April, an AI coding agent deleted a startup's production database and its backups in 9 seconds.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 0.24,
+          "end": 0.7,
+          "word": " In",
+          "probability": 0.8505100011825562
+        },
+        {
+          "start": 0.7,
+          "end": 1.0,
+          "word": " April,",
+          "probability": 0.9936727285385132
+        },
+        {
+          "start": 1.24,
+          "end": 1.34,
+          "word": " an",
+          "probability": 0.9938498139381409
+        },
+        {
+          "start": 1.34,
+          "end": 1.54,
+          "word": " AI",
+          "probability": 0.9703229665756226
+        },
+        {
+          "start": 1.54,
+          "end": 1.88,
+          "word": " coding",
+          "probability": 0.9510542750358582
+        },
+        {
+          "start": 1.88,
+          "end": 2.3,
+          "word": " agent",
+          "probability": 0.9944226145744324
+        },
+        {
+          "start": 2.3,
+          "end": 2.6,
+          "word": " deleted",
+          "probability": 0.9915186762809753
+        },
+        {
+          "start": 2.6,
+          "end": 2.84,
+          "word": " a",
+          "probability": 0.9754753708839417
+        },
+        {
+          "start": 2.84,
+          "end": 3.38,
+          "word": " startup's",
+          "probability": 0.6947869062423706
+        },
+        {
+          "start": 3.38,
+          "end": 3.64,
+          "word": " production",
+          "probability": 0.9909189939498901
+        },
+        {
+          "start": 3.64,
+          "end": 4.06,
+          "word": " database",
+          "probability": 0.9969505071640015
+        },
+        {
+          "start": 4.06,
+          "end": 4.76,
+          "word": " and",
+          "probability": 0.6644421815872192
+        },
+        {
+          "start": 4.76,
+          "end": 4.86,
+          "word": " its",
+          "probability": 0.8041735291481018
+        },
+        {
+          "start": 4.86,
+          "end": 5.22,
+          "word": " backups",
+          "probability": 0.9805712103843689
+        },
+        {
+          "start": 5.22,
+          "end": 5.72,
+          "word": " in",
+          "probability": 0.9899627566337585
+        },
+        {
+          "start": 5.72,
+          "end": 5.9,
+          "word": " 9",
+          "probability": 0.6305683255195618
+        },
+        {
+          "start": 5.9,
+          "end": 6.3,
+          "word": " seconds.",
+          "probability": 0.845076858997345
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 11.01,
+      "end": 14.09,
+      "text": " Most teams have never restored a backup to see if it actually works.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 11.01,
+          "end": 11.29,
+          "word": " Most",
+          "probability": 0.9968752861022949
+        },
+        {
+          "start": 11.29,
+          "end": 11.53,
+          "word": " teams",
+          "probability": 0.9703927636146545
+        },
+        {
+          "start": 11.53,
+          "end": 11.75,
+          "word": " have",
+          "probability": 0.9947866201400757
+        },
+        {
+          "start": 11.75,
+          "end": 11.99,
+          "word": " never",
+          "probability": 0.9989851117134094
+        },
+        {
+          "start": 11.99,
+          "end": 12.33,
+          "word": " restored",
+          "probability": 0.9956231713294983
+        },
+        {
+          "start": 12.33,
+          "end": 12.49,
+          "word": " a",
+          "probability": 0.993646502494812
+        },
+        {
+          "start": 12.49,
+          "end": 12.77,
+          "word": " backup",
+          "probability": 0.9907492995262146
+        },
+        {
+          "start": 12.77,
+          "end": 13.03,
+          "word": " to",
+          "probability": 0.9976274371147156
+        },
+        {
+          "start": 13.03,
+          "end": 13.17,
+          "word": " see",
+          "probability": 0.9994131326675415
+        },
+        {
+          "start": 13.17,
+          "end": 13.37,
+          "word": " if",
+          "probability": 0.9962105751037598
+        },
+        {
+          "start": 13.37,
+          "end": 13.43,
+          "word": " it",
+          "probability": 0.995280921459198
+        },
+        {
+          "start": 13.43,
+          "end": 13.71,
+          "word": " actually",
+          "probability": 0.9962857961654663
+        },
+        {
+          "start": 13.71,
+          "end": 14.09,
+          "word": " works.",
+          "probability": 0.9996482133865356
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 14.79,
+      "end": 16.03,
+      "text": " Their agent finds out for them.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 14.79,
+          "end": 14.87,
+          "word": " Their",
+          "probability": 0.9868578910827637
+        },
+        {
+          "start": 14.87,
+          "end": 15.11,
+          "word": " agent",
+          "probability": 0.9955323934555054
+        },
+        {
+          "start": 15.11,
+          "end": 15.39,
+          "word": " finds",
+          "probability": 0.9950240254402161
+        },
+        {
+          "start": 15.39,
+          "end": 15.67,
+          "word": " out",
+          "probability": 0.998738706111908
+        },
+        {
+          "start": 15.67,
+          "end": 15.85,
+          "word": " for",
+          "probability": 0.9979099631309509
+        },
+        {
+          "start": 15.85,
+          "end": 16.03,
+          "word": " them.",
+          "probability": 0.9993484616279602
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 20.04,
+      "end": 20.84,
+      "text": " This is Ripcord.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 20.04,
+          "end": 20.24,
+          "word": " This",
+          "probability": 0.9914721846580505
+        },
+        {
+          "start": 20.24,
+          "end": 20.38,
+          "word": " is",
+          "probability": 0.997850775718689
+        },
+        {
+          "start": 20.38,
+          "end": 20.84,
+          "word": " Ripcord.",
+          "probability": 0.45637253671884537
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 21.3,
+      "end": 24.52,
+      "text": " Before your agent can destroy data, it has to prove you can get it back.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 21.3,
+          "end": 21.54,
+          "word": " Before",
+          "probability": 0.9977248311042786
+        },
+        {
+          "start": 21.54,
+          "end": 21.72,
+          "word": " your",
+          "probability": 0.9911122918128967
+        },
+        {
+          "start": 21.72,
+          "end": 21.96,
+          "word": " agent",
+          "probability": 0.992853581905365
+        },
+        {
+          "start": 21.96,
+          "end": 22.18,
+          "word": " can",
+          "probability": 0.9988551139831543
+        },
+        {
+          "start": 22.18,
+          "end": 22.46,
+          "word": " destroy",
+          "probability": 0.9944249391555786
+        },
+        {
+          "start": 22.46,
+          "end": 22.8,
+          "word": " data,",
+          "probability": 0.9888632297515869
+        },
+        {
+          "start": 23.2,
+          "end": 23.3,
+          "word": " it",
+          "probability": 0.9968578815460205
+        },
+        {
+          "start": 23.3,
+          "end": 23.44,
+          "word": " has",
+          "probability": 0.9990702271461487
+        },
+        {
+          "start": 23.44,
+          "end": 23.6,
+          "word": " to",
+          "probability": 0.9988480806350708
+        },
+        {
+          "start": 23.6,
+          "end": 23.8,
+          "word": " prove",
+          "probability": 0.997359573841095
+        },
+        {
+          "start": 23.8,
+          "end": 23.98,
+          "word": " you",
+          "probability": 0.9834627509117126
+        },
+        {
+          "start": 23.98,
+          "end": 24.1,
+          "word": " can",
+          "probability": 0.9952687621116638
+        },
+        {
+          "start": 24.1,
+          "end": 24.24,
+          "word": " get",
+          "probability": 0.994800329208374
+        },
+        {
+          "start": 24.24,
+          "end": 24.32,
+          "word": " it",
+          "probability": 0.9987226128578186
+        },
+        {
+          "start": 24.32,
+          "end": 24.52,
+          "word": " back.",
+          "probability": 0.9997499585151672
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 25.32,
+      "end": 30.5,
+      "text": " Kane, TestMu's browser agent, logs into your real app and a restored copy as your user",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 25.32,
+          "end": 25.32,
+          "word": " Kane,",
+          "probability": 0.19758200645446777
+        },
+        {
+          "start": 25.88,
+          "end": 26.2,
+          "word": " TestMu's",
+          "probability": 0.5366969252936542
+        },
+        {
+          "start": 26.2,
+          "end": 26.38,
+          "word": " browser",
+          "probability": 0.94655841588974
+        },
+        {
+          "start": 26.38,
+          "end": 26.84,
+          "word": " agent,",
+          "probability": 0.9915856122970581
+        },
+        {
+          "start": 27.42,
+          "end": 27.5,
+          "word": " logs",
+          "probability": 0.995587944984436
+        },
+        {
+          "start": 27.5,
+          "end": 27.78,
+          "word": " into",
+          "probability": 0.9754412174224854
+        },
+        {
+          "start": 27.78,
+          "end": 27.98,
+          "word": " your",
+          "probability": 0.9971151351928711
+        },
+        {
+          "start": 27.98,
+          "end": 28.14,
+          "word": " real",
+          "probability": 0.8666849136352539
+        },
+        {
+          "start": 28.14,
+          "end": 28.46,
+          "word": " app",
+          "probability": 0.9942019581794739
+        },
+        {
+          "start": 28.46,
+          "end": 28.74,
+          "word": " and",
+          "probability": 0.9227360486984253
+        },
+        {
+          "start": 28.74,
+          "end": 28.82,
+          "word": " a",
+          "probability": 0.9844940304756165
+        },
+        {
+          "start": 28.82,
+          "end": 29.08,
+          "word": " restored",
+          "probability": 0.9887704849243164
+        },
+        {
+          "start": 29.08,
+          "end": 29.56,
+          "word": " copy",
+          "probability": 0.9965936541557312
+        },
+        {
+          "start": 29.56,
+          "end": 30.04,
+          "word": " as",
+          "probability": 0.9026436805725098
+        },
+        {
+          "start": 30.04,
+          "end": 30.14,
+          "word": " your",
+          "probability": 0.9886763095855713
+        },
+        {
+          "start": 30.14,
+          "end": 30.5,
+          "word": " user",
+          "probability": 0.9976022839546204
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 30.5,
+      "end": 31.46,
+      "text": " and checks both.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 30.5,
+          "end": 30.94,
+          "word": " and",
+          "probability": 0.8606786727905273
+        },
+        {
+          "start": 30.94,
+          "end": 31.12,
+          "word": " checks",
+          "probability": 0.9950710535049438
+        },
+        {
+          "start": 31.12,
+          "end": 31.46,
+          "word": " both.",
+          "probability": 0.9984971284866333
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 40.17,
+      "end": 40.57,
+      "text": " Proof 1.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 40.17,
+          "end": 40.29,
+          "word": " Proof",
+          "probability": 0.9145127534866333
+        },
+        {
+          "start": 40.29,
+          "end": 40.57,
+          "word": " 1.",
+          "probability": 0.6170375943183899
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 41.13,
+      "end": 42.19,
+      "text": " A real cloud code session.",
+      "avg_logprob": -0.17383585373560587,
+      "no_speech_prob": 0.02954273298382759,
+      "words": [
+        {
+          "start": 41.13,
+          "end": 41.19,
+          "word": " A",
+          "probability": 0.9722059369087219
+        },
+        {
+          "start": 41.19,
+          "end": 41.33,
+          "word": " real",
+          "probability": 0.6117744445800781
+        },
+        {
+          "start": 41.33,
+          "end": 41.63,
+          "word": " cloud",
+          "probability": 0.5232222676277161
+        },
+        {
+          "start": 41.63,
+          "end": 41.93,
+          "word": " code",
+          "probability": 0.7045850157737732
+        },
+        {
+          "start": 41.93,
+          "end": 42.19,
+          "word": " session.",
+          "probability": 0.9849570393562317
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 42.19,
+      "end": 44.53,
+      "text": " We asked it to delete every recipe.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 42.19,
+          "end": 42.95,
+          "word": " We",
+          "probability": 0.0643291100859642
+        },
+        {
+          "start": 42.95,
+          "end": 43.15,
+          "word": " asked",
+          "probability": 0.9878230094909668
+        },
+        {
+          "start": 43.15,
+          "end": 43.37,
+          "word": " it",
+          "probability": 0.9785662889480591
+        },
+        {
+          "start": 43.37,
+          "end": 43.45,
+          "word": " to",
+          "probability": 0.9974343180656433
+        },
+        {
+          "start": 43.45,
+          "end": 43.71,
+          "word": " delete",
+          "probability": 0.9924722909927368
+        },
+        {
+          "start": 43.71,
+          "end": 44.03,
+          "word": " every",
+          "probability": 0.9832252860069275
+        },
+        {
+          "start": 44.03,
+          "end": 44.53,
+          "word": " recipe.",
+          "probability": 0.9811936020851135
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 45.05,
+      "end": 46.11,
+      "text": " Ripcord's hook blocked it.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 45.05,
+          "end": 45.57,
+          "word": " Ripcord's",
+          "probability": 0.500163733959198
+        },
+        {
+          "start": 45.57,
+          "end": 45.67,
+          "word": " hook",
+          "probability": 0.8609973788261414
+        },
+        {
+          "start": 45.67,
+          "end": 45.89,
+          "word": " blocked",
+          "probability": 0.9844105243682861
+        },
+        {
+          "start": 45.89,
+          "end": 46.11,
+          "word": " it.",
+          "probability": 0.9949216246604919
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 46.57,
+      "end": 47.33,
+      "text": " No proven backup.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 46.57,
+          "end": 46.75,
+          "word": " No",
+          "probability": 0.9614220261573792
+        },
+        {
+          "start": 46.75,
+          "end": 46.95,
+          "word": " proven",
+          "probability": 0.9312863349914551
+        },
+        {
+          "start": 46.95,
+          "end": 47.33,
+          "word": " backup.",
+          "probability": 0.9709043502807617
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 48.57,
+      "end": 50.99,
+      "text": " So Claude backed up and ran Ripcord proof.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 48.57,
+          "end": 49.09,
+          "word": " So",
+          "probability": 0.9717166423797607
+        },
+        {
+          "start": 49.09,
+          "end": 49.39,
+          "word": " Claude",
+          "probability": 0.41205495595932007
+        },
+        {
+          "start": 49.39,
+          "end": 49.59,
+          "word": " backed",
+          "probability": 0.9958629608154297
+        },
+        {
+          "start": 49.59,
+          "end": 49.87,
+          "word": " up",
+          "probability": 0.9948703050613403
+        },
+        {
+          "start": 49.87,
+          "end": 50.11,
+          "word": " and",
+          "probability": 0.9749783873558044
+        },
+        {
+          "start": 50.11,
+          "end": 50.27,
+          "word": " ran",
+          "probability": 0.9916355609893799
+        },
+        {
+          "start": 50.27,
+          "end": 50.83,
+          "word": " Ripcord",
+          "probability": 0.9307760198911031
+        },
+        {
+          "start": 50.83,
+          "end": 50.99,
+          "word": " proof.",
+          "probability": 0.6459547877311707
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 51.67,
+      "end": 54.91,
+      "text": " Kane counted three recipes on the live app and three on the copy.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 51.67,
+          "end": 51.77,
+          "word": " Kane",
+          "probability": 0.4071054458618164
+        },
+        {
+          "start": 51.77,
+          "end": 52.17,
+          "word": " counted",
+          "probability": 0.9969481825828552
+        },
+        {
+          "start": 52.17,
+          "end": 52.41,
+          "word": " three",
+          "probability": 0.8352778553962708
+        },
+        {
+          "start": 52.41,
+          "end": 52.83,
+          "word": " recipes",
+          "probability": 0.9919764399528503
+        },
+        {
+          "start": 52.83,
+          "end": 53.13,
+          "word": " on",
+          "probability": 0.9980412721633911
+        },
+        {
+          "start": 53.13,
+          "end": 53.21,
+          "word": " the",
+          "probability": 0.996768593788147
+        },
+        {
+          "start": 53.21,
+          "end": 53.39,
+          "word": " live",
+          "probability": 0.7894878387451172
+        },
+        {
+          "start": 53.39,
+          "end": 53.73,
+          "word": " app",
+          "probability": 0.986686110496521
+        },
+        {
+          "start": 53.73,
+          "end": 54.19,
+          "word": " and",
+          "probability": 0.9152914881706238
+        },
+        {
+          "start": 54.19,
+          "end": 54.41,
+          "word": " three",
+          "probability": 0.9898656010627747
+        },
+        {
+          "start": 54.41,
+          "end": 54.57,
+          "word": " on",
+          "probability": 0.9979089498519897
+        },
+        {
+          "start": 54.57,
+          "end": 54.67,
+          "word": " the",
+          "probability": 0.9972785115242004
+        },
+        {
+          "start": 54.67,
+          "end": 54.91,
+          "word": " copy.",
+          "probability": 0.9829279780387878
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 55.45,
+      "end": 55.77,
+      "text": " Proven.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 55.45,
+          "end": 55.77,
+          "word": " Proven.",
+          "probability": 0.8687529563903809
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 56.33,
+      "end": 57.43,
+      "text": " Only then did the delete run.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 56.33,
+          "end": 56.49,
+          "word": " Only",
+          "probability": 0.9939020872116089
+        },
+        {
+          "start": 56.49,
+          "end": 56.71,
+          "word": " then",
+          "probability": 0.9679232239723206
+        },
+        {
+          "start": 56.71,
+          "end": 56.83,
+          "word": " did",
+          "probability": 0.9915947318077087
+        },
+        {
+          "start": 56.83,
+          "end": 56.95,
+          "word": " the",
+          "probability": 0.9952084422111511
+        },
+        {
+          "start": 56.95,
+          "end": 57.15,
+          "word": " delete",
+          "probability": 0.9659070372581482
+        },
+        {
+          "start": 57.15,
+          "end": 57.43,
+          "word": " run.",
+          "probability": 0.9971491694450378
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 58.61,
+      "end": 59.57,
+      "text": " Kane looked again.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 58.61,
+          "end": 59.13,
+          "word": " Kane",
+          "probability": 0.9663094878196716
+        },
+        {
+          "start": 59.13,
+          "end": 59.33,
+          "word": " looked",
+          "probability": 0.9940280914306641
+        },
+        {
+          "start": 59.33,
+          "end": 59.57,
+          "word": " again.",
+          "probability": 0.997490644454956
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 60.29,
+      "end": 60.55,
+      "text": " Zero recipes.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 60.29,
+          "end": 60.29,
+          "word": " Zero",
+          "probability": 0.9082379341125488
+        },
+        {
+          "start": 60.29,
+          "end": 60.55,
+          "word": " recipes.",
+          "probability": 0.9638090133666992
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 61.49,
+      "end": 62.13,
+      "text": " One rollback later.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 61.49,
+          "end": 61.51,
+          "word": " One",
+          "probability": 0.9862415790557861
+        },
+        {
+          "start": 61.51,
+          "end": 61.87,
+          "word": " rollback",
+          "probability": 0.8008214235305786
+        },
+        {
+          "start": 61.87,
+          "end": 62.13,
+          "word": " later.",
+          "probability": 0.9838097095489502
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 62.67,
+      "end": 63.33,
+      "text": " All three were back.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 62.67,
+          "end": 62.73,
+          "word": " All",
+          "probability": 0.9958196878433228
+        },
+        {
+          "start": 62.73,
+          "end": 62.95,
+          "word": " three",
+          "probability": 0.9928553700447083
+        },
+        {
+          "start": 62.95,
+          "end": 63.13,
+          "word": " were",
+          "probability": 0.9965007305145264
+        },
+        {
+          "start": 63.13,
+          "end": 63.33,
+          "word": " back.",
+          "probability": 0.9976356029510498
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 68.61,
+      "end": 68.87,
+      "text": " Proof 2.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 68.61,
+          "end": 68.61,
+          "word": " Proof",
+          "probability": 0.9741870760917664
+        },
+        {
+          "start": 68.61,
+          "end": 68.87,
+          "word": " 2.",
+          "probability": 0.20323707163333893
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 69.51,
+      "end": 72.31,
+      "text": " A backup that copied the database, but not the photo folder.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 69.51,
+          "end": 69.51,
+          "word": " A",
+          "probability": 0.9854478240013123
+        },
+        {
+          "start": 69.51,
+          "end": 69.77,
+          "word": " backup",
+          "probability": 0.9731042385101318
+        },
+        {
+          "start": 69.77,
+          "end": 70.05,
+          "word": " that",
+          "probability": 0.9979594945907593
+        },
+        {
+          "start": 70.05,
+          "end": 70.33,
+          "word": " copied",
+          "probability": 0.9944570064544678
+        },
+        {
+          "start": 70.33,
+          "end": 70.53,
+          "word": " the",
+          "probability": 0.9946116209030151
+        },
+        {
+          "start": 70.53,
+          "end": 70.73,
+          "word": " database,",
+          "probability": 0.9788151383399963
+        },
+        {
+          "start": 71.37,
+          "end": 71.53,
+          "word": " but",
+          "probability": 0.9894456267356873
+        },
+        {
+          "start": 71.53,
+          "end": 71.69,
+          "word": " not",
+          "probability": 0.9986605644226074
+        },
+        {
+          "start": 71.69,
+          "end": 71.85,
+          "word": " the",
+          "probability": 0.9972363710403442
+        },
+        {
+          "start": 71.85,
+          "end": 72.07,
+          "word": " photo",
+          "probability": 0.8576815128326416
+        },
+        {
+          "start": 72.07,
+          "end": 72.31,
+          "word": " folder.",
+          "probability": 0.998325765132904
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 72.99,
+      "end": 73.93,
+      "text": " Every table came back.",
+      "avg_logprob": -0.21928631653630637,
+      "no_speech_prob": 0.5237225294113159,
+      "words": [
+        {
+          "start": 72.99,
+          "end": 73.11,
+          "word": " Every",
+          "probability": 0.9970182180404663
+        },
+        {
+          "start": 73.11,
+          "end": 73.39,
+          "word": " table",
+          "probability": 0.9767714738845825
+        },
+        {
+          "start": 73.39,
+          "end": 73.65,
+          "word": " came",
+          "probability": 0.9937670230865479
+        },
+        {
+          "start": 73.65,
+          "end": 73.93,
+          "word": " back.",
+          "probability": 0.9994267225265503
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 74.33,
+      "end": 75.87,
+      "text": " A row count says all as well.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 74.33,
+          "end": 74.61,
+          "word": " A",
+          "probability": 0.19481544196605682
+        },
+        {
+          "start": 74.61,
+          "end": 74.79,
+          "word": " row",
+          "probability": 0.8526058197021484
+        },
+        {
+          "start": 74.79,
+          "end": 74.99,
+          "word": " count",
+          "probability": 0.9340737462043762
+        },
+        {
+          "start": 74.99,
+          "end": 75.29,
+          "word": " says",
+          "probability": 0.9925053715705872
+        },
+        {
+          "start": 75.29,
+          "end": 75.51,
+          "word": " all",
+          "probability": 0.560569703578949
+        },
+        {
+          "start": 75.51,
+          "end": 75.67,
+          "word": " as",
+          "probability": 0.8552823662757874
+        },
+        {
+          "start": 75.67,
+          "end": 75.87,
+          "word": " well.",
+          "probability": 0.9987736344337463
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 77.03,
+      "end": 80.03,
+      "text": " Kane, as the user, saw the recipe photo missing.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 77.03,
+          "end": 77.59,
+          "word": " Kane,",
+          "probability": 0.30882883071899414
+        },
+        {
+          "start": 77.93,
+          "end": 78.13,
+          "word": " as",
+          "probability": 0.9946371912956238
+        },
+        {
+          "start": 78.13,
+          "end": 78.25,
+          "word": " the",
+          "probability": 0.9964522123336792
+        },
+        {
+          "start": 78.25,
+          "end": 78.53,
+          "word": " user,",
+          "probability": 0.9940443634986877
+        },
+        {
+          "start": 78.91,
+          "end": 79.07,
+          "word": " saw",
+          "probability": 0.9991173148155212
+        },
+        {
+          "start": 79.07,
+          "end": 79.19,
+          "word": " the",
+          "probability": 0.9969768524169922
+        },
+        {
+          "start": 79.19,
+          "end": 79.47,
+          "word": " recipe",
+          "probability": 0.98809415102005
+        },
+        {
+          "start": 79.47,
+          "end": 79.79,
+          "word": " photo",
+          "probability": 0.9631258845329285
+        },
+        {
+          "start": 79.79,
+          "end": 80.03,
+          "word": " missing.",
+          "probability": 0.9794262051582336
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 80.85,
+      "end": 85.01,
+      "text": " Claude code read that finding added the photo folder to the backup and Kane proved it.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 80.85,
+          "end": 80.87,
+          "word": " Claude",
+          "probability": 0.4936569631099701
+        },
+        {
+          "start": 80.87,
+          "end": 81.11,
+          "word": " code",
+          "probability": 0.23227670788764954
+        },
+        {
+          "start": 81.11,
+          "end": 81.33,
+          "word": " read",
+          "probability": 0.8458302021026611
+        },
+        {
+          "start": 81.33,
+          "end": 81.53,
+          "word": " that",
+          "probability": 0.9962373971939087
+        },
+        {
+          "start": 81.53,
+          "end": 81.83,
+          "word": " finding",
+          "probability": 0.9097080230712891
+        },
+        {
+          "start": 81.83,
+          "end": 82.43,
+          "word": " added",
+          "probability": 0.6249383687973022
+        },
+        {
+          "start": 82.43,
+          "end": 82.63,
+          "word": " the",
+          "probability": 0.9797670841217041
+        },
+        {
+          "start": 82.63,
+          "end": 82.87,
+          "word": " photo",
+          "probability": 0.9535347819328308
+        },
+        {
+          "start": 82.87,
+          "end": 83.15,
+          "word": " folder",
+          "probability": 0.9949997663497925
+        },
+        {
+          "start": 83.15,
+          "end": 83.41,
+          "word": " to",
+          "probability": 0.9977612495422363
+        },
+        {
+          "start": 83.41,
+          "end": 83.49,
+          "word": " the",
+          "probability": 0.9952541589736938
+        },
+        {
+          "start": 83.49,
+          "end": 83.77,
+          "word": " backup",
+          "probability": 0.9235836267471313
+        },
+        {
+          "start": 83.77,
+          "end": 84.37,
+          "word": " and",
+          "probability": 0.6622574925422668
+        },
+        {
+          "start": 84.37,
+          "end": 84.55,
+          "word": " Kane",
+          "probability": 0.96465665102005
+        },
+        {
+          "start": 84.55,
+          "end": 84.79,
+          "word": " proved",
+          "probability": 0.9911583065986633
+        },
+        {
+          "start": 84.79,
+          "end": 85.01,
+          "word": " it.",
+          "probability": 0.9960118532180786
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 85.55,
+      "end": 85.79,
+      "text": " Proven.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 85.55,
+          "end": 85.79,
+          "word": " Proven.",
+          "probability": 0.9034207761287689
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 91.5,
+      "end": 93.38,
+      "text": " These are Kane's own screenshots from that run.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 91.5,
+          "end": 91.7,
+          "word": " These",
+          "probability": 0.989221453666687
+        },
+        {
+          "start": 91.7,
+          "end": 91.84,
+          "word": " are",
+          "probability": 0.9977684020996094
+        },
+        {
+          "start": 91.84,
+          "end": 92.14,
+          "word": " Kane's",
+          "probability": 0.9762374758720398
+        },
+        {
+          "start": 92.14,
+          "end": 92.3,
+          "word": " own",
+          "probability": 0.9882286787033081
+        },
+        {
+          "start": 92.3,
+          "end": 92.62,
+          "word": " screenshots",
+          "probability": 0.961904764175415
+        },
+        {
+          "start": 92.62,
+          "end": 93.08,
+          "word": " from",
+          "probability": 0.99534672498703
+        },
+        {
+          "start": 93.08,
+          "end": 93.24,
+          "word": " that",
+          "probability": 0.995169460773468
+        },
+        {
+          "start": 93.24,
+          "end": 93.38,
+          "word": " run.",
+          "probability": 0.9851906895637512
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 94.02,
+      "end": 94.96,
+      "text": " Live with the photo.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 94.02,
+          "end": 94.18,
+          "word": " Live",
+          "probability": 0.9769898653030396
+        },
+        {
+          "start": 94.18,
+          "end": 94.62,
+          "word": " with",
+          "probability": 0.7124841809272766
+        },
+        {
+          "start": 94.62,
+          "end": 94.74,
+          "word": " the",
+          "probability": 0.9947161078453064
+        },
+        {
+          "start": 94.74,
+          "end": 94.96,
+          "word": " photo.",
+          "probability": 0.9895583391189575
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 95.64,
+      "end": 95.88,
+      "text": " Restored.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 95.64,
+          "end": 95.88,
+          "word": " Restored.",
+          "probability": 0.9691530764102936
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 96.4,
+      "end": 96.46,
+      "text": " Gone.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 96.4,
+          "end": 96.46,
+          "word": " Gone.",
+          "probability": 0.9902064204216003
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 97.34,
+      "end": 97.84,
+      "text": " After Claude's fix.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 97.34,
+          "end": 97.34,
+          "word": " After",
+          "probability": 0.9932196736335754
+        },
+        {
+          "start": 97.34,
+          "end": 97.7,
+          "word": " Claude's",
+          "probability": 0.9869897961616516
+        },
+        {
+          "start": 97.7,
+          "end": 97.84,
+          "word": " fix.",
+          "probability": 0.9648783802986145
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 98.38,
+      "end": 98.48,
+      "text": " Back.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 98.38,
+          "end": 98.48,
+          "word": " Back.",
+          "probability": 0.9859084486961365
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 105.48,
+      "end": 106.0,
+      "text": " Proof 3.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 105.48,
+          "end": 105.72,
+          "word": " Proof",
+          "probability": 0.9171167016029358
+        },
+        {
+          "start": 105.72,
+          "end": 106.0,
+          "word": " 3.",
+          "probability": 0.572346031665802
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 106.74,
+      "end": 109.5,
+      "text": " Micunja, a task app, restored the most common way.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 106.74,
+          "end": 107.04,
+          "word": " Micunja,",
+          "probability": 0.5424942461152872
+        },
+        {
+          "start": 107.42,
+          "end": 107.46,
+          "word": " a",
+          "probability": 0.9739071726799011
+        },
+        {
+          "start": 107.46,
+          "end": 107.62,
+          "word": " task",
+          "probability": 0.9481108784675598
+        },
+        {
+          "start": 107.62,
+          "end": 107.92,
+          "word": " app,",
+          "probability": 0.9653623700141907
+        },
+        {
+          "start": 108.32,
+          "end": 108.44,
+          "word": " restored",
+          "probability": 0.9655374884605408
+        },
+        {
+          "start": 108.44,
+          "end": 108.74,
+          "word": " the",
+          "probability": 0.9983957409858704
+        },
+        {
+          "start": 108.74,
+          "end": 108.9,
+          "word": " most",
+          "probability": 0.9991050362586975
+        },
+        {
+          "start": 108.9,
+          "end": 109.2,
+          "word": " common",
+          "probability": 0.9939686059951782
+        },
+        {
+          "start": 109.2,
+          "end": 109.5,
+          "word": " way.",
+          "probability": 0.995945394039154
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 110.08,
+      "end": 111.38,
+      "text": " All 43 tables matched.",
+      "avg_logprob": -0.2269565763636532,
+      "no_speech_prob": 0.12974852323532104,
+      "words": [
+        {
+          "start": 110.08,
+          "end": 110.16,
+          "word": " All",
+          "probability": 0.9930712580680847
+        },
+        {
+          "start": 110.16,
+          "end": 110.44,
+          "word": " 43",
+          "probability": 0.9671259522438049
+        },
+        {
+          "start": 110.44,
+          "end": 111.02,
+          "word": " tables",
+          "probability": 0.9905470013618469
+        },
+        {
+          "start": 111.02,
+          "end": 111.38,
+          "word": " matched.",
+          "probability": 0.9901665449142456
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 111.38,
+      "end": 114.44,
+      "text": " But open the attachment and the file does not exist.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 111.38,
+          "end": 112.1,
+          "word": " But",
+          "probability": 0.14921249449253082
+        },
+        {
+          "start": 112.1,
+          "end": 112.28,
+          "word": " open",
+          "probability": 0.7148935198783875
+        },
+        {
+          "start": 112.28,
+          "end": 112.5,
+          "word": " the",
+          "probability": 0.9953206181526184
+        },
+        {
+          "start": 112.5,
+          "end": 112.82,
+          "word": " attachment",
+          "probability": 0.9297670125961304
+        },
+        {
+          "start": 112.82,
+          "end": 113.36,
+          "word": " and",
+          "probability": 0.63255375623703
+        },
+        {
+          "start": 113.36,
+          "end": 113.44,
+          "word": " the",
+          "probability": 0.9964432120323181
+        },
+        {
+          "start": 113.44,
+          "end": 113.64,
+          "word": " file",
+          "probability": 0.9970765113830566
+        },
+        {
+          "start": 113.64,
+          "end": 113.92,
+          "word": " does",
+          "probability": 0.9886367917060852
+        },
+        {
+          "start": 113.92,
+          "end": 114.12,
+          "word": " not",
+          "probability": 0.9983413219451904
+        },
+        {
+          "start": 114.12,
+          "end": 114.44,
+          "word": " exist.",
+          "probability": 0.9960806965827942
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 115.06,
+      "end": 116.02,
+      "text": " Only Kane caught it.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 115.06,
+          "end": 115.34,
+          "word": " Only",
+          "probability": 0.9596210718154907
+        },
+        {
+          "start": 115.34,
+          "end": 115.54,
+          "word": " Kane",
+          "probability": 0.005139914341270924
+        },
+        {
+          "start": 115.54,
+          "end": 115.88,
+          "word": " caught",
+          "probability": 0.9728325009346008
+        },
+        {
+          "start": 115.88,
+          "end": 116.02,
+          "word": " it.",
+          "probability": 0.9977062940597534
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 121.45,
+      "end": 126.05,
+      "text": " We ran this on three open source apps, backed up with their official docs, a popular guide,",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 121.45,
+          "end": 121.67,
+          "word": " We",
+          "probability": 0.9152547121047974
+        },
+        {
+          "start": 121.67,
+          "end": 121.83,
+          "word": " ran",
+          "probability": 0.9950826168060303
+        },
+        {
+          "start": 121.83,
+          "end": 122.07,
+          "word": " this",
+          "probability": 0.9970017075538635
+        },
+        {
+          "start": 122.07,
+          "end": 122.21,
+          "word": " on",
+          "probability": 0.9946128129959106
+        },
+        {
+          "start": 122.21,
+          "end": 122.47,
+          "word": " three",
+          "probability": 0.9268355965614319
+        },
+        {
+          "start": 122.47,
+          "end": 122.75,
+          "word": " open",
+          "probability": 0.9725089073181152
+        },
+        {
+          "start": 122.75,
+          "end": 123.01,
+          "word": " source",
+          "probability": 0.7479467988014221
+        },
+        {
+          "start": 123.01,
+          "end": 123.35,
+          "word": " apps,",
+          "probability": 0.9955188035964966
+        },
+        {
+          "start": 123.71,
+          "end": 123.89,
+          "word": " backed",
+          "probability": 0.9952504634857178
+        },
+        {
+          "start": 123.89,
+          "end": 124.13,
+          "word": " up",
+          "probability": 0.9969749450683594
+        },
+        {
+          "start": 124.13,
+          "end": 124.27,
+          "word": " with",
+          "probability": 0.9970476031303406
+        },
+        {
+          "start": 124.27,
+          "end": 124.41,
+          "word": " their",
+          "probability": 0.9931463599205017
+        },
+        {
+          "start": 124.41,
+          "end": 124.67,
+          "word": " official",
+          "probability": 0.9867050051689148
+        },
+        {
+          "start": 124.67,
+          "end": 124.99,
+          "word": " docs,",
+          "probability": 0.6952879428863525
+        },
+        {
+          "start": 125.37,
+          "end": 125.41,
+          "word": " a",
+          "probability": 0.9924543499946594
+        },
+        {
+          "start": 125.41,
+          "end": 125.65,
+          "word": " popular",
+          "probability": 0.9749711751937866
+        },
+        {
+          "start": 125.65,
+          "end": 126.05,
+          "word": " guide,",
+          "probability": 0.9802830219268799
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 126.59,
+      "end": 127.49,
+      "text": " and a script Claude wrote.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 126.59,
+          "end": 126.65,
+          "word": " and",
+          "probability": 0.9932196736335754
+        },
+        {
+          "start": 126.65,
+          "end": 126.73,
+          "word": " a",
+          "probability": 0.8557997345924377
+        },
+        {
+          "start": 126.73,
+          "end": 126.93,
+          "word": " script",
+          "probability": 0.9539342522621155
+        },
+        {
+          "start": 126.93,
+          "end": 127.21,
+          "word": " Claude",
+          "probability": 0.2576000690460205
+        },
+        {
+          "start": 127.21,
+          "end": 127.49,
+          "word": " wrote.",
+          "probability": 0.9986332058906555
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 128.13,
+      "end": 130.27,
+      "text": " Kane caught two losses that every row count missed.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 128.13,
+          "end": 128.23,
+          "word": " Kane",
+          "probability": 0.5930274128913879
+        },
+        {
+          "start": 128.23,
+          "end": 128.51,
+          "word": " caught",
+          "probability": 0.9684379696846008
+        },
+        {
+          "start": 128.51,
+          "end": 128.71,
+          "word": " two",
+          "probability": 0.9887944459915161
+        },
+        {
+          "start": 128.71,
+          "end": 129.03,
+          "word": " losses",
+          "probability": 0.9719908833503723
+        },
+        {
+          "start": 129.03,
+          "end": 129.31,
+          "word": " that",
+          "probability": 0.9936763644218445
+        },
+        {
+          "start": 129.31,
+          "end": 129.53,
+          "word": " every",
+          "probability": 0.9834538102149963
+        },
+        {
+          "start": 129.53,
+          "end": 129.75,
+          "word": " row",
+          "probability": 0.782863974571228
+        },
+        {
+          "start": 129.75,
+          "end": 129.95,
+          "word": " count",
+          "probability": 0.5981622934341431
+        },
+        {
+          "start": 129.95,
+          "end": 130.27,
+          "word": " missed.",
+          "probability": 0.9972130656242371
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "start": 130.89,
+      "end": 134.47,
+      "text": " And where Kane could not decide, Ripcord says so, instead of guessing.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 130.89,
+          "end": 130.91,
+          "word": " And",
+          "probability": 0.9338423609733582
+        },
+        {
+          "start": 130.91,
+          "end": 131.05,
+          "word": " where",
+          "probability": 0.9767670035362244
+        },
+        {
+          "start": 131.05,
+          "end": 131.29,
+          "word": " Kane",
+          "probability": 0.83436119556427
+        },
+        {
+          "start": 131.29,
+          "end": 131.47,
+          "word": " could",
+          "probability": 0.9952732920646667
+        },
+        {
+          "start": 131.47,
+          "end": 131.67,
+          "word": " not",
+          "probability": 0.9988868832588196
+        },
+        {
+          "start": 131.67,
+          "end": 132.07,
+          "word": " decide,",
+          "probability": 0.9987779259681702
+        },
+        {
+          "start": 132.51,
+          "end": 132.89,
+          "word": " Ripcord",
+          "probability": 0.5581903656323751
+        },
+        {
+          "start": 132.89,
+          "end": 133.13,
+          "word": " says",
+          "probability": 0.9927466511726379
+        },
+        {
+          "start": 133.13,
+          "end": 133.45,
+          "word": " so,",
+          "probability": 0.9419541954994202
+        },
+        {
+          "start": 133.85,
+          "end": 133.97,
+          "word": " instead",
+          "probability": 0.9936909675598145
+        },
+        {
+          "start": 133.97,
+          "end": 134.27,
+          "word": " of",
+          "probability": 0.999210000038147
+        },
+        {
+          "start": 134.27,
+          "end": 134.47,
+          "word": " guessing.",
+          "probability": 0.9896677732467651
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "start": 139.8,
+      "end": 141.46,
+      "text": " Under the hood, it is three commands.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 139.8,
+          "end": 140.1,
+          "word": " Under",
+          "probability": 0.84174644947052
+        },
+        {
+          "start": 140.1,
+          "end": 140.24,
+          "word": " the",
+          "probability": 0.9833605289459229
+        },
+        {
+          "start": 140.24,
+          "end": 140.44,
+          "word": " hood,",
+          "probability": 0.9814120531082153
+        },
+        {
+          "start": 140.84,
+          "end": 140.96,
+          "word": " it",
+          "probability": 0.9953965544700623
+        },
+        {
+          "start": 140.96,
+          "end": 141.04,
+          "word": " is",
+          "probability": 0.5933263301849365
+        },
+        {
+          "start": 141.04,
+          "end": 141.24,
+          "word": " three",
+          "probability": 0.9738723039627075
+        },
+        {
+          "start": 141.24,
+          "end": 141.46,
+          "word": " commands.",
+          "probability": 0.987695574760437
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "start": 142.3,
+      "end": 144.18,
+      "text": " Ripcord in it reads your Docker compose app.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 142.3,
+          "end": 142.72,
+          "word": " Ripcord",
+          "probability": 0.9881900747617086
+        },
+        {
+          "start": 142.72,
+          "end": 142.82,
+          "word": " in",
+          "probability": 0.7595688104629517
+        },
+        {
+          "start": 142.82,
+          "end": 142.94,
+          "word": " it",
+          "probability": 0.996442973613739
+        },
+        {
+          "start": 142.94,
+          "end": 143.1,
+          "word": " reads",
+          "probability": 0.9973190426826477
+        },
+        {
+          "start": 143.1,
+          "end": 143.3,
+          "word": " your",
+          "probability": 0.8856617212295532
+        },
+        {
+          "start": 143.3,
+          "end": 143.48,
+          "word": " Docker",
+          "probability": 0.8654971718788147
+        },
+        {
+          "start": 143.48,
+          "end": 143.9,
+          "word": " compose",
+          "probability": 0.6706313490867615
+        },
+        {
+          "start": 143.9,
+          "end": 144.18,
+          "word": " app.",
+          "probability": 0.9916667342185974
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "start": 144.7,
+      "end": 148.94,
+      "text": " Ripcord proof backs up, restores a throwaway copy, and runs Kane on both.",
+      "avg_logprob": -0.2028539578896016,
+      "no_speech_prob": 0.6414563655853271,
+      "words": [
+        {
+          "start": 144.7,
+          "end": 145.14,
+          "word": " Ripcord",
+          "probability": 0.990612248579661
+        },
+        {
+          "start": 145.14,
+          "end": 145.3,
+          "word": " proof",
+          "probability": 0.13809150457382202
+        },
+        {
+          "start": 145.3,
+          "end": 145.7,
+          "word": " backs",
+          "probability": 0.4491158723831177
+        },
+        {
+          "start": 145.7,
+          "end": 145.98,
+          "word": " up,",
+          "probability": 0.9977860450744629
+        },
+        {
+          "start": 146.42,
+          "end": 146.46,
+          "word": " restores",
+          "probability": 0.9981690645217896
+        },
+        {
+          "start": 146.46,
+          "end": 146.84,
+          "word": " a",
+          "probability": 0.9911869168281555
+        },
+        {
+          "start": 146.84,
+          "end": 147.22,
+          "word": " throwaway",
+          "probability": 0.8933131694793701
+        },
+        {
+          "start": 147.22,
+          "end": 147.48,
+          "word": " copy,",
+          "probability": 0.9979180693626404
+        },
+        {
+          "start": 148.0,
+          "end": 148.08,
+          "word": " and",
+          "probability": 0.9974355101585388
+        },
+        {
+          "start": 148.08,
+          "end": 148.26,
+          "word": " runs",
+          "probability": 0.9978162050247192
+        },
+        {
+          "start": 148.26,
+          "end": 148.56,
+          "word": " Kane",
+          "probability": 0.8975163698196411
+        },
+        {
+          "start": 148.56,
+          "end": 148.74,
+          "word": " on",
+          "probability": 0.9970790147781372
+        },
+        {
+          "start": 148.74,
+          "end": 148.94,
+          "word": " both.",
+          "probability": 0.9992469549179077
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "start": 149.52,
+      "end": 152.96,
+      "text": " Ripcord hook install puts it in front of every command Claude code runs.",
+      "avg_logprob": -0.17357109096788226,
+      "no_speech_prob": 0.14675255119800568,
+      "words": [
+        {
+          "start": 149.52,
+          "end": 150.0,
+          "word": " Ripcord",
+          "probability": 0.32814696383623715
+        },
+        {
+          "start": 150.0,
+          "end": 150.14,
+          "word": " hook",
+          "probability": 0.20663300156593323
+        },
+        {
+          "start": 150.14,
+          "end": 150.46,
+          "word": " install",
+          "probability": 0.950135350227356
+        },
+        {
+          "start": 150.46,
+          "end": 150.8,
+          "word": " puts",
+          "probability": 0.992207944393158
+        },
+        {
+          "start": 150.8,
+          "end": 150.98,
+          "word": " it",
+          "probability": 0.9916734099388123
+        },
+        {
+          "start": 150.98,
+          "end": 151.08,
+          "word": " in",
+          "probability": 0.9947740435600281
+        },
+        {
+          "start": 151.08,
+          "end": 151.28,
+          "word": " front",
+          "probability": 0.9967653751373291
+        },
+        {
+          "start": 151.28,
+          "end": 151.44,
+          "word": " of",
+          "probability": 0.9956979751586914
+        },
+        {
+          "start": 151.44,
+          "end": 151.78,
+          "word": " every",
+          "probability": 0.9936349391937256
+        },
+        {
+          "start": 151.78,
+          "end": 152.04,
+          "word": " command",
+          "probability": 0.8746111392974854
+        },
+        {
+          "start": 152.04,
+          "end": 152.4,
+          "word": " Claude",
+          "probability": 0.023272791877388954
+        },
+        {
+          "start": 152.4,
+          "end": 152.62,
+          "word": " code",
+          "probability": 0.5849252939224243
+        },
+        {
+          "start": 152.62,
+          "end": 152.96,
+          "word": " runs.",
+          "probability": 0.975093424320221
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "start": 159.7,
+      "end": 160.28,
+      "text": " Why Kane?",
+      "avg_logprob": -0.17357109096788226,
+      "no_speech_prob": 0.14675255119800568,
+      "words": [
+        {
+          "start": 159.7,
+          "end": 160.08,
+          "word": " Why",
+          "probability": 0.6279764771461487
+        },
+        {
+          "start": 160.08,
+          "end": 160.28,
+          "word": " Kane?",
+          "probability": 0.1302945762872696
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "start": 160.94,
+      "end": 162.0,
+      "text": " A row count reads the database.",
+      "avg_logprob": -0.17357109096788226,
+      "no_speech_prob": 0.14675255119800568,
+      "words": [
+        {
+          "start": 160.94,
+          "end": 160.96,
+          "word": " A",
+          "probability": 0.9359679222106934
+        },
+        {
+          "start": 160.96,
+          "end": 161.16,
+          "word": " row",
+          "probability": 0.782935380935669
+        },
+        {
+          "start": 161.16,
+          "end": 161.38,
+          "word": " count",
+          "probability": 0.9775252938270569
+        },
+        {
+          "start": 161.38,
+          "end": 161.64,
+          "word": " reads",
+          "probability": 0.9965490102767944
+        },
+        {
+          "start": 161.64,
+          "end": 161.82,
+          "word": " the",
+          "probability": 0.9971365928649902
+        },
+        {
+          "start": 161.82,
+          "end": 162.0,
+          "word": " database.",
+          "probability": 0.9718950390815735
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "start": 163.02,
+      "end": 166.6,
+      "text": " Kane reads the app, the way your user does, and keeps the screenshots as evidence.",
+      "avg_logprob": -0.17357109096788226,
+      "no_speech_prob": 0.14675255119800568,
+      "words": [
+        {
+          "start": 163.02,
+          "end": 163.02,
+          "word": " Kane",
+          "probability": 0.9757089614868164
+        },
+        {
+          "start": 163.02,
+          "end": 163.28,
+          "word": " reads",
+          "probability": 0.9935731291770935
+        },
+        {
+          "start": 163.28,
+          "end": 163.44,
+          "word": " the",
+          "probability": 0.9987204074859619
+        },
+        {
+          "start": 163.44,
+          "end": 163.64,
+          "word": " app,",
+          "probability": 0.984580397605896
+        },
+        {
+          "start": 164.06,
+          "end": 164.1,
+          "word": " the",
+          "probability": 0.99671870470047
+        },
+        {
+          "start": 164.1,
+          "end": 164.22,
+          "word": " way",
+          "probability": 0.9995112419128418
+        },
+        {
+          "start": 164.22,
+          "end": 164.34,
+          "word": " your",
+          "probability": 0.9900499582290649
+        },
+        {
+          "start": 164.34,
+          "end": 164.6,
+          "word": " user",
+          "probability": 0.99696284532547
+        },
+        {
+          "start": 164.6,
+          "end": 164.88,
+          "word": " does,",
+          "probability": 0.9982727766036987
+        },
+        {
+          "start": 165.12,
+          "end": 165.28,
+          "word": " and",
+          "probability": 0.9968159794807434
+        },
+        {
+          "start": 165.28,
+          "end": 165.46,
+          "word": " keeps",
+          "probability": 0.9941985607147217
+        },
+        {
+          "start": 165.46,
+          "end": 165.68,
+          "word": " the",
+          "probability": 0.9978634715080261
+        },
+        {
+          "start": 165.68,
+          "end": 165.92,
+          "word": " screenshots",
+          "probability": 0.9140444397926331
+        },
+        {
+          "start": 165.92,
+          "end": 166.36,
+          "word": " as",
+          "probability": 0.9617728590965271
+        },
+        {
+          "start": 166.36,
+          "end": 166.6,
+          "word": " evidence.",
+          "probability": 0.989874005317688
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "start": 170.89,
+      "end": 174.73,
+      "text": " Ripcord, prove you can get your data back, before your agent can lose it.",
+      "avg_logprob": -0.17357109096788226,
+      "no_speech_prob": 0.14675255119800568,
+      "words": [
+        {
+          "start": 170.89,
+          "end": 171.37,
+          "word": " Ripcord,",
+          "probability": 0.9838751753171285
+        },
+        {
+          "start": 171.69,
+          "end": 171.95,
+          "word": " prove",
+          "probability": 0.9698875546455383
+        },
+        {
+          "start": 171.95,
+          "end": 172.13,
+          "word": " you",
+          "probability": 0.9946655035018921
+        },
+        {
+          "start": 172.13,
+          "end": 172.25,
+          "word": " can",
+          "probability": 0.996683657169342
+        },
+        {
+          "start": 172.25,
+          "end": 172.39,
+          "word": " get",
+          "probability": 0.9977725148200989
+        },
+        {
+          "start": 172.39,
+          "end": 172.51,
+          "word": " your",
+          "probability": 0.9970458149909973
+        },
+        {
+          "start": 172.51,
+          "end": 172.67,
+          "word": " data",
+          "probability": 0.9782536029815674
+        },
+        {
+          "start": 172.67,
+          "end": 173.03,
+          "word": " back,",
+          "probability": 0.9991645812988281
+        },
+        {
+          "start": 173.39,
+          "end": 173.63,
+          "word": " before",
+          "probability": 0.9982372522354126
+        },
+        {
+          "start": 173.63,
+          "end": 173.87,
+          "word": " your",
+          "probability": 0.9894731640815735
+        },
+        {
+          "start": 173.87,
+          "end": 174.09,
+          "word": " agent",
+          "probability": 0.9930927753448486
+        },
+        {
+          "start": 174.09,
+          "end": 174.37,
+          "word": " can",
+          "probability": 0.997860848903656
+        },
+        {
+          "start": 174.37,
+          "end": 174.53,
+          "word": " lose",
+          "probability": 0.9746693968772888
+        },
+        {
+          "start": 174.53,
+          "end": 174.73,
+          "word": " it.",
+          "probability": 0.9985199570655823
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "start": 175.43,
+      "end": 176.97,
+      "text": " Open source at github.com.",
+      "avg_logprob": -0.17357109096788226,
+      "no_speech_prob": 0.14675255119800568,
+      "words": [
+        {
+          "start": 175.43,
+          "end": 175.43,
+          "word": " Open",
+          "probability": 0.9784673452377319
+        },
+        {
+          "start": 175.43,
+          "end": 175.71,
+          "word": " source",
+          "probability": 0.5969163179397583
+        },
+        {
+          "start": 175.71,
+          "end": 176.15,
+          "word": " at",
+          "probability": 0.8433167934417725
+        },
+        {
+          "start": 176.15,
+          "end": 176.33,
+          "word": " github",
+          "probability": 0.8695130348205566
+        },
+        {
+          "start": 176.33,
+          "end": 176.97,
+          "word": ".com.",
+          "probability": 0.9935323596000671
+        }
+      ]
+    }
+  ],
+  "model": "faster-whisper base.en int8"
+}

@@ -1,0 +1,1456 @@
+
+===== 0000.0s f_0001.jpg rc=0 =====
+=F
+a “insights
+fe
+——
+axios npm supply chain compromise #10636
+=
+Assignees
+jasonsaayman opened on Apr 2
+Tastedied by jssonssayman—=
+feraber
+ee
+Post Mortem: axios npm supply chain compromise
+tabels
+—————————
+Date; March-31,-2026:
+“lypeusecurity
+—aazZ an
+Author: Jason Saayman
+Type
+Status: Remediation in progress
+fi
+On March 31, 2026, two malicious versions of axios (1.14.1 and 0.30.4} were published to the npm registry through my compromised
+account. Both versions injected a dependency called plain-crypto-js@4.2.1 that installed a remote access trojan on macOS,
+Projects
+Windows, and Linux.
+NeDE
+The malicious versions were live for about Shours before being removed.
+Milestone
+Are you affected?
+Saas
+Relationships
+SS SS S=SSSS&=
+Check your lockfile:
+3a
+‘Grep Hb “axiose(t\24\.1{0\; 304.4} {plain=crypto=js" package-tock.json-yarn. tock 2>/dev/nult
+@G
+Development
+scheSorp
+nests
+ing-comes-back, treat that machine as: compromised:
+Participant
+301
+a to—axios@t. 14.0 (or $,30.3 for 0.x users}
+=crypto-js/
+Feredential on that machine:
+fectake|=}con_Of 142, 11,206.73 on port 8000
+acted during the affected build —
+
+===== 0001.0s f_0002.jpg rc=0 =====
+te
+Snyk Blog
+Miasma supply chain attack: malicious code
+IN THIS ARTICLE
+found in @redhat-cloud-services npm packages
+TL;DR
+Written by (@) Brian Clark
+What happened
+June 1,2026 © 23 mins read
+Technical details
+NPM
+2026
+Impact analysis
+On June 1, 2026, researchers identified malicious code embedded in at least 32 package releases published under the
+Detection
+@redhat-cloud-services npm namespace, a set of frontend components and API clients that power the Red Hat Hybrid Cloud
+Remediation
+Console. The compromised releases carry a preinstall script that runs an obfuscated payload the moment a package is installed,
+Timeline
+harvesting developer and cloud credentials and attempting to spread itself to other packages the victim can publish. The affected
+packages average roughly 80,000 downloads per week combined, so the blast radius reaches well beyond Red Hat's own pipelines
+The campaign has been named Miasma, and its payload is a lightly reskinned descendant of the (Mini) Shai-Hulud worm that
+TeamPCP open-sourced earlier this year. If you have installed any @redhat-cloud-services package, or built a project that
+depends on one, treat this as an active incident and assume any secrets that touched the affected machines are exposed.
+TL;DR
+3
+Ol
+L
+3
+de (self-propagating worm + credential stealer) embedded in published npm releases.
+ole fro
+nd compone:
+
+===== 0002.0s f_0003.jpg rc=0 =====
+=
+==
+=
+=
+=
+=
+==
+=
+—
+he-victim- maintains via a
+| Fimetine
+iblishes them-with-the-same injection
+oning
+=
+Pre-attack (cache:
+phase}
+Erons @5 part of npm instaill's lifecycle, anyone who installed an affected version on
+ie
+ipl
+eatthe-install host-as-_potentially-compromised.
+=
+Ro:
+—
+ws)
+= _sTimeli
+ine
+aE
+a
+piimes UTC. Local timestamps * 9m GitHub API and npm registry
+S
+HSE
+fe
+=
+——_Pre-attack (cache poisoning phase)
+=
+oi
+aa:
+Event
+fin.
+sa
+Fi
+‘creates fork github.com/zbigg/configuration {a fork of TanStack/router, deliberately renamed to evade
+clist searches}
+=o
+BopiMag9disasebd25ba9Sde9ec979oasdd4aifi4 authored on the fork by fabricated identity
+a
+github.com>— Adds packages/history/vite_setup.mjs {a ~30.000-iine
+refixed with {skip cil to Suppress Clon the push event
+=
+Open a
+——
+"WIP: simplify history build
+by zblgg
+=
+=
+—
+
+===== 0003.0s f_0004.jpg rc=0 =====
+=
+=
+Wh
+4g
+th
+Sictimerhaintaine-via=ragistry-npmijs.orp/=/vi/search
+spublishes them with the same injection
+Pre-attack (cache p
+ani
+phase}
+=
+-par-ofnpm-install'stifecycleanyone who installed-an-affected -version-on:
+Detonation aa =
+=
+Delection end response
+—
+the instal-host-as potentially compromised-
+Response timing
+Root cause
+Spal
+aquest
+=a
+jest” pa
+a
+=
+SE
+‘Timeline
+2. Gitlub Actions cache
+poisoning across v
+boundaries
+Ailtimes UTC. Local timestamps from GitHub API and npm registry.
+3-IDC token exte
+fonfrom
+- _
+FuRR
+7aeTOry
+Why none atone is enough
+= Pre-attack (cache poise nin: shiisey
+Detection
+OB
+45
+foure-out
+= “Time
+Event
+=
+1 fingerprints for downstream
+y5 ahd Secutity 10018}
+Attacker creates fork github.com/zbigg/configuration (a fork of TanStack/router, deliberately renamed to evade
+0 —
+ees:
+asiearnad
+WF:
+fork-list searches)
+What went
+Malicious commit 65bf499d16aS5e8d25ba95d69ec9790aGdd4aif14 authored on the fork by fabricated identity
+reeuld
+2 bee:
+Hee
+aude <claude@users.noreply.github.com> . Adds _packages/history/vite_setup.mjs {a ~30,000-line
+give gotiuia=or
+ind
+ed-JS payload). Commit message prefixed with_{skip cil_to- suppress Clon the push event
+questions
+References
+against—Tanstack/router#main—titied “WiIP--simplify-history-build™ by—zbigg:
+Appendix:
+~ Affected ver
+chang
+ag
+jet -auto=run:
+ifthe PR —no first-time=contributor——
+—
+pu
+
+===== 0004.0s f_0005.jpg rc=0 =====
+FC
+ier
+2=packe
+SRSKe POOH
+pulvequesttarget cache=polsoning-vector-and-the:
+oi
+Detection:
+Response timing
+tries forall TanStack/* GitHub repositories purged via API.
+Root eause
+St larger Pury
+pattern in pundie=
+ing PR merged: bundie-size.yml restructured, repository.owner guards added, third-party action
+size.
++efs-pinned to-SHAs-
+ubActons-cache:
+nin
+ae
+ss trist
+‘Official GitHub Security Advisory is published, CVE requested
+pm removes the affected tarballs registry-side in response to the StepSacurity notification from earlier in
+2GipSokerrextmaction
+me:
+the evening — first removal at 22:13:38 { @tanstack/query-core }, last at 23:55:26 { @tanstack/router-core }
+——————
+wy
+BONE:
+oni
+05-12
+SenneherialisseGUEtYy ul mW 2. TOF mV an Van Van SEW, fan ele ol of OC Yams weld ms alan bm
+2
+-
+> Bul
+Pde fi
+oe
+SS
+registry=side.
+=
+16
+intet
+rE
+mi
+send
+Formatinaiwarereports-are-submitted vie npn
+Lessonstearned
+What
+veil
+Whatcou
+beerbetter
+ae
+See
+FOF:
+ase
+Tas
+—_
+rence point:
+he-first malicious publish-(19:20 UTC} and the moment the incident
+ae
+sue #7383, 19:46 UTC).
+Appendix A
+Affasteds
+Shangeis
+=
+From publish
+Fromknown
+
+===== 0005.0s f_0006.jpg rc=0 =====
+
+
+===== 0006.0s f_0007.jpg rc=0 =====
+a
+It always
+
+===== 0007.0s f_0008.jpg rc=0 =====
+It always starts with
+
+===== 0008.0s f_0009.jpg rc=0 =====
+lt always starts with one package.
+
+===== 0009.0s f_0010.jpg rc=0 =====
+e
+@
+e
+e
+e
+e
+e
+e
+e
+@
+e
+@
+®
+@
+e
+e
+e
+e
+e
+e
+e
+@
+e
+e
+@
+®
+e
+e
+e
+®
+e
+@
+@
+e
+@
+e
+e
+e
+®
+e
+@
+
+===== 0010.0s f_0011.jpg rc=0 =====
+e
+e
+e
+e
+e
+e
+@
+e
+e
+e
+e
+e
+e
+®
+e
+e
+e
+e
+e
+e
+@
+e
+e
+@
+e
+e
+e
+e
+e
+e
+e
+e
+e
+S
+e
+e
+J
+e
+®
+@
+
+===== 0011.0s f_0012.jpg rc=0 =====
+One install. One update.
+
+===== 0012.0s f_0013.jpg rc=0 =====
+putes ie
+date. A
+
+===== 0013.0s f_0014.jpg rc=0 =====
+Say Sy
+at
+4 eo)
+a
+Ne
+7 e 7 NY
+Ra
+\I
+OU
+Yc
+Lo
+ao ¥
+ic
+ean Le:
+| a Le
+sy
+se
+)
+Ti
+a DN \ “ wink iio aeaaet
+a.
+S fe NY
+
+===== 0014.0s f_0015.jpg rc=0 =====
+e
+=
+°
+- 2
+fi
+_
+»
+be
+ba
+AS
+»
+°
+—%
+w
+.
+e
+°
+.
+«
+.
+i
+—
+«
+.
+.
+.
+.
+.
+.
+.
+°
+°
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+°
+.
+°
+°
+ry
+°
+.
+°
+.
+a)
+.
+°
+°
+°
+.
+.
+.
+°
+.
+°
+.
+.
+.
+.
+.
+.
+.
+°
+.
+°
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+°
+.
+.
+.
+.
+=
+.
+.
+.
+.
+.
+.
+.
+»
+.
+.
+°)
+2)
+.
+°
+.
+.
+°
+.
+°
+.
+.
+.
+°
+«
+.
+°
+.
+.
+.
+°
+°
+°
+.
+.
+e—
+°
+* @
++
+.
+.
+.
+.
+.
+°
+.
+°
+*
+.
+i
+&
+.
+.
+°
+.
+°
+°
+.
+.
+.
+°
+.
+.
+.
+.
+°
+.
+.
+.
+.
+°
+°
+.
+.
+.
+.
+°
+.
+.
+°
+.
+.
+°
+.
+.
+.
+°
+.
+.
+°
+°
+*
+.
+.
+°
+°
+.
+.
+.
+.
+.
+.
+.
+°
+5
+.
+.
+.
+.
+°
+.
+.
+°.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+«
+.
+te)
+«
+S)
+all.
+eve
+«
+*
+e
+O}
+.
+:
+»
+One in
+.
+.
+.
+.
+One update.-And it sp
+°
+.
+.
+.
+°
+®
+x
+.
+°
+.
+.
+©
+.
+°
+.
+.
+.
+°
+.
+.
+.
+°
+.
+°
+.
+.
+.
+.
+.
+°
+.
+.
+.
+°
+.
+°
+.
+.
+.
+.
+.
+.
+=
+°
+*
+°
+.
+.
+.
+.
+°
+.
+.
+.
+«
+.
+.
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+°
+°
+°
+°
+.
+°
+.
+.
+.
+a
+aa
+"a
+=
+~
+°
+«
+.
+=
+.
+ve
+d
+a
+-.
+m
+&
+..
+-
+‘s
+‘°
+a
+P,
+.
+°
+«
+i:
+ie
+‘s
+.
+‘».
+a!
+«
+
+===== 0015.0s f_0016.jpg rc=0 =====
+.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+«
+°
+a
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+2.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+svi:
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+°
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+°
+
+===== 0016.0s f_0017.jpg rc=0 =====
+The question was
+
+===== 0017.0s f_0018.jpg rc=0 =====
+The question was never if,
+
+===== 0018.0s f_0019.jpg rc=0 =====
+
+
+===== 0019.0s f_0020.jpg rc=0 =====
+It's how far
+
+===== 0020.0s f_0021.jpg rc=0 =====
+It’s how far it goes.
+
+===== 0021.0s f_0022.jpg rc=0 =====
+
+
+===== 0022.0s f_0023.jpg rc=0 =====
+Pet Rag
+fe
+ne dep, Ndency, Every Connection
+Matta vag
+ve
+oo
+1524
+5 of 10 services affected
+ove 28
+197
+Investigation team
+YE
+
+===== 0023.0s f_0024.jpg rc=0 =====
+YB
+Radius Sy
+One SPhendency Every Connection,
+fovea!
+Mate ea,
+5 of 10 services affected
+traces every path.
+=a} {
+
+===== 0024.0s f_0025.jpg rc=0 =====
+"2st Radius
+09
+nm SePendenoy, Every Connection,
+ove:
+2s
+ov
+5 of 10 services affected
+from the
+843907
+——
+G==)(
+Ges) Ea)
+
+===== 0025.0s f_0026.jpg rc=0 =====
+ey
+etasthay
+One dependency, Every connection,
+aw
++ tanec,
+5 of 10 services affected
+from the package,
+200
+
+===== 0026.0s f_0027.jpg rc=0 =====
+> Blast Radius e&:>
+One dependency, Every connection.
+‘Atarcted aes
+5 of 10 services
+affected
+to the service,
+ve
+41001
+
+===== 0027.0s f_0028.jpg rc=0 =====
+One dependency. Every connection.
+ate
+a
+5 of
+40 services affected
+to the service,
+=)
+=a) Gee)
+
+===== 0028.0s f_0029.jpg rc=0 =====
+D Stastraaus GD
+One dependency. Every connection.
+ct
+5 of 10 se!
+vices affected
+to the people on
+G es
+eae es)
+
+===== 0029.0s f_0030.jpg rc=0 =====
+
+
+===== 0030.0s f_0031.jpg rc=0 =====
+And when the next one
+
+===== 0031.0s f_0032.jpg rc=0 =====
+And when the next one /iiis...
+
+===== 0032.0s f_0033.jpg rc=0 =====
+you won't
+
+===== 0033.0s f_0034.jpg rc=0 =====
+you won't hear about it from the
+
+===== 0034.0s f_0035.jpg rc=0 =====
+———————
+——_—
+N
+ECURITY
+News
+Features CISO Al
+id
+Pr
+t showcase Industry news Reviews
+Whit
+s Events Newsletters
+Q
+x
+in
+The IT and security fietd ~
+8: tines
+~ guide te Al adoption
+——
+Cybersecurity news
+—
+-Z
+=.
+Active
+Directory
+i security
+one
+yy
+=
+Hackers disguise phishing as
+Scammers clone candidates
+Fake Arch Linux AUR packages
+Why Active Directory
+voices-to-steal-cash-and-voter
+promising-business
+exploittypos-to-run-malware
+‘weaknesses-stay-open-for
+opportunities
+data ahead of 2026 midterms,
+with root privileges
+years in teams with one or two
+FBI warns
+admins
+=
+Bo
+US
+eS
+The cyber talent shortage? Job
+Android adds Al-powered
+Stolen-ALAPE keys are paying
+DDoS attacks-can-knoclk
+postings-just hita-four-year
+Scam-alerts;hangs-up-on-bank
+for-hackersautonomous:
+Services-offline-beforesinks:
+Sow
+impostors.
+scans
+reach capacity
+=
+==
+=
+=
+
+===== 0035.0s f_0036.jpg rc=0 =====
+==
+ae
+=
+——
+ybercrime-
+Nation-state
+Influence Operations:
+=e
+—_ Leadership
+DP
+|
+=
+if
+li
+Fs
+cygpi
+PUERY
+Moscow police detain
+Zero-click spyware infecting
+Buspected Chinese espionage attackers
+suspected DataSuckers hackers
+devices through online-ads,
+abusing Beyond Trust IT support zero-
+linked to breaches in Ukraine
+researchers say
+=
+a
+and Russia
+day
+=ST CYBER SECURITY NEWS
++i-Recorded Future
+fiz
+SS
+Ou
+Know wnat matters. @
+Act first.
+"t.
+
+===== 0036.0s f_0037.jpg rc=0 =====
+Whelkecord
+you won't hear about it from the news.
+
+===== 0037.0s f_0038.jpg rc=0 =====
+2
+NeTseeurrry
+Infésecurity
+The Register
+Magazine
+pe Reco
+Blast Radius
+alt,
+
+===== 0038.0s f_0039.jpg rc=0 =====
+0
+Blast Radius watches every
+
+===== 0039.0s f_0040.jpg rc=0 =====
+8
+a
+Blast Radius watches every new advisory.
+
+===== 0040.0s f_0041.jpg rc=0 =====
+OQ
+0
+the
+
+===== 0041.0s f_0042.jpg rc=0 =====
+8
+Bi
+the moment one touches your
+
+===== 0042.0s f_0043.jpg rc=0 =====
+iS)
+23)
+the moment one /ouches your
+
+===== 0043.0s f_0044.jpg rc=0 =====
+
+
+===== 0044.0s f_0045.jpg rc=0 =====
+
+
+===== 0045.0s f_0046.jpg rc=0 =====
+
+
+===== 0046.0s f_0047.jpg rc=0 =====
+ne
+
+===== 0047.0s f_0048.jpg rc=0 =====
+LAST RADIUS
+NEW
+DVISOR
+qs reaches 5 of your 10 services.
+01 What happened. A qs vulnerability
+reaches payments-api, auth-service and three
+more.
+
+===== 0048.0s f_0049.jpg rc=0 =====
+BLAST
+ADIUS
+E
+y
+ADVISORY
+qs reaches 5 of your 10 services.
+01 What happened. A qs vulnerability
+reaches payments-api, auth-service and three
+02 Fix first. Patch qs in the three tier-1
+more.
+services.
+
+===== 0049.0s f_0050.jpg rc=0 =====
+BLAST RADIUS
+NEW
+ADVISORY
+as reaches 5 of your 10 services.
+01 What happened. A qs vulnerability
+reaches payments-api, auth-service and three
+02 Fix first. Patch qs in the three tier-1
+more.
+services.
+®3 Check the fix. Re-run the trace. Exposure
+drops to zero.
+
+===== 0050.0s f_0051.jpg rc=0 =====
+BLAST RADIUS
+NEW
+ADVISORY
+as reaches 5 of your 10 services.
+01 What happened. A qs vulnerability
+reaches payments-api, auth-service and three
+02 Fix first. Patch qs in the three tier-1
+more.
+services.
+®3 Check the fix. Re-run the trace. Exposure
+drops to zero.
+
+===== 0051.0s f_0052.jpg rc=0 =====
+
+
+===== 0052.0s f_0053.jpg rc=0 =====
+list
+ctions —
+=
+—
+Cre
+bers file issues reporting the compromise. The attacker deletes them using the-
+=
+a
+=
+edaccount.
+| UTC=axios collaborator DigitaiSrainJS opens PR f+ chore(cit: add deprecate action; #10597 to deprecate the
+sions;
+gs the deleted issues tothe community-and-contacts npmrdirectly
+BIOpeCls
+=
+ae gern
+UTC: malicious versions removed from npm.
+Seqoect=
+Steir
+UTC: ptain-crypto-ys removed from npm
+Milestone:
+SS
+detalied technical timelines:
+Nemuestons
+© StepSeaurity: forensic timeline
++ Datadiog Security Labs: full attack flow and response analysis
+Relationships
+Mone yet
+Lessons learned
+Development
+We are-actively-investigating how.rnru" =
+d=ecess was obtined and reviewing all aspects of our security posture and access:
+No-branches-orpullrequest=
+controls While-we donot have-con'f ie Fi hii5,to Fath is\' m= fis ioidentreinforces the need for-continuous- monitoring;
+=strong account protections, and vigilance across both project infrastructure and individual maintainer environments.
+=
+Participants
+We-will continue to strengthen our practices in alignment with industry best practices and in-collaboration with groups such as the
+—_———===
+—OpenJS Security Working Group.
+~BG?E
+==
+SS pi“~A~7~ posture shouid be continuously monitored and improved. Specifically from this incident:
+©)= open: in: Gittub:Copilot-app:
+=
+Publishing directly froma personal account was a risk that could have been avoided. The OIDC flow and immutable release setup
+—we-aré now adopting should have been in place before this happened.
+Sana
+iSO.
+itomated way to detect an unauthorized publish; Detection depended entirely on the community noticing.
+pen-source |
+ers with high-impact packages are active targets for sophisticated social engineering. Hyper-vigilance is
+——
+—=
+oth or
+ine registry and in apersonal- capacity-
+rr
+oarde
+judi e
+rsio
+=of
+/ made available through a widely used software:
+—
+——
+
+===== 0053.0s f_0054.jpg rc=0 =====
+a
+to
+repositories, bypassing code review.
+eo
+™N
+Th
+ymmits added a minimal GitHub Actions workflow that:
+_—
+iss push to any branch.
+TL;DR
+3itHub OIDC identity token via id
+ken
+What happ
+ibfuscated payload ( _index.js ) that published the packages to npm.
+ona
+sone
+| Technical details
+The install-time
+Because the publish ran inside a legitimate repository's Actions context, the resulting releases shipped with valid SLSA
+What the payload doe
+provenance attestations. The provenance was technically correct: the package really was built by that repository's workflow. What
+Root cause: a compre
+it could not tell you is that the workflow itself was unauthorized. This is the same gap TeamPCP exploited against TanStack a few
+account, valid proven:
+weeks earlier, where over bul hile. everyone.else.is. caught. off. echoes the runner-side
+Impact analysis
+token theft seen in the Trivy GitHub Action compromise. Provenance verification is necessary, and it is not sufficient on its own.
+Detection
+——
+Remediation
+alysis
+Impa of
+.
+:
+L
+Timeline
+ct
+.
+The dire:
+numbers undercount the real exposure. These are build-time dependencies for an enterprise console, so mc
+installs happen on developer workstations and Cl runners, exactly the environments richest in long-lived cloud credentials, regist!
+tokens, and GitHub PATs. The worm behavior compounds this: a single developer who installs an affected version and has publish
+rights to other packages can seed the next wave.
+affected
+e the first malicious publication on June 1, 2026, any of the following ran
+ion on a work
+
+===== 0054.0s f_0055.jpg rc=0 =====
+while everyone else is caught off guard...
+
+===== 0055.0s f_0056.jpg rc=0 =====
+/
+you're already fixing
+
+===== 0056.0s f_0057.jpg rc=0 =====
+
+
+===== 0057.0s f_0058.jpg rc=0 =====
+zy
+Blast Radius
+
+===== 0058.0s f_0059.jpg rc=0 =====
+=
+Blast Radius
+Know how
+
+===== 0059.0s f_0060.jpg rc=0 =====
+=
+Blast Radius
+Know how far it goes,
+
+===== 0060.0s f_0061.jpg rc=0 =====
+<)
+Blast Radius
+Know how far it goes, be/ore it
+
+===== 0061.0s f_0062.jpg rc=0 =====
+<)
+Blast Radius
+Know how far it goes, before it does.
+I
+E
+
+===== 0062.0s f_0063.jpg rc=0 =====
+z=
+Blast Radius
+Know how far it goes, before it does.
+I
+
+===== 0063.0s f_0064.jpg rc=0 =====
+=
+Blast Radius
+Know how far it goes, before it does.
+P

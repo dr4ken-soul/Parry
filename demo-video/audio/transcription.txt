@@ -1,0 +1,15 @@
+S1: A robot controller sends three joint commands, parry reads each one before the actuator does.
+
+S2: A robot arm will happily execute a command that should never have been sent, on 100 microseconds as the budget peri holds itself to.
+
+S3: Parry is a device class guard on the robot's own path, it answers pass, limit, or veto and it always tells you why.
+
+S4: Here is the real console, running the native guard through the local server bridge. This is the host simulator. Not QNX, I am asking for a collision. The command is refused, the reason is given, and the evidence is on screen.
+
+S5: A joint that would exceed its range is clamped, not refused, a safe command is forwarded byte for byte.
+
+S6: These numbers were measured on the QN-X8 target itself, with the QN-X clock 9.8 microseconds at the median, 17.2 at the 99th percentile. Over 10,000 samples, the worst single sample was 1.53 milliseconds, we report that too.
+
+S7: Under the hooded is a QNX resource manager, attach, write, dev control, with the guard scheduled sporadically at priority 60, and to be clear about the limits, QNX OS8 does not provide adaptive partitioning. So this is a priority scheduling result, measured on the target, the 100 microsecond figure is a design budget, not a safety certification.
+
+S8: Perry, a motion safety guard that runs on the device path, answers in microseconds, and tells you why the code and the target evidence are in the repository. Thank you.

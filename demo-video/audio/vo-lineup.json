@@ -1,0 +1,98 @@
+{
+  "S1": {
+    "file": "audio/vo/S1.wav",
+    "text": "A robot controller sends three joint commands. Parry reads each one before the actuator does.",
+    "duration_s": 5.724,
+    "start_s": 0.6,
+    "end_s": 6.324,
+    "words": 15,
+    "wpm": 157.2,
+    "scene_end_s": 8.0,
+    "fits_scene": true,
+    "headroom_s": 1.676
+  },
+  "S2": {
+    "file": "audio/vo/S2.wav",
+    "text": "A robot arm will happily execute a command that should never have been sent. One hundred microseconds is the budget Parry holds itself to.",
+    "duration_s": 7.477,
+    "start_s": 8.6,
+    "end_s": 16.077,
+    "words": 24,
+    "wpm": 192.6,
+    "scene_end_s": 22.0,
+    "fits_scene": true,
+    "headroom_s": 5.923
+  },
+  "S3": {
+    "file": "audio/vo/S3.wav",
+    "text": "Parry is a device class guard on the robot's own path. It answers pass, limit, or veto, and it always tells you why.",
+    "duration_s": 7.454,
+    "start_s": 22.4,
+    "end_s": 29.854,
+    "words": 23,
+    "wpm": 185.1,
+    "scene_end_s": 32.0,
+    "fits_scene": true,
+    "headroom_s": 2.146
+  },
+  "S4": {
+    "file": "audio/vo/S4.wav",
+    "text": "Here is the real console, running the native guard through the local server bridge. This is the host simulator, not Q N X. I am asking for a collision. The command is refused, the reason is given, and the evidence is on screen.",
+    "duration_s": 14.013,
+    "start_s": 32.6,
+    "end_s": 46.613,
+    "words": 43,
+    "wpm": 184.1,
+    "scene_end_s": 55.5,
+    "fits_scene": true,
+    "headroom_s": 8.887
+  },
+  "S5": {
+    "file": "audio/vo/S5.wav",
+    "text": "A joint that would exceed its range is clamped, not refused. A safe command is forwarded byte for byte.",
+    "duration_s": 6.084,
+    "start_s": 55.9,
+    "end_s": 61.984,
+    "words": 19,
+    "wpm": 187.4,
+    "scene_end_s": 82.0,
+    "fits_scene": true,
+    "headroom_s": 20.016
+  },
+  "S6": {
+    "file": "audio/vo/S6.wav",
+    "text": "These numbers were measured on the Q N X eight target itself, with the Q N X clock. Nine point eight microseconds at the median. Seventeen point two at the ninety ninth percentile. Over ten thousand samples. The worst single sample was one point five three milliseconds. We report that too.",
+    "duration_s": 17.74,
+    "start_s": 82.6,
+    "end_s": 100.34,
+    "words": 51,
+    "wpm": 172.5,
+    "scene_end_s": 107.0,
+    "fits_scene": true,
+    "headroom_s": 6.66
+  },
+  "S7": {
+    "file": "audio/vo/S7.wav",
+    "text": "Under the hood it is a Q N X resource manager. Attach, write, and the device control call, with the guard scheduled sporadically at priority sixty. And to be clear about the limits. Q N X O S eight does not provide adaptive partitioning. So this is a priority scheduling result, measured on the target. The hundred microsecond figure is a design budget, not a safety certification.",
+    "duration_s": 24.056,
+    "start_s": 107.4,
+    "end_s": 131.456,
+    "words": 67,
+    "wpm": 167.1,
+    "scene_end_s": 134.0,
+    "fits_scene": true,
+    "headroom_s": 2.544
+  },
+  "S8": {
+    "file": "audio/vo/S8.wav",
+    "text": "Parry. A motion safety guard that runs on the device path, answers in microseconds, and tells you why. The code and the target evidence are in the repository. Thank you.",
+    "duration_s": 11.134,
+    "start_s": 134.4,
+    "end_s": 145.534,
+    "words": 30,
+    "wpm": 161.7,
+    "scene_end_s": 154.0,
+    "fits_scene": true,
+    "headroom_s": 8.466
+  }
+}

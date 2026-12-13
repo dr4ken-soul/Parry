@@ -1,0 +1,1784 @@
+{
+  "language": "en",
+  "language_probability": 1,
+  "duration": 109.4826875,
+  "duration_after_vad": 97.3706875,
+  "text": "You want to buy $20,000 of Nvidia on Big Ed and hold it for a week. You check the price. Did you check the calendar? Inside that week, there can be an earnings report, a Fed decision, or a weekend when Wall Street is shut. A stock's own earnings day moves about 4.7 times a normal day. A trade size for normal days is not sized for that. This is shunt. It shows you what could break your trade before you place it. Say your trade the way you would say it. Shunt reads it back, as a plain question, checks everything scheduled while you hold, and answers. This one does not fit, and it tells you the largest size that would. The chart shows a bad but ordinary stretch for this exact stock, and the day it crosses your limit. Ask about any stock. A new one starts a fresh check, priced against Big Ed's live order book at your size, with fees and slippage counted inside your limit. If you leave something out, it asks instead of guessing. Pick the answers and check. The full check lists every event with its own measured move, the live costs, and an agent hub order ticket, size to fit. Under the hood, Claude only reads your words. Every number is computed by code, from years of history on more than 2,000 stocks, and bit gets live books. And it is checked. Range is built only from earlier data, catch about 4 and 5 later moves, which is the target. We can now change the options fall short, and the page says so. Shunt measures. It does not predict and you decide. Try it at shunt8.versal.app.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.18,
+      "end": 31.76,
+      "text": " You want to buy $20,000 of Nvidia on Big Ed and hold it for a week. You check the price. Did you check the calendar? Inside that week, there can be an earnings report, a Fed decision, or a weekend when Wall Street is shut. A stock's own earnings day moves about 4.7 times a normal day. A trade size for normal days is not sized for that. This is shunt. It shows you what could break your trade before you place it. Say your trade the way you would say it. Shunt reads it back,",
+      "avg_logprob": -0.12519335947116883,
+      "no_speech_prob": 0.16231223940849304,
+      "words": [
+        {
+          "start": 0.18,
+          "end": 0.6,
+          "word": " You",
+          "probability": 0.7685734033584595
+        },
+        {
+          "start": 0.6,
+          "end": 0.72,
+          "word": " want",
+          "probability": 0.8661290407180786
+        },
+        {
+          "start": 0.72,
+          "end": 0.8,
+          "word": " to",
+          "probability": 0.9952551126480103
+        },
+        {
+          "start": 0.8,
+          "end": 0.92,
+          "word": " buy",
+          "probability": 0.9978982210159302
+        },
+        {
+          "start": 0.92,
+          "end": 1.26,
+          "word": " $20",
+          "probability": 0.847127765417099
+        },
+        {
+          "start": 1.26,
+          "end": 1.68,
+          "word": ",000",
+          "probability": 0.9916193187236786
+        },
+        {
+          "start": 1.68,
+          "end": 2.14,
+          "word": " of",
+          "probability": 0.9764659404754639
+        },
+        {
+          "start": 2.14,
+          "end": 2.34,
+          "word": " Nvidia",
+          "probability": 0.4695441424846649
+        },
+        {
+          "start": 2.34,
+          "end": 2.74,
+          "word": " on",
+          "probability": 0.9956159591674805
+        },
+        {
+          "start": 2.74,
+          "end": 2.96,
+          "word": " Big",
+          "probability": 0.3213035762310028
+        },
+        {
+          "start": 2.96,
+          "end": 3.2,
+          "word": " Ed",
+          "probability": 0.5454401969909668
+        },
+        {
+          "start": 3.2,
+          "end": 3.58,
+          "word": " and",
+          "probability": 0.8623892068862915
+        },
+        {
+          "start": 3.58,
+          "end": 3.82,
+          "word": " hold",
+          "probability": 0.9951187372207642
+        },
+        {
+          "start": 3.82,
+          "end": 3.96,
+          "word": " it",
+          "probability": 0.9969505071640015
+        },
+        {
+          "start": 3.96,
+          "end": 4.1,
+          "word": " for",
+          "probability": 0.9985468983650208
+        },
+        {
+          "start": 4.1,
+          "end": 4.2,
+          "word": " a",
+          "probability": 0.9990280866622925
+        },
+        {
+          "start": 4.2,
+          "end": 4.38,
+          "word": " week.",
+          "probability": 0.9976404905319214
+        },
+        {
+          "start": 4.9,
+          "end": 5.02,
+          "word": " You",
+          "probability": 0.959610641002655
+        },
+        {
+          "start": 5.02,
+          "end": 5.18,
+          "word": " check",
+          "probability": 0.9611877202987671
+        },
+        {
+          "start": 5.18,
+          "end": 5.32,
+          "word": " the",
+          "probability": 0.9969293475151062
+        },
+        {
+          "start": 5.32,
+          "end": 5.54,
+          "word": " price.",
+          "probability": 0.9975011944770813
+        },
+        {
+          "start": 6.08,
+          "end": 6.24,
+          "word": " Did",
+          "probability": 0.9893317222595215
+        },
+        {
+          "start": 6.24,
+          "end": 6.32,
+          "word": " you",
+          "probability": 0.9989176988601685
+        },
+        {
+          "start": 6.32,
+          "end": 6.5,
+          "word": " check",
+          "probability": 0.9968116879463196
+        },
+        {
+          "start": 6.5,
+          "end": 6.6,
+          "word": " the",
+          "probability": 0.997047483921051
+        },
+        {
+          "start": 6.6,
+          "end": 6.86,
+          "word": " calendar?",
+          "probability": 0.9925791621208191
+        },
+        {
+          "start": 8.26,
+          "end": 8.7,
+          "word": " Inside",
+          "probability": 0.9784108400344849
+        },
+        {
+          "start": 8.7,
+          "end": 8.96,
+          "word": " that",
+          "probability": 0.9901688098907471
+        },
+        {
+          "start": 8.96,
+          "end": 9.14,
+          "word": " week,",
+          "probability": 0.99167400598526
+        },
+        {
+          "start": 9.28,
+          "end": 9.36,
+          "word": " there",
+          "probability": 0.9956508278846741
+        },
+        {
+          "start": 9.36,
+          "end": 9.5,
+          "word": " can",
+          "probability": 0.9977149963378906
+        },
+        {
+          "start": 9.5,
+          "end": 9.66,
+          "word": " be",
+          "probability": 0.9988625049591064
+        },
+        {
+          "start": 9.66,
+          "end": 9.76,
+          "word": " an",
+          "probability": 0.9794329404830933
+        },
+        {
+          "start": 9.76,
+          "end": 9.98,
+          "word": " earnings",
+          "probability": 0.9837596416473389
+        },
+        {
+          "start": 9.98,
+          "end": 10.4,
+          "word": " report,",
+          "probability": 0.9982776641845703
+        },
+        {
+          "start": 10.86,
+          "end": 10.92,
+          "word": " a",
+          "probability": 0.9929754734039307
+        },
+        {
+          "start": 10.92,
+          "end": 11.12,
+          "word": " Fed",
+          "probability": 0.7498276829719543
+        },
+        {
+          "start": 11.12,
+          "end": 11.46,
+          "word": " decision,",
+          "probability": 0.9646270275115967
+        },
+        {
+          "start": 11.94,
+          "end": 12.12,
+          "word": " or",
+          "probability": 0.9967639446258545
+        },
+        {
+          "start": 12.12,
+          "end": 12.24,
+          "word": " a",
+          "probability": 0.9951175451278687
+        },
+        {
+          "start": 12.24,
+          "end": 12.46,
+          "word": " weekend",
+          "probability": 0.9841554164886475
+        },
+        {
+          "start": 12.46,
+          "end": 12.76,
+          "word": " when",
+          "probability": 0.9478780627250671
+        },
+        {
+          "start": 12.76,
+          "end": 12.94,
+          "word": " Wall",
+          "probability": 0.9902408123016357
+        },
+        {
+          "start": 12.94,
+          "end": 13.24,
+          "word": " Street",
+          "probability": 0.9557080268859863
+        },
+        {
+          "start": 13.24,
+          "end": 13.4,
+          "word": " is",
+          "probability": 0.9965540170669556
+        },
+        {
+          "start": 13.4,
+          "end": 13.62,
+          "word": " shut.",
+          "probability": 0.976418673992157
+        },
+        {
+          "start": 14.22,
+          "end": 14.24,
+          "word": " A",
+          "probability": 0.989192545413971
+        },
+        {
+          "start": 14.24,
+          "end": 14.58,
+          "word": " stock's",
+          "probability": 0.729556530714035
+        },
+        {
+          "start": 14.58,
+          "end": 14.68,
+          "word": " own",
+          "probability": 0.8015783429145813
+        },
+        {
+          "start": 14.68,
+          "end": 14.88,
+          "word": " earnings",
+          "probability": 0.9821548461914062
+        },
+        {
+          "start": 14.88,
+          "end": 15.26,
+          "word": " day",
+          "probability": 0.9776966571807861
+        },
+        {
+          "start": 15.26,
+          "end": 15.56,
+          "word": " moves",
+          "probability": 0.9941474199295044
+        },
+        {
+          "start": 15.56,
+          "end": 15.88,
+          "word": " about",
+          "probability": 0.9948042035102844
+        },
+        {
+          "start": 15.88,
+          "end": 16.22,
+          "word": " 4",
+          "probability": 0.9310231804847717
+        },
+        {
+          "start": 16.22,
+          "end": 16.8,
+          "word": ".7",
+          "probability": 0.9958445131778717
+        },
+        {
+          "start": 16.8,
+          "end": 17.0,
+          "word": " times",
+          "probability": 0.930787205696106
+        },
+        {
+          "start": 17.0,
+          "end": 17.2,
+          "word": " a",
+          "probability": 0.8112313151359558
+        },
+        {
+          "start": 17.2,
+          "end": 17.36,
+          "word": " normal",
+          "probability": 0.9978051781654358
+        },
+        {
+          "start": 17.36,
+          "end": 17.64,
+          "word": " day.",
+          "probability": 0.9971231818199158
+        },
+        {
+          "start": 18.16,
+          "end": 18.18,
+          "word": " A",
+          "probability": 0.992925763130188
+        },
+        {
+          "start": 18.18,
+          "end": 18.36,
+          "word": " trade",
+          "probability": 0.995215654373169
+        },
+        {
+          "start": 18.36,
+          "end": 18.7,
+          "word": " size",
+          "probability": 0.9807401895523071
+        },
+        {
+          "start": 18.7,
+          "end": 18.94,
+          "word": " for",
+          "probability": 0.9908612966537476
+        },
+        {
+          "start": 18.94,
+          "end": 19.12,
+          "word": " normal",
+          "probability": 0.9816755652427673
+        },
+        {
+          "start": 19.12,
+          "end": 19.5,
+          "word": " days",
+          "probability": 0.9984449744224548
+        },
+        {
+          "start": 19.5,
+          "end": 19.84,
+          "word": " is",
+          "probability": 0.9718128442764282
+        },
+        {
+          "start": 19.84,
+          "end": 20.1,
+          "word": " not",
+          "probability": 0.9914273023605347
+        },
+        {
+          "start": 20.1,
+          "end": 20.4,
+          "word": " sized",
+          "probability": 0.8481075763702393
+        },
+        {
+          "start": 20.4,
+          "end": 20.64,
+          "word": " for",
+          "probability": 0.9973592162132263
+        },
+        {
+          "start": 20.64,
+          "end": 20.82,
+          "word": " that.",
+          "probability": 0.9988942742347717
+        },
+        {
+          "start": 22.02,
+          "end": 22.46,
+          "word": " This",
+          "probability": 0.9898366332054138
+        },
+        {
+          "start": 22.46,
+          "end": 22.58,
+          "word": " is",
+          "probability": 0.997554361820221
+        },
+        {
+          "start": 22.58,
+          "end": 22.86,
+          "word": " shunt.",
+          "probability": 0.8100752234458923
+        },
+        {
+          "start": 23.38,
+          "end": 23.46,
+          "word": " It",
+          "probability": 0.9918236136436462
+        },
+        {
+          "start": 23.46,
+          "end": 23.66,
+          "word": " shows",
+          "probability": 0.9985547661781311
+        },
+        {
+          "start": 23.66,
+          "end": 23.86,
+          "word": " you",
+          "probability": 0.9973983764648438
+        },
+        {
+          "start": 23.86,
+          "end": 23.98,
+          "word": " what",
+          "probability": 0.9944979548454285
+        },
+        {
+          "start": 23.98,
+          "end": 24.1,
+          "word": " could",
+          "probability": 0.9851588606834412
+        },
+        {
+          "start": 24.1,
+          "end": 24.32,
+          "word": " break",
+          "probability": 0.9952665567398071
+        },
+        {
+          "start": 24.32,
+          "end": 24.52,
+          "word": " your",
+          "probability": 0.9954980611801147
+        },
+        {
+          "start": 24.52,
+          "end": 24.78,
+          "word": " trade",
+          "probability": 0.9980547428131104
+        },
+        {
+          "start": 24.78,
+          "end": 25.02,
+          "word": " before",
+          "probability": 0.9973530769348145
+        },
+        {
+          "start": 25.02,
+          "end": 25.26,
+          "word": " you",
+          "probability": 0.9989674091339111
+        },
+        {
+          "start": 25.26,
+          "end": 25.44,
+          "word": " place",
+          "probability": 0.998638927936554
+        },
+        {
+          "start": 25.44,
+          "end": 25.66,
+          "word": " it.",
+          "probability": 0.9983898401260376
+        },
+        {
+          "start": 26.82,
+          "end": 27.26,
+          "word": " Say",
+          "probability": 0.9918128252029419
+        },
+        {
+          "start": 27.26,
+          "end": 27.4,
+          "word": " your",
+          "probability": 0.6004249453544617
+        },
+        {
+          "start": 27.4,
+          "end": 27.6,
+          "word": " trade",
+          "probability": 0.9919804334640503
+        },
+        {
+          "start": 27.6,
+          "end": 27.82,
+          "word": " the",
+          "probability": 0.9929558038711548
+        },
+        {
+          "start": 27.82,
+          "end": 27.94,
+          "word": " way",
+          "probability": 0.9995012283325195
+        },
+        {
+          "start": 27.94,
+          "end": 28.08,
+          "word": " you",
+          "probability": 0.9949609041213989
+        },
+        {
+          "start": 28.08,
+          "end": 28.16,
+          "word": " would",
+          "probability": 0.9952995777130127
+        },
+        {
+          "start": 28.16,
+          "end": 28.34,
+          "word": " say",
+          "probability": 0.9929863810539246
+        },
+        {
+          "start": 28.34,
+          "end": 28.54,
+          "word": " it.",
+          "probability": 0.997037410736084
+        },
+        {
+          "start": 30.86,
+          "end": 31.12,
+          "word": " Shunt",
+          "probability": 0.9587587416172028
+        },
+        {
+          "start": 31.12,
+          "end": 31.34,
+          "word": " reads",
+          "probability": 0.9878467917442322
+        },
+        {
+          "start": 31.34,
+          "end": 31.58,
+          "word": " it",
+          "probability": 0.9846737384796143
+        },
+        {
+          "start": 31.58,
+          "end": 31.76,
+          "word": " back,",
+          "probability": 0.7074593901634216
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 31.76,
+      "end": 64.98,
+      "text": " as a plain question, checks everything scheduled while you hold, and answers. This one does not fit, and it tells you the largest size that would. The chart shows a bad but ordinary stretch for this exact stock, and the day it crosses your limit. Ask about any stock. A new one starts a fresh check, priced against Big Ed's live order book at your size, with fees and slippage counted inside your limit. If you leave something out, it asks instead of guessing.",
+      "avg_logprob": -0.09127704791870772,
+      "no_speech_prob": 0.09327568113803864,
+      "words": [
+        {
+          "start": 31.76,
+          "end": 32.0,
+          "word": " as",
+          "probability": 0.05809514597058296
+        },
+        {
+          "start": 32.0,
+          "end": 32.06,
+          "word": " a",
+          "probability": 0.9545516967773438
+        },
+        {
+          "start": 32.06,
+          "end": 32.28,
+          "word": " plain",
+          "probability": 0.7545830011367798
+        },
+        {
+          "start": 32.28,
+          "end": 32.72,
+          "word": " question,",
+          "probability": 0.9969966411590576
+        },
+        {
+          "start": 33.12,
+          "end": 33.32,
+          "word": " checks",
+          "probability": 0.9592972993850708
+        },
+        {
+          "start": 33.32,
+          "end": 33.86,
+          "word": " everything",
+          "probability": 0.9875994920730591
+        },
+        {
+          "start": 33.86,
+          "end": 34.24,
+          "word": " scheduled",
+          "probability": 0.9789642095565796
+        },
+        {
+          "start": 34.24,
+          "end": 34.58,
+          "word": " while",
+          "probability": 0.9798435568809509
+        },
+        {
+          "start": 34.58,
+          "end": 34.72,
+          "word": " you",
+          "probability": 0.9970280528068542
+        },
+        {
+          "start": 34.72,
+          "end": 35.04,
+          "word": " hold,",
+          "probability": 0.9975353479385376
+        },
+        {
+          "start": 35.38,
+          "end": 35.46,
+          "word": " and",
+          "probability": 0.989512026309967
+        },
+        {
+          "start": 35.46,
+          "end": 35.78,
+          "word": " answers.",
+          "probability": 0.9962887763977051
+        },
+        {
+          "start": 36.36,
+          "end": 36.56,
+          "word": " This",
+          "probability": 0.9931406378746033
+        },
+        {
+          "start": 36.56,
+          "end": 36.7,
+          "word": " one",
+          "probability": 0.9970642924308777
+        },
+        {
+          "start": 36.7,
+          "end": 36.82,
+          "word": " does",
+          "probability": 0.9923997521400452
+        },
+        {
+          "start": 36.82,
+          "end": 37.02,
+          "word": " not",
+          "probability": 0.9990967512130737
+        },
+        {
+          "start": 37.02,
+          "end": 37.36,
+          "word": " fit,",
+          "probability": 0.9978436231613159
+        },
+        {
+          "start": 37.7,
+          "end": 37.9,
+          "word": " and",
+          "probability": 0.9972042441368103
+        },
+        {
+          "start": 37.9,
+          "end": 37.98,
+          "word": " it",
+          "probability": 0.989293098449707
+        },
+        {
+          "start": 37.98,
+          "end": 38.18,
+          "word": " tells",
+          "probability": 0.9944977164268494
+        },
+        {
+          "start": 38.18,
+          "end": 38.32,
+          "word": " you",
+          "probability": 0.9947234392166138
+        },
+        {
+          "start": 38.32,
+          "end": 38.42,
+          "word": " the",
+          "probability": 0.99813312292099
+        },
+        {
+          "start": 38.42,
+          "end": 38.72,
+          "word": " largest",
+          "probability": 0.9691404104232788
+        },
+        {
+          "start": 38.72,
+          "end": 39.04,
+          "word": " size",
+          "probability": 0.9980964064598083
+        },
+        {
+          "start": 39.04,
+          "end": 39.26,
+          "word": " that",
+          "probability": 0.9892423748970032
+        },
+        {
+          "start": 39.26,
+          "end": 39.48,
+          "word": " would.",
+          "probability": 0.9942732453346252
+        },
+        {
+          "start": 40.7,
+          "end": 41.02,
+          "word": " The",
+          "probability": 0.9392761588096619
+        },
+        {
+          "start": 41.02,
+          "end": 41.22,
+          "word": " chart",
+          "probability": 0.99639493227005
+        },
+        {
+          "start": 41.22,
+          "end": 41.5,
+          "word": " shows",
+          "probability": 0.9974363446235657
+        },
+        {
+          "start": 41.5,
+          "end": 41.66,
+          "word": " a",
+          "probability": 0.9986205101013184
+        },
+        {
+          "start": 41.66,
+          "end": 41.96,
+          "word": " bad",
+          "probability": 0.9964708089828491
+        },
+        {
+          "start": 41.96,
+          "end": 42.22,
+          "word": " but",
+          "probability": 0.7871946692466736
+        },
+        {
+          "start": 42.22,
+          "end": 42.54,
+          "word": " ordinary",
+          "probability": 0.9975830316543579
+        },
+        {
+          "start": 42.54,
+          "end": 43.1,
+          "word": " stretch",
+          "probability": 0.9994055032730103
+        },
+        {
+          "start": 43.1,
+          "end": 43.36,
+          "word": " for",
+          "probability": 0.9969981908798218
+        },
+        {
+          "start": 43.36,
+          "end": 43.54,
+          "word": " this",
+          "probability": 0.9947013854980469
+        },
+        {
+          "start": 43.54,
+          "end": 43.7,
+          "word": " exact",
+          "probability": 0.9981289505958557
+        },
+        {
+          "start": 43.7,
+          "end": 44.28,
+          "word": " stock,",
+          "probability": 0.9954089522361755
+        },
+        {
+          "start": 44.68,
+          "end": 44.84,
+          "word": " and",
+          "probability": 0.9976940751075745
+        },
+        {
+          "start": 44.84,
+          "end": 44.94,
+          "word": " the",
+          "probability": 0.9961590766906738
+        },
+        {
+          "start": 44.94,
+          "end": 45.12,
+          "word": " day",
+          "probability": 0.9978016018867493
+        },
+        {
+          "start": 45.12,
+          "end": 45.3,
+          "word": " it",
+          "probability": 0.9622011184692383
+        },
+        {
+          "start": 45.3,
+          "end": 45.54,
+          "word": " crosses",
+          "probability": 0.9980243444442749
+        },
+        {
+          "start": 45.54,
+          "end": 45.82,
+          "word": " your",
+          "probability": 0.996378481388092
+        },
+        {
+          "start": 45.82,
+          "end": 46.06,
+          "word": " limit.",
+          "probability": 0.9977883100509644
+        },
+        {
+          "start": 47.24,
+          "end": 47.72,
+          "word": " Ask",
+          "probability": 0.97523432970047
+        },
+        {
+          "start": 47.72,
+          "end": 47.92,
+          "word": " about",
+          "probability": 0.9980851411819458
+        },
+        {
+          "start": 47.92,
+          "end": 48.06,
+          "word": " any",
+          "probability": 0.9980940222740173
+        },
+        {
+          "start": 48.06,
+          "end": 48.38,
+          "word": " stock.",
+          "probability": 0.9977610111236572
+        },
+        {
+          "start": 51.28,
+          "end": 51.34,
+          "word": " A",
+          "probability": 0.9926155805587769
+        },
+        {
+          "start": 51.34,
+          "end": 51.48,
+          "word": " new",
+          "probability": 0.9993636012077332
+        },
+        {
+          "start": 51.48,
+          "end": 51.72,
+          "word": " one",
+          "probability": 0.99779212474823
+        },
+        {
+          "start": 51.72,
+          "end": 51.94,
+          "word": " starts",
+          "probability": 0.9975589513778687
+        },
+        {
+          "start": 51.94,
+          "end": 52.12,
+          "word": " a",
+          "probability": 0.9885116815567017
+        },
+        {
+          "start": 52.12,
+          "end": 52.36,
+          "word": " fresh",
+          "probability": 0.9949191212654114
+        },
+        {
+          "start": 52.36,
+          "end": 52.74,
+          "word": " check,",
+          "probability": 0.9299826622009277
+        },
+        {
+          "start": 53.14,
+          "end": 53.34,
+          "word": " priced",
+          "probability": 0.9882636070251465
+        },
+        {
+          "start": 53.34,
+          "end": 53.72,
+          "word": " against",
+          "probability": 0.996982991695404
+        },
+        {
+          "start": 53.72,
+          "end": 54.0,
+          "word": " Big",
+          "probability": 0.38146519660949707
+        },
+        {
+          "start": 54.0,
+          "end": 54.28,
+          "word": " Ed's",
+          "probability": 0.4201131465888466
+        },
+        {
+          "start": 54.28,
+          "end": 54.48,
+          "word": " live",
+          "probability": 0.31777191162109375
+        },
+        {
+          "start": 54.48,
+          "end": 54.84,
+          "word": " order",
+          "probability": 0.956508994102478
+        },
+        {
+          "start": 54.84,
+          "end": 55.08,
+          "word": " book",
+          "probability": 0.9018555879592896
+        },
+        {
+          "start": 55.08,
+          "end": 55.26,
+          "word": " at",
+          "probability": 0.9895472526550293
+        },
+        {
+          "start": 55.26,
+          "end": 55.34,
+          "word": " your",
+          "probability": 0.9960306286811829
+        },
+        {
+          "start": 55.34,
+          "end": 55.66,
+          "word": " size,",
+          "probability": 0.9962992072105408
+        },
+        {
+          "start": 56.08,
+          "end": 56.26,
+          "word": " with",
+          "probability": 0.9982609152793884
+        },
+        {
+          "start": 56.26,
+          "end": 56.5,
+          "word": " fees",
+          "probability": 0.989933431148529
+        },
+        {
+          "start": 56.5,
+          "end": 56.78,
+          "word": " and",
+          "probability": 0.9931499361991882
+        },
+        {
+          "start": 56.78,
+          "end": 57.2,
+          "word": " slippage",
+          "probability": 0.9784500201543173
+        },
+        {
+          "start": 57.2,
+          "end": 57.46,
+          "word": " counted",
+          "probability": 0.994273841381073
+        },
+        {
+          "start": 57.46,
+          "end": 57.86,
+          "word": " inside",
+          "probability": 0.9940271377563477
+        },
+        {
+          "start": 57.86,
+          "end": 58.14,
+          "word": " your",
+          "probability": 0.9939752221107483
+        },
+        {
+          "start": 58.14,
+          "end": 58.36,
+          "word": " limit.",
+          "probability": 0.9972266554832458
+        },
+        {
+          "start": 62.26,
+          "end": 62.74,
+          "word": " If",
+          "probability": 0.9974163770675659
+        },
+        {
+          "start": 62.74,
+          "end": 62.88,
+          "word": " you",
+          "probability": 0.9990529417991638
+        },
+        {
+          "start": 62.88,
+          "end": 63.0,
+          "word": " leave",
+          "probability": 0.9988504648208618
+        },
+        {
+          "start": 63.0,
+          "end": 63.24,
+          "word": " something",
+          "probability": 0.9986338019371033
+        },
+        {
+          "start": 63.24,
+          "end": 63.62,
+          "word": " out,",
+          "probability": 0.9975062012672424
+        },
+        {
+          "start": 63.96,
+          "end": 64.06,
+          "word": " it",
+          "probability": 0.9976904392242432
+        },
+        {
+          "start": 64.06,
+          "end": 64.26,
+          "word": " asks",
+          "probability": 0.9793360829353333
+        },
+        {
+          "start": 64.26,
+          "end": 64.6,
+          "word": " instead",
+          "probability": 0.979546844959259
+        },
+        {
+          "start": 64.6,
+          "end": 64.8,
+          "word": " of",
+          "probability": 0.9987531900405884
+        },
+        {
+          "start": 64.8,
+          "end": 64.98,
+          "word": " guessing.",
+          "probability": 0.9868784546852112
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 66.14,
+      "end": 99.95,
+      "text": " Pick the answers and check. The full check lists every event with its own measured move, the live costs, and an agent hub order ticket, size to fit. Under the hood, Claude only reads your words. Every number is computed by code, from years of history on more than 2,000 stocks, and bit gets live books. And it is checked. Range is built only from earlier data, catch about 4 and 5 later moves, which is the target. We can now",
+      "avg_logprob": -0.16724917864558672,
+      "no_speech_prob": 0.0351097546517849,
+      "words": [
+        {
+          "start": 66.14,
+          "end": 66.66,
+          "word": " Pick",
+          "probability": 0.0605638213455677
+        },
+        {
+          "start": 66.66,
+          "end": 66.82,
+          "word": " the",
+          "probability": 0.9917829036712646
+        },
+        {
+          "start": 66.82,
+          "end": 67.14,
+          "word": " answers",
+          "probability": 0.9927299618721008
+        },
+        {
+          "start": 67.14,
+          "end": 67.66,
+          "word": " and",
+          "probability": 0.7518824934959412
+        },
+        {
+          "start": 67.66,
+          "end": 67.86,
+          "word": " check.",
+          "probability": 0.992148220539093
+        },
+        {
+          "start": 73.65,
+          "end": 73.73,
+          "word": " The",
+          "probability": 0.9606091976165771
+        },
+        {
+          "start": 73.73,
+          "end": 73.93,
+          "word": " full",
+          "probability": 0.9317677617073059
+        },
+        {
+          "start": 73.93,
+          "end": 74.13,
+          "word": " check",
+          "probability": 0.8899617791175842
+        },
+        {
+          "start": 74.13,
+          "end": 74.47,
+          "word": " lists",
+          "probability": 0.9800133109092712
+        },
+        {
+          "start": 74.47,
+          "end": 74.85,
+          "word": " every",
+          "probability": 0.9955246448516846
+        },
+        {
+          "start": 74.85,
+          "end": 75.31,
+          "word": " event",
+          "probability": 0.9986774325370789
+        },
+        {
+          "start": 75.31,
+          "end": 75.49,
+          "word": " with",
+          "probability": 0.9957291483879089
+        },
+        {
+          "start": 75.49,
+          "end": 75.67,
+          "word": " its",
+          "probability": 0.9345663785934448
+        },
+        {
+          "start": 75.67,
+          "end": 75.93,
+          "word": " own",
+          "probability": 0.9979575872421265
+        },
+        {
+          "start": 75.93,
+          "end": 76.29,
+          "word": " measured",
+          "probability": 0.9850084781646729
+        },
+        {
+          "start": 76.29,
+          "end": 76.63,
+          "word": " move,",
+          "probability": 0.9851318001747131
+        },
+        {
+          "start": 77.11,
+          "end": 77.19,
+          "word": " the",
+          "probability": 0.9610059261322021
+        },
+        {
+          "start": 77.19,
+          "end": 77.35,
+          "word": " live",
+          "probability": 0.6913922429084778
+        },
+        {
+          "start": 77.35,
+          "end": 77.65,
+          "word": " costs,",
+          "probability": 0.9909278750419617
+        },
+        {
+          "start": 78.19,
+          "end": 78.37,
+          "word": " and",
+          "probability": 0.9886896014213562
+        },
+        {
+          "start": 78.37,
+          "end": 78.45,
+          "word": " an",
+          "probability": 0.9937746524810791
+        },
+        {
+          "start": 78.45,
+          "end": 78.71,
+          "word": " agent",
+          "probability": 0.7523545026779175
+        },
+        {
+          "start": 78.71,
+          "end": 78.99,
+          "word": " hub",
+          "probability": 0.8879106640815735
+        },
+        {
+          "start": 78.99,
+          "end": 79.15,
+          "word": " order",
+          "probability": 0.8943926692008972
+        },
+        {
+          "start": 79.15,
+          "end": 79.53,
+          "word": " ticket,",
+          "probability": 0.9981359243392944
+        },
+        {
+          "start": 79.83,
+          "end": 80.11,
+          "word": " size",
+          "probability": 0.8851327896118164
+        },
+        {
+          "start": 80.11,
+          "end": 80.33,
+          "word": " to",
+          "probability": 0.9373457431793213
+        },
+        {
+          "start": 80.33,
+          "end": 80.53,
+          "word": " fit.",
+          "probability": 0.9980806112289429
+        },
+        {
+          "start": 81.73,
+          "end": 82.13,
+          "word": " Under",
+          "probability": 0.9904518127441406
+        },
+        {
+          "start": 82.13,
+          "end": 82.27,
+          "word": " the",
+          "probability": 0.9942635893821716
+        },
+        {
+          "start": 82.27,
+          "end": 82.49,
+          "word": " hood,",
+          "probability": 0.830507218837738
+        },
+        {
+          "start": 82.93,
+          "end": 83.07,
+          "word": " Claude",
+          "probability": 0.4329715967178345
+        },
+        {
+          "start": 83.07,
+          "end": 83.57,
+          "word": " only",
+          "probability": 0.991870641708374
+        },
+        {
+          "start": 83.57,
+          "end": 83.85,
+          "word": " reads",
+          "probability": 0.9982313513755798
+        },
+        {
+          "start": 83.85,
+          "end": 84.05,
+          "word": " your",
+          "probability": 0.9965004920959473
+        },
+        {
+          "start": 84.05,
+          "end": 84.27,
+          "word": " words.",
+          "probability": 0.9957972764968872
+        },
+        {
+          "start": 84.97,
+          "end": 85.11,
+          "word": " Every",
+          "probability": 0.9620954990386963
+        },
+        {
+          "start": 85.11,
+          "end": 85.39,
+          "word": " number",
+          "probability": 0.9981902241706848
+        },
+        {
+          "start": 85.39,
+          "end": 85.67,
+          "word": " is",
+          "probability": 0.9994925260543823
+        },
+        {
+          "start": 85.67,
+          "end": 86.05,
+          "word": " computed",
+          "probability": 0.9975663423538208
+        },
+        {
+          "start": 86.05,
+          "end": 86.39,
+          "word": " by",
+          "probability": 0.9994218349456787
+        },
+        {
+          "start": 86.39,
+          "end": 86.69,
+          "word": " code,",
+          "probability": 0.9819648861885071
+        },
+        {
+          "start": 87.15,
+          "end": 87.29,
+          "word": " from",
+          "probability": 0.9959050416946411
+        },
+        {
+          "start": 87.29,
+          "end": 87.51,
+          "word": " years",
+          "probability": 0.9976508021354675
+        },
+        {
+          "start": 87.51,
+          "end": 87.75,
+          "word": " of",
+          "probability": 0.9990940093994141
+        },
+        {
+          "start": 87.75,
+          "end": 88.05,
+          "word": " history",
+          "probability": 0.9971103668212891
+        },
+        {
+          "start": 88.05,
+          "end": 88.43,
+          "word": " on",
+          "probability": 0.8577338457107544
+        },
+        {
+          "start": 88.43,
+          "end": 88.67,
+          "word": " more",
+          "probability": 0.9982619881629944
+        },
+        {
+          "start": 88.67,
+          "end": 88.85,
+          "word": " than",
+          "probability": 0.9910954236984253
+        },
+        {
+          "start": 88.85,
+          "end": 89.07,
+          "word": " 2",
+          "probability": 0.6264736652374268
+        },
+        {
+          "start": 89.07,
+          "end": 89.43,
+          "word": ",000",
+          "probability": 0.9929051697254181
+        },
+        {
+          "start": 89.43,
+          "end": 89.75,
+          "word": " stocks,",
+          "probability": 0.9953023195266724
+        },
+        {
+          "start": 90.21,
+          "end": 90.31,
+          "word": " and",
+          "probability": 0.9973996877670288
+        },
+        {
+          "start": 90.31,
+          "end": 90.47,
+          "word": " bit",
+          "probability": 0.34976908564567566
+        },
+        {
+          "start": 90.47,
+          "end": 90.63,
+          "word": " gets",
+          "probability": 0.9139611721038818
+        },
+        {
+          "start": 90.63,
+          "end": 90.87,
+          "word": " live",
+          "probability": 0.9880594611167908
+        },
+        {
+          "start": 90.87,
+          "end": 91.17,
+          "word": " books.",
+          "probability": 0.9937705397605896
+        },
+        {
+          "start": 92.45,
+          "end": 92.93,
+          "word": " And",
+          "probability": 0.9615487456321716
+        },
+        {
+          "start": 92.93,
+          "end": 92.99,
+          "word": " it",
+          "probability": 0.9824296236038208
+        },
+        {
+          "start": 92.99,
+          "end": 93.09,
+          "word": " is",
+          "probability": 0.992443859577179
+        },
+        {
+          "start": 93.09,
+          "end": 93.31,
+          "word": " checked.",
+          "probability": 0.9985860586166382
+        },
+        {
+          "start": 93.91,
+          "end": 94.07,
+          "word": " Range",
+          "probability": 0.47580090165138245
+        },
+        {
+          "start": 94.07,
+          "end": 94.25,
+          "word": " is",
+          "probability": 0.9842563271522522
+        },
+        {
+          "start": 94.25,
+          "end": 94.47,
+          "word": " built",
+          "probability": 0.9755789041519165
+        },
+        {
+          "start": 94.47,
+          "end": 94.77,
+          "word": " only",
+          "probability": 0.9944233298301697
+        },
+        {
+          "start": 94.77,
+          "end": 95.11,
+          "word": " from",
+          "probability": 0.996033251285553
+        },
+        {
+          "start": 95.11,
+          "end": 95.41,
+          "word": " earlier",
+          "probability": 0.995992124080658
+        },
+        {
+          "start": 95.41,
+          "end": 95.83,
+          "word": " data,",
+          "probability": 0.9987491369247437
+        },
+        {
+          "start": 96.05,
+          "end": 96.27,
+          "word": " catch",
+          "probability": 0.9633864164352417
+        },
+        {
+          "start": 96.27,
+          "end": 96.53,
+          "word": " about",
+          "probability": 0.9875509142875671
+        },
+        {
+          "start": 96.53,
+          "end": 96.89,
+          "word": " 4",
+          "probability": 0.21197769045829773
+        },
+        {
+          "start": 96.89,
+          "end": 97.07,
+          "word": " and",
+          "probability": 0.8192431330680847
+        },
+        {
+          "start": 97.07,
+          "end": 97.39,
+          "word": " 5",
+          "probability": 0.9875162839889526
+        },
+        {
+          "start": 97.39,
+          "end": 97.69,
+          "word": " later",
+          "probability": 0.9825611710548401
+        },
+        {
+          "start": 97.69,
+          "end": 97.97,
+          "word": " moves,",
+          "probability": 0.9954575300216675
+        },
+        {
+          "start": 98.41,
+          "end": 98.57,
+          "word": " which",
+          "probability": 0.9987554550170898
+        },
+        {
+          "start": 98.57,
+          "end": 98.67,
+          "word": " is",
+          "probability": 0.9979896545410156
+        },
+        {
+          "start": 98.67,
+          "end": 98.77,
+          "word": " the",
+          "probability": 0.998422384262085
+        },
+        {
+          "start": 98.77,
+          "end": 98.99,
+          "word": " target.",
+          "probability": 0.9918835163116455
+        },
+        {
+          "start": 99.69,
+          "end": 99.71,
+          "word": " We",
+          "probability": 0.8415842652320862
+        },
+        {
+          "start": 99.71,
+          "end": 99.93,
+          "word": " can",
+          "probability": 0.9538929462432861
+        },
+        {
+          "start": 99.93,
+          "end": 99.95,
+          "word": " now",
+          "probability": 0.08698127418756485
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 99.95,
+      "end": 108.41,
+      "text": " change the options fall short, and the page says so. Shunt measures. It does not predict and you decide. Try it at shunt8.versal.app.",
+      "avg_logprob": -0.4420310717362624,
+      "no_speech_prob": 0.06290354579687119,
+      "words": [
+        {
+          "start": 99.95,
+          "end": 99.99,
+          "word": " change",
+          "probability": 0.000507913704495877
+        },
+        {
+          "start": 99.99,
+          "end": 100.05,
+          "word": " the",
+          "probability": 0.04165656492114067
+        },
+        {
+          "start": 100.05,
+          "end": 100.05,
+          "word": " options",
+          "probability": 0.021756773814558983
+        },
+        {
+          "start": 100.05,
+          "end": 100.15,
+          "word": " fall",
+          "probability": 0.7723701596260071
+        },
+        {
+          "start": 100.15,
+          "end": 100.55,
+          "word": " short,",
+          "probability": 0.9988465309143066
+        },
+        {
+          "start": 100.95,
+          "end": 101.01,
+          "word": " and",
+          "probability": 0.9912850260734558
+        },
+        {
+          "start": 101.01,
+          "end": 101.07,
+          "word": " the",
+          "probability": 0.9956434965133667
+        },
+        {
+          "start": 101.07,
+          "end": 101.31,
+          "word": " page",
+          "probability": 0.9883574843406677
+        },
+        {
+          "start": 101.31,
+          "end": 101.59,
+          "word": " says",
+          "probability": 0.9972739815711975
+        },
+        {
+          "start": 101.59,
+          "end": 101.91,
+          "word": " so.",
+          "probability": 0.692683756351471
+        },
+        {
+          "start": 103.03,
+          "end": 103.59,
+          "word": " Shunt",
+          "probability": 0.7610747814178467
+        },
+        {
+          "start": 103.59,
+          "end": 103.71,
+          "word": " measures.",
+          "probability": 0.6801854372024536
+        },
+        {
+          "start": 104.51,
+          "end": 104.53,
+          "word": " It",
+          "probability": 0.9809684157371521
+        },
+        {
+          "start": 104.53,
+          "end": 104.61,
+          "word": " does",
+          "probability": 0.8107105493545532
+        },
+        {
+          "start": 104.61,
+          "end": 104.79,
+          "word": " not",
+          "probability": 0.9985559582710266
+        },
+        {
+          "start": 104.79,
+          "end": 105.11,
+          "word": " predict",
+          "probability": 0.9951999187469482
+        },
+        {
+          "start": 105.11,
+          "end": 105.59,
+          "word": " and",
+          "probability": 0.49538156390190125
+        },
+        {
+          "start": 105.59,
+          "end": 105.71,
+          "word": " you",
+          "probability": 0.9945882558822632
+        },
+        {
+          "start": 105.71,
+          "end": 106.01,
+          "word": " decide.",
+          "probability": 0.998643696308136
+        },
+        {
+          "start": 106.61,
+          "end": 106.73,
+          "word": " Try",
+          "probability": 0.974319577217102
+        },
+        {
+          "start": 106.73,
+          "end": 106.89,
+          "word": " it",
+          "probability": 0.969277560710907
+        },
+        {
+          "start": 106.89,
+          "end": 106.95,
+          "word": " at",
+          "probability": 0.9854071140289307
+        },
+        {
+          "start": 106.95,
+          "end": 107.37,
+          "word": " shunt8",
+          "probability": 0.8206833600997925
+        },
+        {
+          "start": 107.37,
+          "end": 108.03,
+          "word": ".versal",
+          "probability": 0.9230885108311971
+        },
+        {
+          "start": 108.03,
+          "end": 108.41,
+          "word": ".app.",
+          "probability": 0.9654679298400879
+        }
+      ]
+    }
+  ],
+  "model": "faster-whisper base.en int8"
+}

@@ -1,0 +1,347 @@
+[
+  {
+    "event": 1,
+    "peak_s": 7.866667,
+    "scene_score": 0.212686,
+    "times_s": [
+      7.266667,
+      7.466666999999999,
+      7.6666669999999995,
+      7.866667,
+      8.066666999999999,
+      8.266667,
+      8.466667
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_001_0007.867s"
+  },
+  {
+    "event": 2,
+    "peak_s": 12.866667,
+    "scene_score": 1.0,
+    "times_s": [
+      12.266667,
+      12.466667,
+      12.666667,
+      12.866667,
+      13.066666999999999,
+      13.266667,
+      13.466667
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_002_0012.867s"
+  },
+  {
+    "event": 3,
+    "peak_s": 27.2,
+    "scene_score": 1.0,
+    "times_s": [
+      26.599999999999998,
+      26.8,
+      27.0,
+      27.2,
+      27.4,
+      27.599999999999998,
+      27.8
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_003_0027.200s"
+  },
+  {
+    "event": 4,
+    "peak_s": 37.466667,
+    "scene_score": 0.163667,
+    "times_s": [
+      36.866667,
+      37.066667,
+      37.266667,
+      37.466667,
+      37.666667000000004,
+      37.866667,
+      38.066667
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_004_0037.467s"
+  },
+  {
+    "event": 5,
+    "peak_s": 43.8,
+    "scene_score": 0.155139,
+    "times_s": [
+      43.199999999999996,
+      43.4,
+      43.599999999999994,
+      43.8,
+      44.0,
+      44.199999999999996,
+      44.4
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_005_0043.800s"
+  },
+  {
+    "event": 6,
+    "peak_s": 46.0,
+    "scene_score": 0.231107,
+    "times_s": [
+      45.4,
+      45.6,
+      45.8,
+      46.0,
+      46.2,
+      46.4,
+      46.6
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_006_0046.000s"
+  },
+  {
+    "event": 7,
+    "peak_s": 50.6,
+    "scene_score": 0.164226,
+    "times_s": [
+      50.0,
+      50.2,
+      50.4,
+      50.6,
+      50.800000000000004,
+      51.0,
+      51.2
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_007_0050.600s"
+  },
+  {
+    "event": 8,
+    "peak_s": 62.6,
+    "scene_score": 0.078485,
+    "times_s": [
+      62.0,
+      62.2,
+      62.4,
+      62.6,
+      62.800000000000004,
+      63.0,
+      63.2
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_008_0062.600s"
+  },
+  {
+    "event": 9,
+    "peak_s": 68.633333,
+    "scene_score": 0.117614,
+    "times_s": [
+      68.033333,
+      68.23333299999999,
+      68.43333299999999,
+      68.633333,
+      68.833333,
+      69.033333,
+      69.23333299999999
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_009_0068.633s"
+  },
+  {
+    "event": 10,
+    "peak_s": 72.566667,
+    "scene_score": 0.230068,
+    "times_s": [
+      71.966667,
+      72.16666699999999,
+      72.36666699999999,
+      72.566667,
+      72.766667,
+      72.966667,
+      73.16666699999999
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_010_0072.567s"
+  },
+  {
+    "event": 11,
+    "peak_s": 75.633333,
+    "scene_score": 0.134815,
+    "times_s": [
+      75.033333,
+      75.23333299999999,
+      75.43333299999999,
+      75.633333,
+      75.833333,
+      76.033333,
+      76.23333299999999
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_011_0075.633s"
+  },
+  {
+    "event": 12,
+    "peak_s": 84.233333,
+    "scene_score": 0.071794,
+    "times_s": [
+      83.63333300000001,
+      83.833333,
+      84.033333,
+      84.233333,
+      84.433333,
+      84.63333300000001,
+      84.833333
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_012_0084.233s"
+  },
+  {
+    "event": 13,
+    "peak_s": 87.6,
+    "scene_score": 0.163839,
+    "times_s": [
+      87.0,
+      87.19999999999999,
+      87.39999999999999,
+      87.6,
+      87.8,
+      88.0,
+      88.19999999999999
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_013_0087.600s"
+  },
+  {
+    "event": 14,
+    "peak_s": 93.033333,
+    "scene_score": 0.061921,
+    "times_s": [
+      92.433333,
+      92.633333,
+      92.833333,
+      93.033333,
+      93.233333,
+      93.433333,
+      93.633333
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_014_0093.033s"
+  },
+  {
+    "event": 15,
+    "peak_s": 94.9,
+    "scene_score": 0.188707,
+    "times_s": [
+      94.30000000000001,
+      94.5,
+      94.7,
+      94.9,
+      95.10000000000001,
+      95.30000000000001,
+      95.5
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_015_0094.900s"
+  },
+  {
+    "event": 16,
+    "peak_s": 100.5,
+    "scene_score": 0.12321,
+    "times_s": [
+      99.9,
+      100.1,
+      100.3,
+      100.5,
+      100.7,
+      100.9,
+      101.1
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_016_0100.500s"
+  },
+  {
+    "event": 17,
+    "peak_s": 104.066667,
+    "scene_score": 0.180369,
+    "times_s": [
+      103.466667,
+      103.66666699999999,
+      103.86666699999999,
+      104.066667,
+      104.266667,
+      104.466667,
+      104.66666699999999
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_017_0104.067s"
+  },
+  {
+    "event": 18,
+    "peak_s": 112.566667,
+    "scene_score": 1.0,
+    "times_s": [
+      111.966667,
+      112.16666699999999,
+      112.36666699999999,
+      112.566667,
+      112.766667,
+      112.966667,
+      113.16666699999999
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_018_0112.567s"
+  },
+  {
+    "event": 19,
+    "peak_s": 120.433333,
+    "scene_score": 1.0,
+    "times_s": [
+      119.83333300000001,
+      120.033333,
+      120.233333,
+      120.433333,
+      120.63333300000001,
+      120.83333300000001,
+      121.033333
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_019_0120.433s"
+  },
+  {
+    "event": 20,
+    "peak_s": 131.466667,
+    "scene_score": 0.09303,
+    "times_s": [
+      130.866667,
+      131.066667,
+      131.266667,
+      131.466667,
+      131.666667,
+      131.866667,
+      132.066667
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_020_0131.467s"
+  },
+  {
+    "event": 21,
+    "peak_s": 136.6,
+    "scene_score": 0.07185,
+    "times_s": [
+      136.0,
+      136.2,
+      136.4,
+      136.6,
+      136.79999999999998,
+      137.0,
+      137.2
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_021_0136.600s"
+  },
+  {
+    "event": 22,
+    "peak_s": 141.6,
+    "scene_score": 0.127154,
+    "times_s": [
+      141.0,
+      141.2,
+      141.4,
+      141.6,
+      141.79999999999998,
+      142.0,
+      142.2
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_022_0141.600s"
+  },
+  {
+    "event": 23,
+    "peak_s": 147.233333,
+    "scene_score": 1.0,
+    "times_s": [
+      146.633333,
+      146.83333299999998,
+      147.033333,
+      147.233333,
+      147.43333299999998,
+      147.633333,
+      147.83333299999998
+    ],
+    "dir": "/tmp/refs-other-analysis/kick_off/dense_transitions/event_023_0147.233s"
+  }
+]

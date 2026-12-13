@@ -1,0 +1,33 @@
+[0000.210 --> 0007.830] X-Layer and TapeOut asked builders for projects that meet the real needs of Web2 and Web3 users.
+[0007.830 --> 0012.970] So we decided to build KickOff, a free prediction game on real matches.
+[0012.970 --> 0016.930] Every match week, friends predict scores in their group chats.
+[0016.930 --> 0023.890] And every week, the same argument, who really said 2-1 and who changed their answer after the goal,
+[0023.890 --> 0027.250] nobody can prove what they predicted, or when.
+[0027.250 --> 0033.570] With KickOff, you start a group and share one code, or you play alone with solo prediction,
+[0033.570 --> 0037.650] no sign up, a wallet is optional, you can link one.
+[0037.650 --> 0039.330] You choose a real match.
+[0039.330 --> 0046.130] For football, you make 3 predictions, the result, whether both team score and the exact score,
+[0046.130 --> 0047.410] then you seal them.
+[0047.410 --> 0050.610] No other player can see your prediction before KickOff.
+[0050.610 --> 0056.370] 10 minutes before KickOff, predictions close, and everyone is locked on X-Layer.
+[0056.370 --> 0062.930] From that moment, nothing can be added or changed, not by a player and not by us.
+[0062.930 --> 0069.890] After the final whistle, KickOff opens every prediction by itself, scores it, and updates the leaderboard.
+[0069.890 --> 0072.880] You don't have to come back and do anything.
+[0072.880 --> 0075.760] This has already happened with real players.
+[0075.760 --> 0080.560] On the 27th of November, they predicted Nottingham against Chelsea,
+[0080.560 --> 0085.840] locked on X-Layer before KickOff, opened during the match, scored at full time,
+[0085.840 --> 0087.920] nobody touched anything.
+[0087.920 --> 0093.120] KickOff is for football and basketball fans, and the group chats they already have.
+[0093.120 --> 0095.120] For them, it is free.
+[0095.120 --> 0097.760] The business is brands and communities.
+[0097.760 --> 0104.240] They run sponsored groups of up to 5,000 players, with a prize in USDT or USDC.
+[0104.240 --> 0110.320] In a brand's group, you link your OKX wallet, and your prize is paid straight into it on X-Layer,
+[0110.320 --> 0112.800] where anyone can check the payment.
+[0112.800 --> 0117.680] A group of 1,000 players cost about USDT $30 a month to run on X-Layer.
+[0117.680 --> 0120.720] The proposed price is 120.
+[0120.720 --> 0125.280] Everything you just saw runs on four parts of tape out, circuits.
+[0125.280 --> 0131.820] Each scoring rule is its own circuit on X-Layer, so anyone can read the rule that gave them their points.
+[0131.820 --> 0136.820] A container, the league's own account, which every record sits under.
+[0136.820 --> 0141.700] Tape send, every lock and every result written with its time,
+[0141.700 --> 0147.460] and D-web, the opened predictions, and the whole website, stored on X-Layer.
+[0147.460 --> 0151.700] KickOff, our entry for X-Layer, tape out, accelerate.

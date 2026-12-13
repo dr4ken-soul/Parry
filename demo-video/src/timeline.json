@@ -1,0 +1,40 @@
+{
+  "title": "Parry — device-class motion safety on QNX 8.0",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 154.0,
+  "music": {
+    "file": "audio/candidates/dawn_deliberatethought.m4a",
+    "offset": 23.456,
+    "duration": 154.0,
+    "track": "Deliberate Thought",
+    "author": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "note": "One continuous excerpt through the recording's own ending; no loop."
+  },
+  "segments": [
+    {"id":"S1","step":"01 HOOK","source":"captures/mg-hook.mp4","start":0.0,"duration":8.0,"pad_end":0.4,"evidence":"ILLUSTRATED COMMAND PATH","title":"Every command meets the gate.","plate":"EVERY COMMAND PASSES ONE GATE"},
+    {"id":"S2","step":"02 THE RISK","source":"captures/mg-stakes.mp4","start":8.0,"duration":14.0,"evidence":"DESIGN CONSTRAINT","title":"A guard is useful only if it answers in time.","plate":"100 µs IS A DESIGN BUDGET"},
+    {"id":"S3","step":"03 THE DEVICE","source":"captures/mg-diagram.mp4","start":22.0,"duration":10.0,"pad_end":0.5,"evidence":"VERIFIED ARCHITECTURE","title":"One device. Three answers.","plate":"PASS · LIMIT · VETO"},
+    {"id":"S4","step":"04 LIVE VETO","source":"captures/console-veto.webm","start":32.0,"duration":23.5,"pad_end":1.5,"evidence":"SERVER LIVE · HOST SIMULATOR · NOT QNX","title":"A collision is refused.","plate":"NATIVE C GUARD · HOST TELEMETRY"},
+    {"id":"S5","step":"05 LIMIT · PASS","source":"captures/console-limit-pass.webm","start":55.5,"duration":26.5,"evidence":"SERVER LIVE · HOST SIMULATOR · NOT QNX","title":"Limit, then pass.","plate":"LIMIT CLAMPS · PASS PRESERVES BYTES"},
+    {"id":"S6A","step":"06 ON TARGET","source":"captures/mg-terminal.mp4","start":82.0,"duration":8.0,"evidence":"QNX TARGET · COMMITTED CI OUTPUT","title":"The device path passes on QNX.","plate":"SELECTED TARGET OUTPUT · VALUES VERBATIM","fade_in":0.2},
+    {"id":"S6B","step":"06 ON TARGET","source":"captures/benchmarks.webm","start":90.0,"duration":8.0,"evidence":"REAL APP · COMMITTED QNX RESULTS","title":"Target measurements, not host estimates.","plate":"QNX 8.0 · CLOCKCYCLES · 10,000 SAMPLES"},
+    {"id":"S6C","step":"06 ON TARGET","source":"captures/mg-data.mp4","start":98.0,"duration":9.0,"evidence":"QNX 8.0 · QEMU x86_64","title":"The outlier stays on screen.","plate":"P99.9 66.1 µs · MAX 1.53 ms"},
+    {"id":"S7A","step":"07 SCOPE","source":"captures/mg-arch.mp4","start":107.0,"duration":8.0,"evidence":"VERIFIED SOURCE ARCHITECTURE","title":"A QNX resource manager.","plate":"RESMGR · IOFUNC · DEVCTL"},
+    {"id":"S7B","step":"07 SCOPE","source":"captures/pipeline.webm","start":115.0,"duration":7.0,"evidence":"REAL APP · HOST TELEMETRY","title":"One command path. One interception line.","plate":"REAL 3D PIPELINE SCENE"},
+    {"id":"S7C","step":"07 SCOPE","source":"captures/mg-scope.mp4","start":122.0,"duration":12.0,"evidence":"HONEST SCOPE","title":"What Parry does not claim.","plate":"PRIORITY SCHEDULING · NOT APS"},
+    {"id":"S8","step":"08 PARRY","source":"captures/mg-end.mp4","start":134.0,"duration":20.0,"pad_end":0.5,"evidence":"","title":"","plate":""}
+  ],
+  "narration": [
+    {"id":"S1","file":"audio/processed/S1.wav","start":0.6},
+    {"id":"S2","file":"audio/processed/S2.wav","start":8.6},
+    {"id":"S3","file":"audio/processed/S3.wav","start":22.4},
+    {"id":"S4","file":"audio/processed/S4.wav","start":32.6},
+    {"id":"S5","file":"audio/processed/S5.wav","start":55.9},
+    {"id":"S6","file":"audio/processed/S6.wav","start":82.6},
+    {"id":"S7","file":"audio/processed/S7.wav","start":107.4},
+    {"id":"S8","file":"audio/processed/S8.wav","start":134.4}
+  ]
+}

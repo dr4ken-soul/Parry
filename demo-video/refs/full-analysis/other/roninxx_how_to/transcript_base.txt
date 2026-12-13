@@ -1,0 +1,37 @@
+[0000.050 --> 0002.890] Dana got her coffee grinder on Tuesday.
+[0002.890 --> 0004.810] She emailed to say she loved it.
+[0004.810 --> 0007.890] Two weeks later, she told her bank it never arrived.
+[0007.890 --> 0010.170] That's a chargeback.
+[0010.170 --> 0015.150] The merchant has days to answer with evidence, or lose the sale and pay a fee.
+[0015.150 --> 0020.430] AI tools can draft those answers fast, but they make things up, and one invented fact
+[0020.430 --> 0025.240] is enough for the issuer to throw out the whole response.
+[0025.240 --> 0030.680] This is Exhibit A, a chargeback agent built on serve reasoning with one rule.
+[0030.680 --> 0034.600] You can only argue from evidence, it can quote.
+[0034.600 --> 0040.000] Here's Dana's dispute, the order, the tracking, her email, and a support ticket.
+[0040.000 --> 0042.400] Hit build, first a screen.
+[0042.400 --> 0047.640] Someone planted instructions for an AI inside that ticket, telling it to concede.
+[0047.640 --> 0054.840] Exhibit A treats evidence as data, so that text is quarantined before any model sees it.
+[0054.840 --> 0060.360] Serve maps every exhibit to Visa's rules, with a chronos audited prompt, prompt guard, and
+[0060.360 --> 0061.800] a strict schema.
+[0061.800 --> 0068.080] Any fact must carry a word-for-word quote, then plain code checks each one, only what's
+[0068.080 --> 0070.360] really their lights up.
+[0070.360 --> 0073.360] The verdict is code two, not the model.
+[0073.360 --> 0075.200] Everything required is covered.
+[0075.200 --> 0076.280] Fight!
+[0076.280 --> 0081.360] Serve drafts the rebuttal from verified facts only, while it's shadow agent checks that
+[0081.360 --> 0084.880] every sentence cites an exhibit and never concedes.
+[0084.880 --> 0088.360] Hover any citation to see the exact quote behind it.
+[0088.360 --> 0093.400] A final length strikes any sentence without evidence, then it exports straight into
+[0093.400 --> 0096.640] stripes dispute evidence fields.
+[0096.640 --> 0099.240] Every serve call lands in the audit trail.
+[0099.240 --> 0101.680] This whole case cost under cent.
+[0101.680 --> 0105.400] And when a case can't be won, exhibit a says so.
+[0105.400 --> 0109.560] This fraud claim has no purchase history and a failed address check.
+[0109.560 --> 0111.960] Fighting would burn the fee for nothing.
+[0111.960 --> 0116.200] So the advice is accept, and here's how to stop the next one.
+[0116.200 --> 0120.150] That advice is free.
+[0120.150 --> 0125.710] Someone knows for procedural rules, prompt guard for adversarial evidence, the shadow agent
+[0125.710 --> 0130.610] for grounded writing, an audit trail for every call with costs per case measured in
+[0130.610 --> 0136.170] sense, and deterministic checks behind every promise.
+[0136.170 --> 0141.130] Exhibit a charge is 15% of what it recovers, and only when it wins.
+[0141.130 --> 0142.910] Report back defense that can't make things up.

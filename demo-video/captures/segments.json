@@ -1,0 +1,22 @@
+[
+  {
+    "name": "console-veto",
+    "file": "/root/Parry/demo-video/captures/console-veto.webm",
+    "errors": 0
+  },
+  {
+    "name": "console-limit-pass",
+    "file": "/root/Parry/demo-video/captures/console-limit-pass.webm",
+    "errors": 0
+  },
+  {
+    "name": "pipeline",
+    "file": "/root/Parry/demo-video/captures/pipeline.webm",
+    "errors": 0
+  },
+  {
+    "name": "benchmarks",
+    "file": "/root/Parry/demo-video/captures/benchmarks.webm",
+    "errors": 0
+  }
+]

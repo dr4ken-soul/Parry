@@ -1,0 +1,403 @@
+{
+  "threshold": 0.05,
+  "min_separation_s": 0.8,
+  "offsets_s": [
+    -0.4,
+    -0.2,
+    0.0,
+    0.2,
+    0.4
+  ],
+  "events": [
+    {
+      "event": 0,
+      "detected_time": 7.933333,
+      "score": 0.134094,
+      "sample_times": [
+        7.533333333333333,
+        7.733333333333333,
+        7.933333333333334,
+        8.133333333333333,
+        8.333333333333334
+      ],
+      "sample_frames": [
+        226,
+        232,
+        238,
+        244,
+        250
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000001.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000002.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000003.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000004.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000005.jpg"
+      ]
+    },
+    {
+      "event": 1,
+      "detected_time": 21.866667,
+      "score": 1.0,
+      "sample_times": [
+        21.466666666666665,
+        21.666666666666668,
+        21.866666666666667,
+        22.066666666666666,
+        22.266666666666666
+      ],
+      "sample_frames": [
+        644,
+        650,
+        656,
+        662,
+        668
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000006.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000007.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000008.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000009.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000010.jpg"
+      ]
+    },
+    {
+      "event": 2,
+      "detected_time": 26.633333,
+      "score": 1.0,
+      "sample_times": [
+        26.233333333333334,
+        26.433333333333334,
+        26.633333333333333,
+        26.833333333333332,
+        27.033333333333335
+      ],
+      "sample_frames": [
+        787,
+        793,
+        799,
+        805,
+        811
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000011.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000012.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000013.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000014.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000015.jpg"
+      ]
+    },
+    {
+      "event": 3,
+      "detected_time": 30.433333,
+      "score": 0.243616,
+      "sample_times": [
+        30.033333333333335,
+        30.233333333333334,
+        30.433333333333334,
+        30.633333333333333,
+        30.833333333333332
+      ],
+      "sample_frames": [
+        901,
+        907,
+        913,
+        919,
+        925
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000016.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000017.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000018.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000019.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000020.jpg"
+      ]
+    },
+    {
+      "event": 4,
+      "detected_time": 40.466667,
+      "score": 0.200273,
+      "sample_times": [
+        40.06666666666667,
+        40.266666666666666,
+        40.46666666666667,
+        40.666666666666664,
+        40.86666666666667
+      ],
+      "sample_frames": [
+        1202,
+        1208,
+        1214,
+        1220,
+        1226
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000021.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000022.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000023.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000024.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000025.jpg"
+      ]
+    },
+    {
+      "event": 5,
+      "detected_time": 47.1,
+      "score": 0.238788,
+      "sample_times": [
+        46.7,
+        46.9,
+        47.1,
+        47.3,
+        47.5
+      ],
+      "sample_frames": [
+        1401,
+        1407,
+        1413,
+        1419,
+        1425
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000026.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000027.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000028.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000029.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000030.jpg"
+      ]
+    },
+    {
+      "event": 6,
+      "detected_time": 50.8,
+      "score": 0.214822,
+      "sample_times": [
+        50.4,
+        50.6,
+        50.8,
+        51.0,
+        51.2
+      ],
+      "sample_frames": [
+        1512,
+        1518,
+        1524,
+        1530,
+        1536
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000031.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000032.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000033.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000034.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000035.jpg"
+      ]
+    },
+    {
+      "event": 7,
+      "detected_time": 59.433333,
+      "score": 0.22405,
+      "sample_times": [
+        59.03333333333333,
+        59.233333333333334,
+        59.43333333333333,
+        59.63333333333333,
+        59.833333333333336
+      ],
+      "sample_frames": [
+        1771,
+        1777,
+        1783,
+        1789,
+        1795
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000036.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000037.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000038.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000039.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_00_000040.jpg"
+      ]
+    },
+    {
+      "event": 8,
+      "detected_time": 62.2,
+      "score": 0.16258,
+      "sample_times": [
+        61.8,
+        62.0,
+        62.2,
+        62.4,
+        62.6
+      ],
+      "sample_frames": [
+        1854,
+        1860,
+        1866,
+        1872,
+        1878
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000001.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000002.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000003.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000004.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000005.jpg"
+      ]
+    },
+    {
+      "event": 9,
+      "detected_time": 70.4,
+      "score": 0.09127,
+      "sample_times": [
+        70.0,
+        70.2,
+        70.4,
+        70.6,
+        70.8
+      ],
+      "sample_frames": [
+        2100,
+        2106,
+        2112,
+        2118,
+        2124
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000006.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000007.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000008.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000009.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000010.jpg"
+      ]
+    },
+    {
+      "event": 10,
+      "detected_time": 73.133333,
+      "score": 0.797337,
+      "sample_times": [
+        72.73333333333333,
+        72.93333333333334,
+        73.13333333333334,
+        73.33333333333333,
+        73.53333333333333
+      ],
+      "sample_frames": [
+        2182,
+        2188,
+        2194,
+        2200,
+        2206
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000011.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000012.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000013.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000014.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000015.jpg"
+      ]
+    },
+    {
+      "event": 11,
+      "detected_time": 73.966667,
+      "score": 0.933209,
+      "sample_times": [
+        73.56666666666666,
+        73.76666666666667,
+        73.96666666666667,
+        74.16666666666667,
+        74.36666666666666
+      ],
+      "sample_frames": [
+        2207,
+        2213,
+        2219,
+        2225,
+        2231
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000016.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000017.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000018.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000019.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000020.jpg"
+      ]
+    },
+    {
+      "event": 12,
+      "detected_time": 81.466667,
+      "score": 1.0,
+      "sample_times": [
+        81.06666666666666,
+        81.26666666666667,
+        81.46666666666667,
+        81.66666666666667,
+        81.86666666666666
+      ],
+      "sample_frames": [
+        2432,
+        2438,
+        2444,
+        2450,
+        2456
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000021.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000022.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000023.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000024.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000025.jpg"
+      ]
+    },
+    {
+      "event": 13,
+      "detected_time": 92.3,
+      "score": 1.0,
+      "sample_times": [
+        91.9,
+        92.1,
+        92.3,
+        92.5,
+        92.7
+      ],
+      "sample_frames": [
+        2757,
+        2763,
+        2769,
+        2775,
+        2781
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000026.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000027.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000028.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000029.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000030.jpg"
+      ]
+    },
+    {
+      "event": 14,
+      "detected_time": 102.866667,
+      "score": 1.0,
+      "sample_times": [
+        102.46666666666667,
+        102.66666666666667,
+        102.86666666666666,
+        103.06666666666666,
+        103.26666666666667
+      ],
+      "sample_frames": [
+        3074,
+        3080,
+        3086,
+        3092,
+        3098
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000031.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000032.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000033.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000034.jpg",
+        "/tmp/refs-jdollar/01-stock-trade/frames/transitions/chunk_01_000035.jpg"
+      ]
+    }
+  ]
+}

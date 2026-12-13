@@ -1,0 +1,4264 @@
+{
+  "language": "en",
+  "language_probability": 1,
+  "duration": 231.7866875,
+  "duration_after_vad": 230.1386875,
+  "text": "On October 10th last year, about 19 billion dollars of leveraged positions were wiped out in a few hours, 1.7 billion of it was bets on Solana going up. Most of them could see their health number, but a number never saved alone, someone has to act, even at 3 in the morning. So I built Steady, it watches every risk in your Solana wallet, blocks a bad signature before you sign it, and acts on its own when something is about to hurt you. This is Steady, live on Solana Mainnet, paste any wallet, no sign in, it reads the chain, and buys what the chain can't know from telegraph miners, with a receipt for each answer. Here's a real public wallet, Steady finds one thing that could hurt it, a Kamino loan close to liquidation, and the exact price where it goes. Its health number matches what Kamino itself shows, and the fix is already worked out, repay part of the debt, and lift the health to 1.5. One click on Prepare Fix Builds that Transaction, and runs it on Mainnet without sending it. It would succeed, using the loan's own collateral, so you need no spare cash, then Phantom asks you to approve, nothing moves until you do. For facts the chain can't tell you, like news about the protocols you use, Steady pays telegraph miners per answer, and keeps the receipt. Now the part that acts, Steady Guard. You pick a line, and sign a rescue once. Steady checks the loan every 45 seconds, and sends it only when health reaches your line. It never holds a key. This is my own wallet, in a live test. I earned a real Kamino loan at a line of 1.22, then pushed it to the line myself with a small borrow. Steady sent the rescue. Then a second, independent telegraph miner, Truvian, confirmed the rescue settled on Solana. Proof 1. Health 1 from 1.18, 8 back to 1.288. The debt went from $13 to $10.04. Here it is on Solana Explorer. Success, finalized, from my own wallet, sent by Steady with the bytes I signed. Deped Guard does the same for stable coins. You sign a swap out of the coin ahead of time. It fires only when three independent telegraph price miners agree the coin hit your line. For a test fire, I set the line above a dollar. Three miners agreed USDC was just under a dollar, so the swap went out. Proof 2. On Solana Explorer, two USDC went out, and 2.002 USDC came back. Steady also checks a transaction before you sign it. Here's a real drainer trick, one instruction that hands your whole wallet to someone else's program. Steady runs it on mainnet, without sending it. Block, do not sign this, and the reason, in plain words, after this, the wallet is not yours. Other agents pay Steady too. On virtual's ACP, it sells a Solana wallet risk check for half a USDC. Two pay jobs settled on base. To be honest, the first buyer was our own test agent. Proof 3. The payout on base. And the telegraph answers Steady buys can settle in USDC on Monad. Here's one, red straight from Monad Testnet. Steady also makes calls about real positions before the outcome. It signs them, writes them on chain first, and lets the chain settle them later. On the numbers, Steady lands closer to what happened than a plain AI does. Under the hood, telegraph does the real work. Three price miners decide when a guard fires. A second miner confirms each rescue landed. News, sanctions, and rates are bought per answer over X402, and sealed in a signed memo. And Steady runs its own miner for Solana pool liquidity. Steady. It watches your wallet, and acts before it hurts. Try it at Steady.Dollar.site, and follow along at $7.82.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 8.72,
+      "text": " On October 10th last year, about 19 billion dollars of leveraged positions were wiped out in a few hours, 1.7 billion of it was bets on Solana going up.",
+      "avg_logprob": -0.11659569635584548,
+      "no_speech_prob": 0.05295278877019882,
+      "words": [
+        {
+          "start": 0.24,
+          "end": 0.66,
+          "word": " On",
+          "probability": 0.8923836350440979
+        },
+        {
+          "start": 0.66,
+          "end": 0.92,
+          "word": " October",
+          "probability": 0.9715209007263184
+        },
+        {
+          "start": 0.92,
+          "end": 1.36,
+          "word": " 10th",
+          "probability": 0.905779242515564
+        },
+        {
+          "start": 1.36,
+          "end": 1.46,
+          "word": " last",
+          "probability": 0.923809289932251
+        },
+        {
+          "start": 1.46,
+          "end": 1.72,
+          "word": " year,",
+          "probability": 0.9979429841041565
+        },
+        {
+          "start": 2.02,
+          "end": 2.1,
+          "word": " about",
+          "probability": 0.9930022358894348
+        },
+        {
+          "start": 2.1,
+          "end": 2.58,
+          "word": " 19",
+          "probability": 0.28019392490386963
+        },
+        {
+          "start": 2.58,
+          "end": 2.9,
+          "word": " billion",
+          "probability": 0.9825276732444763
+        },
+        {
+          "start": 2.9,
+          "end": 3.32,
+          "word": " dollars",
+          "probability": 0.961972713470459
+        },
+        {
+          "start": 3.32,
+          "end": 3.48,
+          "word": " of",
+          "probability": 0.9968649744987488
+        },
+        {
+          "start": 3.48,
+          "end": 3.88,
+          "word": " leveraged",
+          "probability": 0.7195061147212982
+        },
+        {
+          "start": 3.88,
+          "end": 4.2,
+          "word": " positions",
+          "probability": 0.994354248046875
+        },
+        {
+          "start": 4.2,
+          "end": 4.46,
+          "word": " were",
+          "probability": 0.9958733916282654
+        },
+        {
+          "start": 4.46,
+          "end": 4.7,
+          "word": " wiped",
+          "probability": 0.9987801909446716
+        },
+        {
+          "start": 4.7,
+          "end": 4.92,
+          "word": " out",
+          "probability": 0.9975702166557312
+        },
+        {
+          "start": 4.92,
+          "end": 5.04,
+          "word": " in",
+          "probability": 0.9962794184684753
+        },
+        {
+          "start": 5.04,
+          "end": 5.1,
+          "word": " a",
+          "probability": 0.9968885779380798
+        },
+        {
+          "start": 5.1,
+          "end": 5.24,
+          "word": " few",
+          "probability": 0.9992972612380981
+        },
+        {
+          "start": 5.24,
+          "end": 5.54,
+          "word": " hours,",
+          "probability": 0.9993999004364014
+        },
+        {
+          "start": 6.02,
+          "end": 6.3,
+          "word": " 1",
+          "probability": 0.9019830822944641
+        },
+        {
+          "start": 6.3,
+          "end": 6.84,
+          "word": ".7",
+          "probability": 0.9975883066654205
+        },
+        {
+          "start": 6.84,
+          "end": 7.08,
+          "word": " billion",
+          "probability": 0.9942355751991272
+        },
+        {
+          "start": 7.08,
+          "end": 7.32,
+          "word": " of",
+          "probability": 0.9967722296714783
+        },
+        {
+          "start": 7.32,
+          "end": 7.38,
+          "word": " it",
+          "probability": 0.9700008630752563
+        },
+        {
+          "start": 7.38,
+          "end": 7.48,
+          "word": " was",
+          "probability": 0.9931775331497192
+        },
+        {
+          "start": 7.48,
+          "end": 7.66,
+          "word": " bets",
+          "probability": 0.9577600955963135
+        },
+        {
+          "start": 7.66,
+          "end": 7.84,
+          "word": " on",
+          "probability": 0.9963104128837585
+        },
+        {
+          "start": 7.84,
+          "end": 8.18,
+          "word": " Solana",
+          "probability": 0.8682070374488831
+        },
+        {
+          "start": 8.18,
+          "end": 8.42,
+          "word": " going",
+          "probability": 0.995509147644043
+        },
+        {
+          "start": 8.42,
+          "end": 8.72,
+          "word": " up.",
+          "probability": 0.9991877675056458
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.46,
+      "end": 15.56,
+      "text": " Most of them could see their health number, but a number never saved alone, someone has to act, even at 3 in the morning.",
+      "avg_logprob": -0.11659569635584548,
+      "no_speech_prob": 0.05295278877019882,
+      "words": [
+        {
+          "start": 9.46,
+          "end": 9.9,
+          "word": " Most",
+          "probability": 0.9899842739105225
+        },
+        {
+          "start": 9.9,
+          "end": 10.06,
+          "word": " of",
+          "probability": 0.9980568289756775
+        },
+        {
+          "start": 10.06,
+          "end": 10.2,
+          "word": " them",
+          "probability": 0.9979623556137085
+        },
+        {
+          "start": 10.2,
+          "end": 10.36,
+          "word": " could",
+          "probability": 0.9945437908172607
+        },
+        {
+          "start": 10.36,
+          "end": 10.56,
+          "word": " see",
+          "probability": 0.997474730014801
+        },
+        {
+          "start": 10.56,
+          "end": 10.74,
+          "word": " their",
+          "probability": 0.9982946515083313
+        },
+        {
+          "start": 10.74,
+          "end": 10.92,
+          "word": " health",
+          "probability": 0.9925352334976196
+        },
+        {
+          "start": 10.92,
+          "end": 11.16,
+          "word": " number,",
+          "probability": 0.9974380731582642
+        },
+        {
+          "start": 11.54,
+          "end": 11.8,
+          "word": " but",
+          "probability": 0.9958236217498779
+        },
+        {
+          "start": 11.8,
+          "end": 11.86,
+          "word": " a",
+          "probability": 0.9907702803611755
+        },
+        {
+          "start": 11.86,
+          "end": 12.08,
+          "word": " number",
+          "probability": 0.9993785619735718
+        },
+        {
+          "start": 12.08,
+          "end": 12.28,
+          "word": " never",
+          "probability": 0.9991458654403687
+        },
+        {
+          "start": 12.28,
+          "end": 12.64,
+          "word": " saved",
+          "probability": 0.9944678544998169
+        },
+        {
+          "start": 12.64,
+          "end": 12.88,
+          "word": " alone,",
+          "probability": 0.5875449776649475
+        },
+        {
+          "start": 13.38,
+          "end": 13.68,
+          "word": " someone",
+          "probability": 0.9953338503837585
+        },
+        {
+          "start": 13.68,
+          "end": 13.92,
+          "word": " has",
+          "probability": 0.9955938458442688
+        },
+        {
+          "start": 13.92,
+          "end": 14.08,
+          "word": " to",
+          "probability": 0.999140739440918
+        },
+        {
+          "start": 14.08,
+          "end": 14.28,
+          "word": " act,",
+          "probability": 0.9958564639091492
+        },
+        {
+          "start": 14.64,
+          "end": 14.82,
+          "word": " even",
+          "probability": 0.9990506768226624
+        },
+        {
+          "start": 14.82,
+          "end": 14.94,
+          "word": " at",
+          "probability": 0.9882948398590088
+        },
+        {
+          "start": 14.94,
+          "end": 15.12,
+          "word": " 3",
+          "probability": 0.5745194554328918
+        },
+        {
+          "start": 15.12,
+          "end": 15.28,
+          "word": " in",
+          "probability": 0.9895727038383484
+        },
+        {
+          "start": 15.28,
+          "end": 15.34,
+          "word": " the",
+          "probability": 0.9990280866622925
+        },
+        {
+          "start": 15.34,
+          "end": 15.56,
+          "word": " morning.",
+          "probability": 0.9995695948600769
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 17.77,
+      "end": 25.59,
+      "text": " So I built Steady, it watches every risk in your Solana wallet, blocks a bad signature before you sign it, and acts on its own when something is about to hurt you.",
+      "avg_logprob": -0.11659569635584548,
+      "no_speech_prob": 0.05295278877019882,
+      "words": [
+        {
+          "start": 17.77,
+          "end": 17.91,
+          "word": " So",
+          "probability": 0.9827072024345398
+        },
+        {
+          "start": 17.91,
+          "end": 18.03,
+          "word": " I",
+          "probability": 0.8765230774879456
+        },
+        {
+          "start": 18.03,
+          "end": 18.19,
+          "word": " built",
+          "probability": 0.947634220123291
+        },
+        {
+          "start": 18.19,
+          "end": 18.63,
+          "word": " Steady,",
+          "probability": 0.7050341367721558
+        },
+        {
+          "start": 18.95,
+          "end": 19.13,
+          "word": " it",
+          "probability": 0.9808490872383118
+        },
+        {
+          "start": 19.13,
+          "end": 19.29,
+          "word": " watches",
+          "probability": 0.9896217584609985
+        },
+        {
+          "start": 19.29,
+          "end": 19.59,
+          "word": " every",
+          "probability": 0.9980418682098389
+        },
+        {
+          "start": 19.59,
+          "end": 20.01,
+          "word": " risk",
+          "probability": 0.9957336783409119
+        },
+        {
+          "start": 20.01,
+          "end": 20.11,
+          "word": " in",
+          "probability": 0.9930729269981384
+        },
+        {
+          "start": 20.11,
+          "end": 20.21,
+          "word": " your",
+          "probability": 0.9958886504173279
+        },
+        {
+          "start": 20.21,
+          "end": 20.53,
+          "word": " Solana",
+          "probability": 0.9902572333812714
+        },
+        {
+          "start": 20.53,
+          "end": 20.79,
+          "word": " wallet,",
+          "probability": 0.9057562351226807
+        },
+        {
+          "start": 21.25,
+          "end": 21.45,
+          "word": " blocks",
+          "probability": 0.9905833005905151
+        },
+        {
+          "start": 21.45,
+          "end": 21.69,
+          "word": " a",
+          "probability": 0.9894388318061829
+        },
+        {
+          "start": 21.69,
+          "end": 21.87,
+          "word": " bad",
+          "probability": 0.996493399143219
+        },
+        {
+          "start": 21.87,
+          "end": 22.19,
+          "word": " signature",
+          "probability": 0.9955928921699524
+        },
+        {
+          "start": 22.19,
+          "end": 22.55,
+          "word": " before",
+          "probability": 0.9973708391189575
+        },
+        {
+          "start": 22.55,
+          "end": 22.83,
+          "word": " you",
+          "probability": 0.9968847632408142
+        },
+        {
+          "start": 22.83,
+          "end": 23.07,
+          "word": " sign",
+          "probability": 0.9954274892807007
+        },
+        {
+          "start": 23.07,
+          "end": 23.21,
+          "word": " it,",
+          "probability": 0.9957031607627869
+        },
+        {
+          "start": 23.57,
+          "end": 23.65,
+          "word": " and",
+          "probability": 0.9917318820953369
+        },
+        {
+          "start": 23.65,
+          "end": 23.79,
+          "word": " acts",
+          "probability": 0.9797357320785522
+        },
+        {
+          "start": 23.79,
+          "end": 24.01,
+          "word": " on",
+          "probability": 0.9971743822097778
+        },
+        {
+          "start": 24.01,
+          "end": 24.13,
+          "word": " its",
+          "probability": 0.9264264702796936
+        },
+        {
+          "start": 24.13,
+          "end": 24.33,
+          "word": " own",
+          "probability": 0.9984814524650574
+        },
+        {
+          "start": 24.33,
+          "end": 24.53,
+          "word": " when",
+          "probability": 0.9895815849304199
+        },
+        {
+          "start": 24.53,
+          "end": 24.75,
+          "word": " something",
+          "probability": 0.9984042048454285
+        },
+        {
+          "start": 24.75,
+          "end": 24.95,
+          "word": " is",
+          "probability": 0.99801105260849
+        },
+        {
+          "start": 24.95,
+          "end": 25.13,
+          "word": " about",
+          "probability": 0.9986685514450073
+        },
+        {
+          "start": 25.13,
+          "end": 25.29,
+          "word": " to",
+          "probability": 0.9990693926811218
+        },
+        {
+          "start": 25.29,
+          "end": 25.43,
+          "word": " hurt",
+          "probability": 0.9996299743652344
+        },
+        {
+          "start": 25.43,
+          "end": 25.59,
+          "word": " you.",
+          "probability": 0.9986792206764221
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 26.77,
+      "end": 36.35,
+      "text": " This is Steady, live on Solana Mainnet, paste any wallet, no sign in, it reads the chain, and buys what the chain can't know from telegraph miners, with a receipt for each answer.",
+      "avg_logprob": -0.07748618628829718,
+      "no_speech_prob": 0.2935031056404114,
+      "words": [
+        {
+          "start": 26.77,
+          "end": 27.21,
+          "word": " This",
+          "probability": 0.41375309228897095
+        },
+        {
+          "start": 27.21,
+          "end": 27.35,
+          "word": " is",
+          "probability": 0.9850977659225464
+        },
+        {
+          "start": 27.35,
+          "end": 27.71,
+          "word": " Steady,",
+          "probability": 0.6644780337810516
+        },
+        {
+          "start": 27.95,
+          "end": 28.13,
+          "word": " live",
+          "probability": 0.9047753214836121
+        },
+        {
+          "start": 28.13,
+          "end": 28.31,
+          "word": " on",
+          "probability": 0.9914069175720215
+        },
+        {
+          "start": 28.31,
+          "end": 28.61,
+          "word": " Solana",
+          "probability": 0.801950603723526
+        },
+        {
+          "start": 28.61,
+          "end": 29.03,
+          "word": " Mainnet,",
+          "probability": 0.626569002866745
+        },
+        {
+          "start": 29.49,
+          "end": 29.67,
+          "word": " paste",
+          "probability": 0.8569538593292236
+        },
+        {
+          "start": 29.67,
+          "end": 29.89,
+          "word": " any",
+          "probability": 0.9754074215888977
+        },
+        {
+          "start": 29.89,
+          "end": 30.11,
+          "word": " wallet,",
+          "probability": 0.9903429746627808
+        },
+        {
+          "start": 30.53,
+          "end": 30.63,
+          "word": " no",
+          "probability": 0.8062451481819153
+        },
+        {
+          "start": 30.63,
+          "end": 30.93,
+          "word": " sign",
+          "probability": 0.9786472320556641
+        },
+        {
+          "start": 30.93,
+          "end": 31.11,
+          "word": " in,",
+          "probability": 0.5303375720977783
+        },
+        {
+          "start": 31.59,
+          "end": 31.69,
+          "word": " it",
+          "probability": 0.9712282419204712
+        },
+        {
+          "start": 31.69,
+          "end": 31.81,
+          "word": " reads",
+          "probability": 0.9983653426170349
+        },
+        {
+          "start": 31.81,
+          "end": 31.99,
+          "word": " the",
+          "probability": 0.9944526553153992
+        },
+        {
+          "start": 31.99,
+          "end": 32.23,
+          "word": " chain,",
+          "probability": 0.9701195359230042
+        },
+        {
+          "start": 32.71,
+          "end": 32.75,
+          "word": " and",
+          "probability": 0.9884201288223267
+        },
+        {
+          "start": 32.75,
+          "end": 32.93,
+          "word": " buys",
+          "probability": 0.9964147806167603
+        },
+        {
+          "start": 32.93,
+          "end": 33.15,
+          "word": " what",
+          "probability": 0.9917136430740356
+        },
+        {
+          "start": 33.15,
+          "end": 33.25,
+          "word": " the",
+          "probability": 0.9832249879837036
+        },
+        {
+          "start": 33.25,
+          "end": 33.49,
+          "word": " chain",
+          "probability": 0.9785539507865906
+        },
+        {
+          "start": 33.49,
+          "end": 33.81,
+          "word": " can't",
+          "probability": 0.9933807551860809
+        },
+        {
+          "start": 33.81,
+          "end": 33.95,
+          "word": " know",
+          "probability": 0.9888224601745605
+        },
+        {
+          "start": 33.95,
+          "end": 34.13,
+          "word": " from",
+          "probability": 0.9946329593658447
+        },
+        {
+          "start": 34.13,
+          "end": 34.55,
+          "word": " telegraph",
+          "probability": 0.879112958908081
+        },
+        {
+          "start": 34.55,
+          "end": 34.77,
+          "word": " miners,",
+          "probability": 0.9743719696998596
+        },
+        {
+          "start": 35.27,
+          "end": 35.39,
+          "word": " with",
+          "probability": 0.9975357055664062
+        },
+        {
+          "start": 35.39,
+          "end": 35.47,
+          "word": " a",
+          "probability": 0.991915225982666
+        },
+        {
+          "start": 35.47,
+          "end": 35.73,
+          "word": " receipt",
+          "probability": 0.9889577031135559
+        },
+        {
+          "start": 35.73,
+          "end": 35.99,
+          "word": " for",
+          "probability": 0.9915714263916016
+        },
+        {
+          "start": 35.99,
+          "end": 36.11,
+          "word": " each",
+          "probability": 0.9968162178993225
+        },
+        {
+          "start": 36.11,
+          "end": 36.35,
+          "word": " answer.",
+          "probability": 0.9902790188789368
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 37.77,
+      "end": 44.73,
+      "text": " Here's a real public wallet, Steady finds one thing that could hurt it, a Kamino loan close to liquidation, and the exact price where it goes.",
+      "avg_logprob": -0.07748618628829718,
+      "no_speech_prob": 0.2935031056404114,
+      "words": [
+        {
+          "start": 37.77,
+          "end": 38.21,
+          "word": " Here's",
+          "probability": 0.9768152832984924
+        },
+        {
+          "start": 38.21,
+          "end": 38.29,
+          "word": " a",
+          "probability": 0.994773805141449
+        },
+        {
+          "start": 38.29,
+          "end": 38.45,
+          "word": " real",
+          "probability": 0.967391312122345
+        },
+        {
+          "start": 38.45,
+          "end": 38.71,
+          "word": " public",
+          "probability": 0.9834718704223633
+        },
+        {
+          "start": 38.71,
+          "end": 38.99,
+          "word": " wallet,",
+          "probability": 0.997606635093689
+        },
+        {
+          "start": 39.73,
+          "end": 39.81,
+          "word": " Steady",
+          "probability": 0.9846242070198059
+        },
+        {
+          "start": 39.81,
+          "end": 39.99,
+          "word": " finds",
+          "probability": 0.9927294850349426
+        },
+        {
+          "start": 39.99,
+          "end": 40.23,
+          "word": " one",
+          "probability": 0.9929878115653992
+        },
+        {
+          "start": 40.23,
+          "end": 40.45,
+          "word": " thing",
+          "probability": 0.9964601397514343
+        },
+        {
+          "start": 40.45,
+          "end": 40.59,
+          "word": " that",
+          "probability": 0.9990037083625793
+        },
+        {
+          "start": 40.59,
+          "end": 40.69,
+          "word": " could",
+          "probability": 0.9829029440879822
+        },
+        {
+          "start": 40.69,
+          "end": 40.89,
+          "word": " hurt",
+          "probability": 0.978279173374176
+        },
+        {
+          "start": 40.89,
+          "end": 40.99,
+          "word": " it,",
+          "probability": 0.9974395036697388
+        },
+        {
+          "start": 41.37,
+          "end": 41.45,
+          "word": " a",
+          "probability": 0.9903738498687744
+        },
+        {
+          "start": 41.45,
+          "end": 41.77,
+          "word": " Kamino",
+          "probability": 0.6228633970022202
+        },
+        {
+          "start": 41.77,
+          "end": 41.99,
+          "word": " loan",
+          "probability": 0.9425345063209534
+        },
+        {
+          "start": 41.99,
+          "end": 42.29,
+          "word": " close",
+          "probability": 0.9640613198280334
+        },
+        {
+          "start": 42.29,
+          "end": 42.49,
+          "word": " to",
+          "probability": 0.9977365732192993
+        },
+        {
+          "start": 42.49,
+          "end": 42.99,
+          "word": " liquidation,",
+          "probability": 0.9653033018112183
+        },
+        {
+          "start": 43.35,
+          "end": 43.51,
+          "word": " and",
+          "probability": 0.7832750678062439
+        },
+        {
+          "start": 43.51,
+          "end": 43.61,
+          "word": " the",
+          "probability": 0.996381402015686
+        },
+        {
+          "start": 43.61,
+          "end": 43.77,
+          "word": " exact",
+          "probability": 0.9975159168243408
+        },
+        {
+          "start": 43.77,
+          "end": 44.19,
+          "word": " price",
+          "probability": 0.9992920160293579
+        },
+        {
+          "start": 44.19,
+          "end": 44.45,
+          "word": " where",
+          "probability": 0.9662864208221436
+        },
+        {
+          "start": 44.45,
+          "end": 44.55,
+          "word": " it",
+          "probability": 0.9977030158042908
+        },
+        {
+          "start": 44.55,
+          "end": 44.73,
+          "word": " goes.",
+          "probability": 0.9970433115959167
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 46.31,
+      "end": 53.79,
+      "text": " Its health number matches what Kamino itself shows, and the fix is already worked out, repay part of the debt, and lift the health to 1.5.",
+      "avg_logprob": -0.07748618628829718,
+      "no_speech_prob": 0.2935031056404114,
+      "words": [
+        {
+          "start": 46.31,
+          "end": 46.51,
+          "word": " Its",
+          "probability": 0.6492958664894104
+        },
+        {
+          "start": 46.51,
+          "end": 46.63,
+          "word": " health",
+          "probability": 0.9571421146392822
+        },
+        {
+          "start": 46.63,
+          "end": 46.91,
+          "word": " number",
+          "probability": 0.9970697164535522
+        },
+        {
+          "start": 46.91,
+          "end": 47.17,
+          "word": " matches",
+          "probability": 0.9813816547393799
+        },
+        {
+          "start": 47.17,
+          "end": 47.47,
+          "word": " what",
+          "probability": 0.9971264004707336
+        },
+        {
+          "start": 47.47,
+          "end": 47.81,
+          "word": " Kamino",
+          "probability": 0.9893003106117249
+        },
+        {
+          "start": 47.81,
+          "end": 48.07,
+          "word": " itself",
+          "probability": 0.9929425716400146
+        },
+        {
+          "start": 48.07,
+          "end": 48.43,
+          "word": " shows,",
+          "probability": 0.9919445514678955
+        },
+        {
+          "start": 48.97,
+          "end": 49.21,
+          "word": " and",
+          "probability": 0.9956479668617249
+        },
+        {
+          "start": 49.21,
+          "end": 49.31,
+          "word": " the",
+          "probability": 0.9953911304473877
+        },
+        {
+          "start": 49.31,
+          "end": 49.51,
+          "word": " fix",
+          "probability": 0.8170691728591919
+        },
+        {
+          "start": 49.51,
+          "end": 49.69,
+          "word": " is",
+          "probability": 0.928327202796936
+        },
+        {
+          "start": 49.69,
+          "end": 50.01,
+          "word": " already",
+          "probability": 0.9986361861228943
+        },
+        {
+          "start": 50.01,
+          "end": 50.27,
+          "word": " worked",
+          "probability": 0.9917763471603394
+        },
+        {
+          "start": 50.27,
+          "end": 50.49,
+          "word": " out,",
+          "probability": 0.9892527461051941
+        },
+        {
+          "start": 50.95,
+          "end": 51.01,
+          "word": " repay",
+          "probability": 0.8941569924354553
+        },
+        {
+          "start": 51.01,
+          "end": 51.43,
+          "word": " part",
+          "probability": 0.9899557828903198
+        },
+        {
+          "start": 51.43,
+          "end": 51.55,
+          "word": " of",
+          "probability": 0.9968597888946533
+        },
+        {
+          "start": 51.55,
+          "end": 51.63,
+          "word": " the",
+          "probability": 0.9923122525215149
+        },
+        {
+          "start": 51.63,
+          "end": 51.81,
+          "word": " debt,",
+          "probability": 0.9988870024681091
+        },
+        {
+          "start": 52.27,
+          "end": 52.33,
+          "word": " and",
+          "probability": 0.9983386993408203
+        },
+        {
+          "start": 52.33,
+          "end": 52.49,
+          "word": " lift",
+          "probability": 0.9561068415641785
+        },
+        {
+          "start": 52.49,
+          "end": 52.65,
+          "word": " the",
+          "probability": 0.9930248260498047
+        },
+        {
+          "start": 52.65,
+          "end": 52.79,
+          "word": " health",
+          "probability": 0.9734476208686829
+        },
+        {
+          "start": 52.79,
+          "end": 52.99,
+          "word": " to",
+          "probability": 0.9970544576644897
+        },
+        {
+          "start": 52.99,
+          "end": 53.17,
+          "word": " 1",
+          "probability": 0.9502460956573486
+        },
+        {
+          "start": 53.17,
+          "end": 53.79,
+          "word": ".5.",
+          "probability": 0.9975477755069733
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 55.03,
+      "end": 59.85,
+      "text": " One click on Prepare Fix Builds that Transaction, and runs it on Mainnet without sending it.",
+      "avg_logprob": -0.11846516240429092,
+      "no_speech_prob": 0.04275813326239586,
+      "words": [
+        {
+          "start": 55.03,
+          "end": 55.47,
+          "word": " One",
+          "probability": 0.2715739607810974
+        },
+        {
+          "start": 55.47,
+          "end": 55.77,
+          "word": " click",
+          "probability": 0.9563905596733093
+        },
+        {
+          "start": 55.77,
+          "end": 55.91,
+          "word": " on",
+          "probability": 0.9926878213882446
+        },
+        {
+          "start": 55.91,
+          "end": 56.07,
+          "word": " Prepare",
+          "probability": 0.38849973678588867
+        },
+        {
+          "start": 56.07,
+          "end": 56.53,
+          "word": " Fix",
+          "probability": 0.7167987823486328
+        },
+        {
+          "start": 56.53,
+          "end": 56.89,
+          "word": " Builds",
+          "probability": 0.8531704843044281
+        },
+        {
+          "start": 56.89,
+          "end": 56.97,
+          "word": " that",
+          "probability": 0.6611894965171814
+        },
+        {
+          "start": 56.97,
+          "end": 57.57,
+          "word": " Transaction,",
+          "probability": 0.7817878425121307
+        },
+        {
+          "start": 58.13,
+          "end": 58.23,
+          "word": " and",
+          "probability": 0.9725121855735779
+        },
+        {
+          "start": 58.23,
+          "end": 58.39,
+          "word": " runs",
+          "probability": 0.9839698672294617
+        },
+        {
+          "start": 58.39,
+          "end": 58.55,
+          "word": " it",
+          "probability": 0.9879293441772461
+        },
+        {
+          "start": 58.55,
+          "end": 58.65,
+          "word": " on",
+          "probability": 0.9961942434310913
+        },
+        {
+          "start": 58.65,
+          "end": 59.07,
+          "word": " Mainnet",
+          "probability": 0.6258434355258942
+        },
+        {
+          "start": 59.07,
+          "end": 59.25,
+          "word": " without",
+          "probability": 0.9646715521812439
+        },
+        {
+          "start": 59.25,
+          "end": 59.65,
+          "word": " sending",
+          "probability": 0.9689189791679382
+        },
+        {
+          "start": 59.65,
+          "end": 59.85,
+          "word": " it.",
+          "probability": 0.9919931888580322
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 61.23,
+      "end": 68.45,
+      "text": " It would succeed, using the loan's own collateral, so you need no spare cash, then Phantom asks you to approve, nothing moves until you do.",
+      "avg_logprob": -0.11846516240429092,
+      "no_speech_prob": 0.04275813326239586,
+      "words": [
+        {
+          "start": 61.23,
+          "end": 61.43,
+          "word": " It",
+          "probability": 0.9641887545585632
+        },
+        {
+          "start": 61.43,
+          "end": 61.51,
+          "word": " would",
+          "probability": 0.9901021718978882
+        },
+        {
+          "start": 61.51,
+          "end": 61.77,
+          "word": " succeed,",
+          "probability": 0.9554600715637207
+        },
+        {
+          "start": 62.25,
+          "end": 62.51,
+          "word": " using",
+          "probability": 0.9973909854888916
+        },
+        {
+          "start": 62.51,
+          "end": 62.65,
+          "word": " the",
+          "probability": 0.9870089888572693
+        },
+        {
+          "start": 62.65,
+          "end": 62.99,
+          "word": " loan's",
+          "probability": 0.11961529776453972
+        },
+        {
+          "start": 62.99,
+          "end": 63.07,
+          "word": " own",
+          "probability": 0.9898532032966614
+        },
+        {
+          "start": 63.07,
+          "end": 63.25,
+          "word": " collateral,",
+          "probability": 0.9589384198188782
+        },
+        {
+          "start": 63.89,
+          "end": 64.01,
+          "word": " so",
+          "probability": 0.9943593144416809
+        },
+        {
+          "start": 64.01,
+          "end": 64.13,
+          "word": " you",
+          "probability": 0.9942301511764526
+        },
+        {
+          "start": 64.13,
+          "end": 64.25,
+          "word": " need",
+          "probability": 0.9684668183326721
+        },
+        {
+          "start": 64.25,
+          "end": 64.47,
+          "word": " no",
+          "probability": 0.9909259080886841
+        },
+        {
+          "start": 64.47,
+          "end": 64.73,
+          "word": " spare",
+          "probability": 0.6886036396026611
+        },
+        {
+          "start": 64.73,
+          "end": 64.91,
+          "word": " cash,",
+          "probability": 0.964521586894989
+        },
+        {
+          "start": 65.67,
+          "end": 65.79,
+          "word": " then",
+          "probability": 0.9849613904953003
+        },
+        {
+          "start": 65.79,
+          "end": 65.99,
+          "word": " Phantom",
+          "probability": 0.5628765821456909
+        },
+        {
+          "start": 65.99,
+          "end": 66.25,
+          "word": " asks",
+          "probability": 0.779447078704834
+        },
+        {
+          "start": 66.25,
+          "end": 66.47,
+          "word": " you",
+          "probability": 0.9937819838523865
+        },
+        {
+          "start": 66.47,
+          "end": 66.57,
+          "word": " to",
+          "probability": 0.9984357953071594
+        },
+        {
+          "start": 66.57,
+          "end": 66.71,
+          "word": " approve,",
+          "probability": 0.9852856993675232
+        },
+        {
+          "start": 67.41,
+          "end": 67.63,
+          "word": " nothing",
+          "probability": 0.9617539048194885
+        },
+        {
+          "start": 67.63,
+          "end": 67.89,
+          "word": " moves",
+          "probability": 0.9985820055007935
+        },
+        {
+          "start": 67.89,
+          "end": 68.07,
+          "word": " until",
+          "probability": 0.9899379014968872
+        },
+        {
+          "start": 68.07,
+          "end": 68.35,
+          "word": " you",
+          "probability": 0.9983170032501221
+        },
+        {
+          "start": 68.35,
+          "end": 68.45,
+          "word": " do.",
+          "probability": 0.8929965496063232
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 69.63,
+      "end": 76.59,
+      "text": " For facts the chain can't tell you, like news about the protocols you use, Steady pays telegraph miners per answer, and keeps the receipt.",
+      "avg_logprob": -0.11846516240429092,
+      "no_speech_prob": 0.04275813326239586,
+      "words": [
+        {
+          "start": 69.63,
+          "end": 70.07,
+          "word": " For",
+          "probability": 0.9755595326423645
+        },
+        {
+          "start": 70.07,
+          "end": 70.25,
+          "word": " facts",
+          "probability": 0.9467273354530334
+        },
+        {
+          "start": 70.25,
+          "end": 70.49,
+          "word": " the",
+          "probability": 0.6478587985038757
+        },
+        {
+          "start": 70.49,
+          "end": 70.69,
+          "word": " chain",
+          "probability": 0.9787367582321167
+        },
+        {
+          "start": 70.69,
+          "end": 71.05,
+          "word": " can't",
+          "probability": 0.9911498427391052
+        },
+        {
+          "start": 71.05,
+          "end": 71.19,
+          "word": " tell",
+          "probability": 0.9963487386703491
+        },
+        {
+          "start": 71.19,
+          "end": 71.37,
+          "word": " you,",
+          "probability": 0.9976188540458679
+        },
+        {
+          "start": 71.63,
+          "end": 71.81,
+          "word": " like",
+          "probability": 0.9946538209915161
+        },
+        {
+          "start": 71.81,
+          "end": 71.97,
+          "word": " news",
+          "probability": 0.9794491529464722
+        },
+        {
+          "start": 71.97,
+          "end": 72.23,
+          "word": " about",
+          "probability": 0.9986732006072998
+        },
+        {
+          "start": 72.23,
+          "end": 72.37,
+          "word": " the",
+          "probability": 0.9812650084495544
+        },
+        {
+          "start": 72.37,
+          "end": 72.63,
+          "word": " protocols",
+          "probability": 0.9859009385108948
+        },
+        {
+          "start": 72.63,
+          "end": 72.93,
+          "word": " you",
+          "probability": 0.9917035102844238
+        },
+        {
+          "start": 72.93,
+          "end": 73.23,
+          "word": " use,",
+          "probability": 0.9882809519767761
+        },
+        {
+          "start": 73.77,
+          "end": 73.93,
+          "word": " Steady",
+          "probability": 0.7964745163917542
+        },
+        {
+          "start": 73.93,
+          "end": 74.13,
+          "word": " pays",
+          "probability": 0.8777223229408264
+        },
+        {
+          "start": 74.13,
+          "end": 74.65,
+          "word": " telegraph",
+          "probability": 0.8513061106204987
+        },
+        {
+          "start": 74.65,
+          "end": 74.95,
+          "word": " miners",
+          "probability": 0.9646089673042297
+        },
+        {
+          "start": 74.95,
+          "end": 75.23,
+          "word": " per",
+          "probability": 0.9523634910583496
+        },
+        {
+          "start": 75.23,
+          "end": 75.47,
+          "word": " answer,",
+          "probability": 0.9938417673110962
+        },
+        {
+          "start": 75.91,
+          "end": 75.99,
+          "word": " and",
+          "probability": 0.9935601949691772
+        },
+        {
+          "start": 75.99,
+          "end": 76.15,
+          "word": " keeps",
+          "probability": 0.9946488738059998
+        },
+        {
+          "start": 76.15,
+          "end": 76.37,
+          "word": " the",
+          "probability": 0.98306804895401
+        },
+        {
+          "start": 76.37,
+          "end": 76.59,
+          "word": " receipt.",
+          "probability": 0.9966126084327698
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 77.95,
+      "end": 88.81,
+      "text": " Now the part that acts, Steady Guard. You pick a line, and sign a rescue once. Steady checks the loan every 45 seconds, and sends it only when health reaches your line. It never holds a key.",
+      "avg_logprob": -0.08738059628133972,
+      "no_speech_prob": 0.18962575495243073,
+      "words": [
+        {
+          "start": 77.95,
+          "end": 78.35,
+          "word": " Now",
+          "probability": 0.24499568343162537
+        },
+        {
+          "start": 78.35,
+          "end": 78.47,
+          "word": " the",
+          "probability": 0.8220831751823425
+        },
+        {
+          "start": 78.47,
+          "end": 78.65,
+          "word": " part",
+          "probability": 0.9975674152374268
+        },
+        {
+          "start": 78.65,
+          "end": 78.87,
+          "word": " that",
+          "probability": 0.994817316532135
+        },
+        {
+          "start": 78.87,
+          "end": 79.19,
+          "word": " acts,",
+          "probability": 0.979292094707489
+        },
+        {
+          "start": 79.55,
+          "end": 79.85,
+          "word": " Steady",
+          "probability": 0.5259391441941261
+        },
+        {
+          "start": 79.85,
+          "end": 79.97,
+          "word": " Guard.",
+          "probability": 0.20392636954784393
+        },
+        {
+          "start": 80.55,
+          "end": 80.65,
+          "word": " You",
+          "probability": 0.9877648949623108
+        },
+        {
+          "start": 80.65,
+          "end": 80.79,
+          "word": " pick",
+          "probability": 0.9938585162162781
+        },
+        {
+          "start": 80.79,
+          "end": 80.91,
+          "word": " a",
+          "probability": 0.9960808157920837
+        },
+        {
+          "start": 80.91,
+          "end": 81.17,
+          "word": " line,",
+          "probability": 0.9714699387550354
+        },
+        {
+          "start": 81.55,
+          "end": 81.63,
+          "word": " and",
+          "probability": 0.9613987803459167
+        },
+        {
+          "start": 81.63,
+          "end": 81.83,
+          "word": " sign",
+          "probability": 0.9974013566970825
+        },
+        {
+          "start": 81.83,
+          "end": 81.95,
+          "word": " a",
+          "probability": 0.9970543384552002
+        },
+        {
+          "start": 81.95,
+          "end": 82.25,
+          "word": " rescue",
+          "probability": 0.9467548727989197
+        },
+        {
+          "start": 82.25,
+          "end": 82.47,
+          "word": " once.",
+          "probability": 0.9889063835144043
+        },
+        {
+          "start": 83.27,
+          "end": 83.37,
+          "word": " Steady",
+          "probability": 0.9972686171531677
+        },
+        {
+          "start": 83.37,
+          "end": 83.55,
+          "word": " checks",
+          "probability": 0.9734202027320862
+        },
+        {
+          "start": 83.55,
+          "end": 83.75,
+          "word": " the",
+          "probability": 0.9958231449127197
+        },
+        {
+          "start": 83.75,
+          "end": 83.95,
+          "word": " loan",
+          "probability": 0.8516180515289307
+        },
+        {
+          "start": 83.95,
+          "end": 84.23,
+          "word": " every",
+          "probability": 0.9921149611473083
+        },
+        {
+          "start": 84.23,
+          "end": 84.89,
+          "word": " 45",
+          "probability": 0.9146493077278137
+        },
+        {
+          "start": 84.89,
+          "end": 85.23,
+          "word": " seconds,",
+          "probability": 0.9915703535079956
+        },
+        {
+          "start": 85.63,
+          "end": 85.75,
+          "word": " and",
+          "probability": 0.9914113283157349
+        },
+        {
+          "start": 85.75,
+          "end": 85.95,
+          "word": " sends",
+          "probability": 0.981890857219696
+        },
+        {
+          "start": 85.95,
+          "end": 86.11,
+          "word": " it",
+          "probability": 0.985560953617096
+        },
+        {
+          "start": 86.11,
+          "end": 86.29,
+          "word": " only",
+          "probability": 0.9781700968742371
+        },
+        {
+          "start": 86.29,
+          "end": 86.55,
+          "word": " when",
+          "probability": 0.9958186745643616
+        },
+        {
+          "start": 86.55,
+          "end": 86.75,
+          "word": " health",
+          "probability": 0.8706151843070984
+        },
+        {
+          "start": 86.75,
+          "end": 86.99,
+          "word": " reaches",
+          "probability": 0.9989088773727417
+        },
+        {
+          "start": 86.99,
+          "end": 87.25,
+          "word": " your",
+          "probability": 0.9934820532798767
+        },
+        {
+          "start": 87.25,
+          "end": 87.47,
+          "word": " line.",
+          "probability": 0.9970781803131104
+        },
+        {
+          "start": 87.97,
+          "end": 88.07,
+          "word": " It",
+          "probability": 0.9939965009689331
+        },
+        {
+          "start": 88.07,
+          "end": 88.21,
+          "word": " never",
+          "probability": 0.9976898431777954
+        },
+        {
+          "start": 88.21,
+          "end": 88.49,
+          "word": " holds",
+          "probability": 0.9987331032752991
+        },
+        {
+          "start": 88.49,
+          "end": 88.63,
+          "word": " a",
+          "probability": 0.977099597454071
+        },
+        {
+          "start": 88.63,
+          "end": 88.81,
+          "word": " key.",
+          "probability": 0.9976587295532227
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 90.11,
+      "end": 99.05,
+      "text": " This is my own wallet, in a live test. I earned a real Kamino loan at a line of 1.22, then pushed it to the line myself with a small borrow. Steady sent the rescue.",
+      "avg_logprob": -0.08738059628133972,
+      "no_speech_prob": 0.18962575495243073,
+      "words": [
+        {
+          "start": 90.11,
+          "end": 90.49,
+          "word": " This",
+          "probability": 0.9859354496002197
+        },
+        {
+          "start": 90.49,
+          "end": 90.59,
+          "word": " is",
+          "probability": 0.9974038004875183
+        },
+        {
+          "start": 90.59,
+          "end": 90.75,
+          "word": " my",
+          "probability": 0.9964524507522583
+        },
+        {
+          "start": 90.75,
+          "end": 90.93,
+          "word": " own",
+          "probability": 0.9988307356834412
+        },
+        {
+          "start": 90.93,
+          "end": 91.19,
+          "word": " wallet,",
+          "probability": 0.9991210103034973
+        },
+        {
+          "start": 91.19,
+          "end": 91.47,
+          "word": " in",
+          "probability": 0.8098211288452148
+        },
+        {
+          "start": 91.47,
+          "end": 91.55,
+          "word": " a",
+          "probability": 0.9953936338424683
+        },
+        {
+          "start": 91.55,
+          "end": 91.69,
+          "word": " live",
+          "probability": 0.9104755520820618
+        },
+        {
+          "start": 91.69,
+          "end": 91.97,
+          "word": " test.",
+          "probability": 0.9507176876068115
+        },
+        {
+          "start": 92.65,
+          "end": 92.69,
+          "word": " I",
+          "probability": 0.9931723475456238
+        },
+        {
+          "start": 92.69,
+          "end": 92.81,
+          "word": " earned",
+          "probability": 0.6521552205085754
+        },
+        {
+          "start": 92.81,
+          "end": 92.93,
+          "word": " a",
+          "probability": 0.9964816570281982
+        },
+        {
+          "start": 92.93,
+          "end": 93.13,
+          "word": " real",
+          "probability": 0.8261131048202515
+        },
+        {
+          "start": 93.13,
+          "end": 93.49,
+          "word": " Kamino",
+          "probability": 0.5523981377482414
+        },
+        {
+          "start": 93.49,
+          "end": 93.75,
+          "word": " loan",
+          "probability": 0.9781498312950134
+        },
+        {
+          "start": 93.75,
+          "end": 93.99,
+          "word": " at",
+          "probability": 0.9405971169471741
+        },
+        {
+          "start": 93.99,
+          "end": 94.05,
+          "word": " a",
+          "probability": 0.9835404753684998
+        },
+        {
+          "start": 94.05,
+          "end": 94.33,
+          "word": " line",
+          "probability": 0.9140665531158447
+        },
+        {
+          "start": 94.33,
+          "end": 94.45,
+          "word": " of",
+          "probability": 0.9863743782043457
+        },
+        {
+          "start": 94.45,
+          "end": 94.63,
+          "word": " 1",
+          "probability": 0.9674187302589417
+        },
+        {
+          "start": 94.63,
+          "end": 95.09,
+          "word": ".22,",
+          "probability": 0.9801206290721893
+        },
+        {
+          "start": 95.61,
+          "end": 95.85,
+          "word": " then",
+          "probability": 0.9562675952911377
+        },
+        {
+          "start": 95.85,
+          "end": 96.01,
+          "word": " pushed",
+          "probability": 0.9850757718086243
+        },
+        {
+          "start": 96.01,
+          "end": 96.19,
+          "word": " it",
+          "probability": 0.9814237952232361
+        },
+        {
+          "start": 96.19,
+          "end": 96.27,
+          "word": " to",
+          "probability": 0.9696364402770996
+        },
+        {
+          "start": 96.27,
+          "end": 96.35,
+          "word": " the",
+          "probability": 0.9809314608573914
+        },
+        {
+          "start": 96.35,
+          "end": 96.59,
+          "word": " line",
+          "probability": 0.9909479022026062
+        },
+        {
+          "start": 96.59,
+          "end": 96.81,
+          "word": " myself",
+          "probability": 0.9894014000892639
+        },
+        {
+          "start": 96.81,
+          "end": 97.17,
+          "word": " with",
+          "probability": 0.9827877283096313
+        },
+        {
+          "start": 97.17,
+          "end": 97.25,
+          "word": " a",
+          "probability": 0.9758007526397705
+        },
+        {
+          "start": 97.25,
+          "end": 97.45,
+          "word": " small",
+          "probability": 0.9931911826133728
+        },
+        {
+          "start": 97.45,
+          "end": 97.69,
+          "word": " borrow.",
+          "probability": 0.6427690386772156
+        },
+        {
+          "start": 98.41,
+          "end": 98.61,
+          "word": " Steady",
+          "probability": 0.9938837885856628
+        },
+        {
+          "start": 98.61,
+          "end": 98.75,
+          "word": " sent",
+          "probability": 0.9946633577346802
+        },
+        {
+          "start": 98.75,
+          "end": 98.87,
+          "word": " the",
+          "probability": 0.9729791879653931
+        },
+        {
+          "start": 98.87,
+          "end": 99.05,
+          "word": " rescue.",
+          "probability": 0.995652437210083
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 100.41,
+      "end": 105.45,
+      "text": " Then a second, independent telegraph miner, Truvian, confirmed the rescue settled on Solana.",
+      "avg_logprob": -0.15757034245659324,
+      "no_speech_prob": 0.22437222301959991,
+      "words": [
+        {
+          "start": 100.41,
+          "end": 100.89,
+          "word": " Then",
+          "probability": 0.4652567505836487
+        },
+        {
+          "start": 100.89,
+          "end": 100.97,
+          "word": " a",
+          "probability": 0.9210258722305298
+        },
+        {
+          "start": 100.97,
+          "end": 101.27,
+          "word": " second,",
+          "probability": 0.9740124344825745
+        },
+        {
+          "start": 101.65,
+          "end": 101.83,
+          "word": " independent",
+          "probability": 0.9450319409370422
+        },
+        {
+          "start": 101.83,
+          "end": 102.49,
+          "word": " telegraph",
+          "probability": 0.9161211550235748
+        },
+        {
+          "start": 102.49,
+          "end": 102.81,
+          "word": " miner,",
+          "probability": 0.659450352191925
+        },
+        {
+          "start": 103.15,
+          "end": 103.57,
+          "word": " Truvian,",
+          "probability": 0.4977587163448334
+        },
+        {
+          "start": 103.79,
+          "end": 103.93,
+          "word": " confirmed",
+          "probability": 0.7802392840385437
+        },
+        {
+          "start": 103.93,
+          "end": 104.33,
+          "word": " the",
+          "probability": 0.9950770735740662
+        },
+        {
+          "start": 104.33,
+          "end": 104.55,
+          "word": " rescue",
+          "probability": 0.961348295211792
+        },
+        {
+          "start": 104.55,
+          "end": 104.89,
+          "word": " settled",
+          "probability": 0.9839587211608887
+        },
+        {
+          "start": 104.89,
+          "end": 105.07,
+          "word": " on",
+          "probability": 0.9948896169662476
+        },
+        {
+          "start": 105.07,
+          "end": 105.45,
+          "word": " Solana.",
+          "probability": 0.8456775546073914
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 106.67,
+      "end": 114.13,
+      "text": " Proof 1. Health 1 from 1.18, 8 back to 1.288. The debt went from $13 to $10.04.",
+      "avg_logprob": -0.15757034245659324,
+      "no_speech_prob": 0.22437222301959991,
+      "words": [
+        {
+          "start": 106.67,
+          "end": 107.15,
+          "word": " Proof",
+          "probability": 0.585164487361908
+        },
+        {
+          "start": 107.15,
+          "end": 107.39,
+          "word": " 1.",
+          "probability": 0.8011513948440552
+        },
+        {
+          "start": 107.79,
+          "end": 108.01,
+          "word": " Health",
+          "probability": 0.9644646644592285
+        },
+        {
+          "start": 108.01,
+          "end": 108.21,
+          "word": " 1",
+          "probability": 0.8255482316017151
+        },
+        {
+          "start": 108.21,
+          "end": 108.35,
+          "word": " from",
+          "probability": 0.816632091999054
+        },
+        {
+          "start": 108.35,
+          "end": 108.53,
+          "word": " 1",
+          "probability": 0.9913771152496338
+        },
+        {
+          "start": 108.53,
+          "end": 109.23,
+          "word": ".18,",
+          "probability": 0.9430141150951385
+        },
+        {
+          "start": 109.53,
+          "end": 109.57,
+          "word": " 8",
+          "probability": 0.8626408576965332
+        },
+        {
+          "start": 109.57,
+          "end": 109.77,
+          "word": " back",
+          "probability": 0.9380558729171753
+        },
+        {
+          "start": 109.77,
+          "end": 109.97,
+          "word": " to",
+          "probability": 0.9872657060623169
+        },
+        {
+          "start": 109.97,
+          "end": 110.17,
+          "word": " 1",
+          "probability": 0.9969369173049927
+        },
+        {
+          "start": 110.17,
+          "end": 110.81,
+          "word": ".288.",
+          "probability": 0.8545297980308533
+        },
+        {
+          "start": 111.61,
+          "end": 111.61,
+          "word": " The",
+          "probability": 0.9868066906929016
+        },
+        {
+          "start": 111.61,
+          "end": 111.75,
+          "word": " debt",
+          "probability": 0.99702388048172
+        },
+        {
+          "start": 111.75,
+          "end": 111.89,
+          "word": " went",
+          "probability": 0.9975268244743347
+        },
+        {
+          "start": 111.89,
+          "end": 112.05,
+          "word": " from",
+          "probability": 0.9979149699211121
+        },
+        {
+          "start": 112.05,
+          "end": 112.47,
+          "word": " $13",
+          "probability": 0.9666525721549988
+        },
+        {
+          "start": 112.47,
+          "end": 113.01,
+          "word": " to",
+          "probability": 0.9173175096511841
+        },
+        {
+          "start": 113.01,
+          "end": 113.51,
+          "word": " $10",
+          "probability": 0.9860205054283142
+        },
+        {
+          "start": 113.51,
+          "end": 114.13,
+          "word": ".04.",
+          "probability": 0.7513691484928131
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 115.69,
+      "end": 122.05,
+      "text": " Here it is on Solana Explorer. Success, finalized, from my own wallet, sent by Steady with the bytes I signed.",
+      "avg_logprob": -0.15757034245659324,
+      "no_speech_prob": 0.22437222301959991,
+      "words": [
+        {
+          "start": 115.69,
+          "end": 116.17,
+          "word": " Here",
+          "probability": 0.9914098381996155
+        },
+        {
+          "start": 116.17,
+          "end": 116.27,
+          "word": " it",
+          "probability": 0.9263113737106323
+        },
+        {
+          "start": 116.27,
+          "end": 116.35,
+          "word": " is",
+          "probability": 0.9953534603118896
+        },
+        {
+          "start": 116.35,
+          "end": 116.47,
+          "word": " on",
+          "probability": 0.9832031726837158
+        },
+        {
+          "start": 116.47,
+          "end": 116.87,
+          "word": " Solana",
+          "probability": 0.9862337410449982
+        },
+        {
+          "start": 116.87,
+          "end": 117.09,
+          "word": " Explorer.",
+          "probability": 0.9010540843009949
+        },
+        {
+          "start": 117.95,
+          "end": 118.11,
+          "word": " Success,",
+          "probability": 0.9458937048912048
+        },
+        {
+          "start": 118.59,
+          "end": 118.79,
+          "word": " finalized,",
+          "probability": 0.7904033660888672
+        },
+        {
+          "start": 119.37,
+          "end": 119.41,
+          "word": " from",
+          "probability": 0.9881519675254822
+        },
+        {
+          "start": 119.41,
+          "end": 119.55,
+          "word": " my",
+          "probability": 0.994830310344696
+        },
+        {
+          "start": 119.55,
+          "end": 119.73,
+          "word": " own",
+          "probability": 0.9982635378837585
+        },
+        {
+          "start": 119.73,
+          "end": 119.97,
+          "word": " wallet,",
+          "probability": 0.9989575147628784
+        },
+        {
+          "start": 120.51,
+          "end": 120.59,
+          "word": " sent",
+          "probability": 0.9851829409599304
+        },
+        {
+          "start": 120.59,
+          "end": 120.79,
+          "word": " by",
+          "probability": 0.9973165392875671
+        },
+        {
+          "start": 120.79,
+          "end": 121.19,
+          "word": " Steady",
+          "probability": 0.7751397490501404
+        },
+        {
+          "start": 121.19,
+          "end": 121.29,
+          "word": " with",
+          "probability": 0.9606020450592041
+        },
+        {
+          "start": 121.29,
+          "end": 121.39,
+          "word": " the",
+          "probability": 0.9919373393058777
+        },
+        {
+          "start": 121.39,
+          "end": 121.55,
+          "word": " bytes",
+          "probability": 0.38334476947784424
+        },
+        {
+          "start": 121.55,
+          "end": 121.73,
+          "word": " I",
+          "probability": 0.9858670830726624
+        },
+        {
+          "start": 121.73,
+          "end": 122.05,
+          "word": " signed.",
+          "probability": 0.9965102076530457
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 123.37,
+      "end": 132.45,
+      "text": " Deped Guard does the same for stable coins. You sign a swap out of the coin ahead of time. It fires only when three independent telegraph price miners agree the coin hit your line.",
+      "avg_logprob": -0.10811913125216961,
+      "no_speech_prob": 0.2855532765388489,
+      "words": [
+        {
+          "start": 123.37,
+          "end": 123.85,
+          "word": " Deped",
+          "probability": 0.1338802296668291
+        },
+        {
+          "start": 123.85,
+          "end": 124.05,
+          "word": " Guard",
+          "probability": 0.545904815196991
+        },
+        {
+          "start": 124.05,
+          "end": 124.37,
+          "word": " does",
+          "probability": 0.9713502526283264
+        },
+        {
+          "start": 124.37,
+          "end": 124.49,
+          "word": " the",
+          "probability": 0.9961915016174316
+        },
+        {
+          "start": 124.49,
+          "end": 124.71,
+          "word": " same",
+          "probability": 0.9989979863166809
+        },
+        {
+          "start": 124.71,
+          "end": 124.87,
+          "word": " for",
+          "probability": 0.9982988238334656
+        },
+        {
+          "start": 124.87,
+          "end": 125.11,
+          "word": " stable",
+          "probability": 0.8955745697021484
+        },
+        {
+          "start": 125.11,
+          "end": 125.43,
+          "word": " coins.",
+          "probability": 0.565345287322998
+        },
+        {
+          "start": 126.09,
+          "end": 126.13,
+          "word": " You",
+          "probability": 0.9823105335235596
+        },
+        {
+          "start": 126.13,
+          "end": 126.33,
+          "word": " sign",
+          "probability": 0.9654837846755981
+        },
+        {
+          "start": 126.33,
+          "end": 126.45,
+          "word": " a",
+          "probability": 0.9953081011772156
+        },
+        {
+          "start": 126.45,
+          "end": 126.65,
+          "word": " swap",
+          "probability": 0.9941731095314026
+        },
+        {
+          "start": 126.65,
+          "end": 126.89,
+          "word": " out",
+          "probability": 0.7938463091850281
+        },
+        {
+          "start": 126.89,
+          "end": 126.97,
+          "word": " of",
+          "probability": 0.9850325584411621
+        },
+        {
+          "start": 126.97,
+          "end": 127.05,
+          "word": " the",
+          "probability": 0.9837259650230408
+        },
+        {
+          "start": 127.05,
+          "end": 127.25,
+          "word": " coin",
+          "probability": 0.9831804633140564
+        },
+        {
+          "start": 127.25,
+          "end": 127.49,
+          "word": " ahead",
+          "probability": 0.9980425834655762
+        },
+        {
+          "start": 127.49,
+          "end": 127.59,
+          "word": " of",
+          "probability": 0.9962974190711975
+        },
+        {
+          "start": 127.59,
+          "end": 127.85,
+          "word": " time.",
+          "probability": 0.9986329674720764
+        },
+        {
+          "start": 128.37,
+          "end": 128.43,
+          "word": " It",
+          "probability": 0.9844314455986023
+        },
+        {
+          "start": 128.43,
+          "end": 128.63,
+          "word": " fires",
+          "probability": 0.9969581365585327
+        },
+        {
+          "start": 128.63,
+          "end": 129.11,
+          "word": " only",
+          "probability": 0.9866922497749329
+        },
+        {
+          "start": 129.11,
+          "end": 129.31,
+          "word": " when",
+          "probability": 0.9982788562774658
+        },
+        {
+          "start": 129.31,
+          "end": 129.55,
+          "word": " three",
+          "probability": 0.785691499710083
+        },
+        {
+          "start": 129.55,
+          "end": 129.85,
+          "word": " independent",
+          "probability": 0.9900175929069519
+        },
+        {
+          "start": 129.85,
+          "end": 130.39,
+          "word": " telegraph",
+          "probability": 0.8610721528530121
+        },
+        {
+          "start": 130.39,
+          "end": 130.81,
+          "word": " price",
+          "probability": 0.9440929889678955
+        },
+        {
+          "start": 130.81,
+          "end": 131.09,
+          "word": " miners",
+          "probability": 0.9388207197189331
+        },
+        {
+          "start": 131.09,
+          "end": 131.41,
+          "word": " agree",
+          "probability": 0.9078930020332336
+        },
+        {
+          "start": 131.41,
+          "end": 131.61,
+          "word": " the",
+          "probability": 0.9536334276199341
+        },
+        {
+          "start": 131.61,
+          "end": 131.83,
+          "word": " coin",
+          "probability": 0.9958738684654236
+        },
+        {
+          "start": 131.83,
+          "end": 132.09,
+          "word": " hit",
+          "probability": 0.9958861470222473
+        },
+        {
+          "start": 132.09,
+          "end": 132.21,
+          "word": " your",
+          "probability": 0.9930764436721802
+        },
+        {
+          "start": 132.21,
+          "end": 132.45,
+          "word": " line.",
+          "probability": 0.9985508322715759
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 133.65,
+      "end": 140.15,
+      "text": " For a test fire, I set the line above a dollar. Three miners agreed USDC was just under a dollar, so the swap went out.",
+      "avg_logprob": -0.10811913125216961,
+      "no_speech_prob": 0.2855532765388489,
+      "words": [
+        {
+          "start": 133.65,
+          "end": 134.11,
+          "word": " For",
+          "probability": 0.9842858910560608
+        },
+        {
+          "start": 134.11,
+          "end": 134.17,
+          "word": " a",
+          "probability": 0.9966602325439453
+        },
+        {
+          "start": 134.17,
+          "end": 134.31,
+          "word": " test",
+          "probability": 0.986223042011261
+        },
+        {
+          "start": 134.31,
+          "end": 134.59,
+          "word": " fire,",
+          "probability": 0.9292943477630615
+        },
+        {
+          "start": 135.03,
+          "end": 135.13,
+          "word": " I",
+          "probability": 0.9959589838981628
+        },
+        {
+          "start": 135.13,
+          "end": 135.29,
+          "word": " set",
+          "probability": 0.9978439807891846
+        },
+        {
+          "start": 135.29,
+          "end": 135.45,
+          "word": " the",
+          "probability": 0.9959024786949158
+        },
+        {
+          "start": 135.45,
+          "end": 135.69,
+          "word": " line",
+          "probability": 0.9952680468559265
+        },
+        {
+          "start": 135.69,
+          "end": 135.85,
+          "word": " above",
+          "probability": 0.9975696206092834
+        },
+        {
+          "start": 135.85,
+          "end": 135.97,
+          "word": " a",
+          "probability": 0.7269330024719238
+        },
+        {
+          "start": 135.97,
+          "end": 136.23,
+          "word": " dollar.",
+          "probability": 0.987453281879425
+        },
+        {
+          "start": 136.91,
+          "end": 136.91,
+          "word": " Three",
+          "probability": 0.936214804649353
+        },
+        {
+          "start": 136.91,
+          "end": 137.15,
+          "word": " miners",
+          "probability": 0.9724480509757996
+        },
+        {
+          "start": 137.15,
+          "end": 137.55,
+          "word": " agreed",
+          "probability": 0.9809876680374146
+        },
+        {
+          "start": 137.55,
+          "end": 137.97,
+          "word": " USDC",
+          "probability": 0.8572103679180145
+        },
+        {
+          "start": 137.97,
+          "end": 138.29,
+          "word": " was",
+          "probability": 0.9973835349082947
+        },
+        {
+          "start": 138.29,
+          "end": 138.49,
+          "word": " just",
+          "probability": 0.9975679516792297
+        },
+        {
+          "start": 138.49,
+          "end": 138.67,
+          "word": " under",
+          "probability": 0.9992671608924866
+        },
+        {
+          "start": 138.67,
+          "end": 138.77,
+          "word": " a",
+          "probability": 0.9430376887321472
+        },
+        {
+          "start": 138.77,
+          "end": 139.05,
+          "word": " dollar,",
+          "probability": 0.9953252077102661
+        },
+        {
+          "start": 139.35,
+          "end": 139.47,
+          "word": " so",
+          "probability": 0.9960303902626038
+        },
+        {
+          "start": 139.47,
+          "end": 139.57,
+          "word": " the",
+          "probability": 0.9957679510116577
+        },
+        {
+          "start": 139.57,
+          "end": 139.71,
+          "word": " swap",
+          "probability": 0.99836665391922
+        },
+        {
+          "start": 139.71,
+          "end": 139.93,
+          "word": " went",
+          "probability": 0.9928445219993591
+        },
+        {
+          "start": 139.93,
+          "end": 140.15,
+          "word": " out.",
+          "probability": 0.9995092153549194
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 141.27,
+      "end": 147.65,
+      "text": " Proof 2. On Solana Explorer, two USDC went out, and 2.002 USDC came back.",
+      "avg_logprob": -0.10811913125216961,
+      "no_speech_prob": 0.2855532765388489,
+      "words": [
+        {
+          "start": 141.27,
+          "end": 141.75,
+          "word": " Proof",
+          "probability": 0.8991958498954773
+        },
+        {
+          "start": 141.75,
+          "end": 142.07,
+          "word": " 2.",
+          "probability": 0.5258241891860962
+        },
+        {
+          "start": 142.67,
+          "end": 142.67,
+          "word": " On",
+          "probability": 0.9747946262359619
+        },
+        {
+          "start": 142.67,
+          "end": 143.03,
+          "word": " Solana",
+          "probability": 0.8200244009494781
+        },
+        {
+          "start": 143.03,
+          "end": 143.27,
+          "word": " Explorer,",
+          "probability": 0.9085353016853333
+        },
+        {
+          "start": 143.89,
+          "end": 143.95,
+          "word": " two",
+          "probability": 0.9183419942855835
+        },
+        {
+          "start": 143.95,
+          "end": 144.35,
+          "word": " USDC",
+          "probability": 0.9788124263286591
+        },
+        {
+          "start": 144.35,
+          "end": 144.61,
+          "word": " went",
+          "probability": 0.9946118593215942
+        },
+        {
+          "start": 144.61,
+          "end": 144.81,
+          "word": " out,",
+          "probability": 0.9994775652885437
+        },
+        {
+          "start": 145.27,
+          "end": 145.31,
+          "word": " and",
+          "probability": 0.996681272983551
+        },
+        {
+          "start": 145.31,
+          "end": 145.53,
+          "word": " 2",
+          "probability": 0.9815983772277832
+        },
+        {
+          "start": 145.53,
+          "end": 146.11,
+          "word": ".002",
+          "probability": 0.9898497462272644
+        },
+        {
+          "start": 146.11,
+          "end": 147.05,
+          "word": " USDC",
+          "probability": 0.7230271100997925
+        },
+        {
+          "start": 147.05,
+          "end": 147.43,
+          "word": " came",
+          "probability": 0.9896726608276367
+        },
+        {
+          "start": 147.43,
+          "end": 147.65,
+          "word": " back.",
+          "probability": 0.999187171459198
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 149.09,
+      "end": 156.33,
+      "text": " Steady also checks a transaction before you sign it. Here's a real drainer trick, one instruction that hands your whole wallet to someone else's program.",
+      "avg_logprob": -0.09624440323662113,
+      "no_speech_prob": 0.027113206684589386,
+      "words": [
+        {
+          "start": 149.09,
+          "end": 149.57,
+          "word": " Steady",
+          "probability": 0.5270085446536541
+        },
+        {
+          "start": 149.57,
+          "end": 149.73,
+          "word": " also",
+          "probability": 0.9934976100921631
+        },
+        {
+          "start": 149.73,
+          "end": 150.05,
+          "word": " checks",
+          "probability": 0.9867767691612244
+        },
+        {
+          "start": 150.05,
+          "end": 150.21,
+          "word": " a",
+          "probability": 0.9647952318191528
+        },
+        {
+          "start": 150.21,
+          "end": 150.39,
+          "word": " transaction",
+          "probability": 0.8735915422439575
+        },
+        {
+          "start": 150.39,
+          "end": 151.09,
+          "word": " before",
+          "probability": 0.9953283071517944
+        },
+        {
+          "start": 151.09,
+          "end": 151.35,
+          "word": " you",
+          "probability": 0.9953908920288086
+        },
+        {
+          "start": 151.35,
+          "end": 151.59,
+          "word": " sign",
+          "probability": 0.9939595460891724
+        },
+        {
+          "start": 151.59,
+          "end": 151.73,
+          "word": " it.",
+          "probability": 0.996830403804779
+        },
+        {
+          "start": 152.19,
+          "end": 152.33,
+          "word": " Here's",
+          "probability": 0.9454459846019745
+        },
+        {
+          "start": 152.33,
+          "end": 152.41,
+          "word": " a",
+          "probability": 0.9963755011558533
+        },
+        {
+          "start": 152.41,
+          "end": 152.53,
+          "word": " real",
+          "probability": 0.9688509702682495
+        },
+        {
+          "start": 152.53,
+          "end": 152.85,
+          "word": " drainer",
+          "probability": 0.7455063462257385
+        },
+        {
+          "start": 152.85,
+          "end": 153.17,
+          "word": " trick,",
+          "probability": 0.9927086234092712
+        },
+        {
+          "start": 153.59,
+          "end": 153.71,
+          "word": " one",
+          "probability": 0.9833853244781494
+        },
+        {
+          "start": 153.71,
+          "end": 154.01,
+          "word": " instruction",
+          "probability": 0.9911577105522156
+        },
+        {
+          "start": 154.01,
+          "end": 154.33,
+          "word": " that",
+          "probability": 0.9970026612281799
+        },
+        {
+          "start": 154.33,
+          "end": 154.53,
+          "word": " hands",
+          "probability": 0.9338181614875793
+        },
+        {
+          "start": 154.53,
+          "end": 154.77,
+          "word": " your",
+          "probability": 0.9893920421600342
+        },
+        {
+          "start": 154.77,
+          "end": 154.95,
+          "word": " whole",
+          "probability": 0.9908905625343323
+        },
+        {
+          "start": 154.95,
+          "end": 155.25,
+          "word": " wallet",
+          "probability": 0.9938115477561951
+        },
+        {
+          "start": 155.25,
+          "end": 155.45,
+          "word": " to",
+          "probability": 0.9969097971916199
+        },
+        {
+          "start": 155.45,
+          "end": 155.67,
+          "word": " someone",
+          "probability": 0.9961295127868652
+        },
+        {
+          "start": 155.67,
+          "end": 156.03,
+          "word": " else's",
+          "probability": 0.9922246634960175
+        },
+        {
+          "start": 156.03,
+          "end": 156.33,
+          "word": " program.",
+          "probability": 0.975955069065094
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 157.85,
+      "end": 167.23,
+      "text": " Steady runs it on mainnet, without sending it. Block, do not sign this, and the reason, in plain words, after this, the wallet is not yours.",
+      "avg_logprob": -0.09624440323662113,
+      "no_speech_prob": 0.027113206684589386,
+      "words": [
+        {
+          "start": 157.85,
+          "end": 158.33,
+          "word": " Steady",
+          "probability": 0.9971385896205902
+        },
+        {
+          "start": 158.33,
+          "end": 158.47,
+          "word": " runs",
+          "probability": 0.9969528913497925
+        },
+        {
+          "start": 158.47,
+          "end": 158.67,
+          "word": " it",
+          "probability": 0.9952616691589355
+        },
+        {
+          "start": 158.67,
+          "end": 158.75,
+          "word": " on",
+          "probability": 0.9982423782348633
+        },
+        {
+          "start": 158.75,
+          "end": 159.17,
+          "word": " mainnet,",
+          "probability": 0.5886026546359062
+        },
+        {
+          "start": 159.41,
+          "end": 159.59,
+          "word": " without",
+          "probability": 0.9950365424156189
+        },
+        {
+          "start": 159.59,
+          "end": 160.01,
+          "word": " sending",
+          "probability": 0.995369017124176
+        },
+        {
+          "start": 160.01,
+          "end": 160.17,
+          "word": " it.",
+          "probability": 0.99587482213974
+        },
+        {
+          "start": 161.35,
+          "end": 161.77,
+          "word": " Block,",
+          "probability": 0.8439843058586121
+        },
+        {
+          "start": 162.33,
+          "end": 162.49,
+          "word": " do",
+          "probability": 0.9789401888847351
+        },
+        {
+          "start": 162.49,
+          "end": 162.63,
+          "word": " not",
+          "probability": 0.998254120349884
+        },
+        {
+          "start": 162.63,
+          "end": 162.87,
+          "word": " sign",
+          "probability": 0.9986182451248169
+        },
+        {
+          "start": 162.87,
+          "end": 163.11,
+          "word": " this,",
+          "probability": 0.9977693557739258
+        },
+        {
+          "start": 163.69,
+          "end": 163.79,
+          "word": " and",
+          "probability": 0.9936980605125427
+        },
+        {
+          "start": 163.79,
+          "end": 163.89,
+          "word": " the",
+          "probability": 0.9910600781440735
+        },
+        {
+          "start": 163.89,
+          "end": 164.13,
+          "word": " reason,",
+          "probability": 0.9959335923194885
+        },
+        {
+          "start": 164.45,
+          "end": 164.51,
+          "word": " in",
+          "probability": 0.9519487023353577
+        },
+        {
+          "start": 164.51,
+          "end": 164.69,
+          "word": " plain",
+          "probability": 0.9955072402954102
+        },
+        {
+          "start": 164.69,
+          "end": 164.97,
+          "word": " words,",
+          "probability": 0.979806125164032
+        },
+        {
+          "start": 165.55,
+          "end": 165.65,
+          "word": " after",
+          "probability": 0.9318247437477112
+        },
+        {
+          "start": 165.65,
+          "end": 165.91,
+          "word": " this,",
+          "probability": 0.9983530044555664
+        },
+        {
+          "start": 166.41,
+          "end": 166.43,
+          "word": " the",
+          "probability": 0.9542561173439026
+        },
+        {
+          "start": 166.43,
+          "end": 166.59,
+          "word": " wallet",
+          "probability": 0.9972115159034729
+        },
+        {
+          "start": 166.59,
+          "end": 166.81,
+          "word": " is",
+          "probability": 0.9943008422851562
+        },
+        {
+          "start": 166.81,
+          "end": 166.99,
+          "word": " not",
+          "probability": 0.9971480965614319
+        },
+        {
+          "start": 166.99,
+          "end": 167.23,
+          "word": " yours.",
+          "probability": 0.9949709177017212
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 168.45,
+      "end": 176.31,
+      "text": " Other agents pay Steady too. On virtual's ACP, it sells a Solana wallet risk check for half a USDC. Two pay jobs settled on base.",
+      "avg_logprob": -0.13369279796326602,
+      "no_speech_prob": 0.06669794768095016,
+      "words": [
+        {
+          "start": 168.45,
+          "end": 169.01,
+          "word": " Other",
+          "probability": 0.08381640166044235
+        },
+        {
+          "start": 169.01,
+          "end": 169.27,
+          "word": " agents",
+          "probability": 0.8730031847953796
+        },
+        {
+          "start": 169.27,
+          "end": 169.59,
+          "word": " pay",
+          "probability": 0.987139880657196
+        },
+        {
+          "start": 169.59,
+          "end": 169.89,
+          "word": " Steady",
+          "probability": 0.6483605653047562
+        },
+        {
+          "start": 169.89,
+          "end": 170.11,
+          "word": " too.",
+          "probability": 0.20413917303085327
+        },
+        {
+          "start": 170.63,
+          "end": 170.71,
+          "word": " On",
+          "probability": 0.9580901265144348
+        },
+        {
+          "start": 170.71,
+          "end": 171.21,
+          "word": " virtual's",
+          "probability": 0.46843506395816803
+        },
+        {
+          "start": 171.21,
+          "end": 171.71,
+          "word": " ACP,",
+          "probability": 0.9523888528347015
+        },
+        {
+          "start": 172.03,
+          "end": 172.07,
+          "word": " it",
+          "probability": 0.984657347202301
+        },
+        {
+          "start": 172.07,
+          "end": 172.25,
+          "word": " sells",
+          "probability": 0.9900347590446472
+        },
+        {
+          "start": 172.25,
+          "end": 172.43,
+          "word": " a",
+          "probability": 0.9884018301963806
+        },
+        {
+          "start": 172.43,
+          "end": 172.73,
+          "word": " Solana",
+          "probability": 0.7956786453723907
+        },
+        {
+          "start": 172.73,
+          "end": 172.99,
+          "word": " wallet",
+          "probability": 0.8736646175384521
+        },
+        {
+          "start": 172.99,
+          "end": 173.25,
+          "word": " risk",
+          "probability": 0.661051332950592
+        },
+        {
+          "start": 173.25,
+          "end": 173.53,
+          "word": " check",
+          "probability": 0.9866188168525696
+        },
+        {
+          "start": 173.53,
+          "end": 173.71,
+          "word": " for",
+          "probability": 0.997266411781311
+        },
+        {
+          "start": 173.71,
+          "end": 173.85,
+          "word": " half",
+          "probability": 0.9624276757240295
+        },
+        {
+          "start": 173.85,
+          "end": 174.01,
+          "word": " a",
+          "probability": 0.9377779960632324
+        },
+        {
+          "start": 174.01,
+          "end": 174.33,
+          "word": " USDC.",
+          "probability": 0.3713557720184326
+        },
+        {
+          "start": 175.01,
+          "end": 175.11,
+          "word": " Two",
+          "probability": 0.5399271845817566
+        },
+        {
+          "start": 175.11,
+          "end": 175.31,
+          "word": " pay",
+          "probability": 0.4591239392757416
+        },
+        {
+          "start": 175.31,
+          "end": 175.53,
+          "word": " jobs",
+          "probability": 0.9689109325408936
+        },
+        {
+          "start": 175.53,
+          "end": 175.89,
+          "word": " settled",
+          "probability": 0.9942759871482849
+        },
+        {
+          "start": 175.89,
+          "end": 176.11,
+          "word": " on",
+          "probability": 0.9983829259872437
+        },
+        {
+          "start": 176.11,
+          "end": 176.31,
+          "word": " base.",
+          "probability": 0.8831026554107666
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 177.03,
+      "end": 179.55,
+      "text": " To be honest, the first buyer was our own test agent.",
+      "avg_logprob": -0.13369279796326602,
+      "no_speech_prob": 0.06669794768095016,
+      "words": [
+        {
+          "start": 177.03,
+          "end": 177.07,
+          "word": " To",
+          "probability": 0.9915695786476135
+        },
+        {
+          "start": 177.07,
+          "end": 177.17,
+          "word": " be",
+          "probability": 0.9981138706207275
+        },
+        {
+          "start": 177.17,
+          "end": 177.45,
+          "word": " honest,",
+          "probability": 0.9988596439361572
+        },
+        {
+          "start": 177.79,
+          "end": 177.85,
+          "word": " the",
+          "probability": 0.9776394367218018
+        },
+        {
+          "start": 177.85,
+          "end": 178.11,
+          "word": " first",
+          "probability": 0.9801880121231079
+        },
+        {
+          "start": 178.11,
+          "end": 178.39,
+          "word": " buyer",
+          "probability": 0.9950763583183289
+        },
+        {
+          "start": 178.39,
+          "end": 178.65,
+          "word": " was",
+          "probability": 0.9983116388320923
+        },
+        {
+          "start": 178.65,
+          "end": 178.79,
+          "word": " our",
+          "probability": 0.9823795557022095
+        },
+        {
+          "start": 178.79,
+          "end": 179.03,
+          "word": " own",
+          "probability": 0.9898625612258911
+        },
+        {
+          "start": 179.03,
+          "end": 179.19,
+          "word": " test",
+          "probability": 0.967941403388977
+        },
+        {
+          "start": 179.19,
+          "end": 179.55,
+          "word": " agent.",
+          "probability": 0.998349666595459
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 180.79,
+      "end": 182.97,
+      "text": " Proof 3. The payout on base.",
+      "avg_logprob": -0.13369279796326602,
+      "no_speech_prob": 0.06669794768095016,
+      "words": [
+        {
+          "start": 180.79,
+          "end": 181.23,
+          "word": " Proof",
+          "probability": 0.5043896436691284
+        },
+        {
+          "start": 181.23,
+          "end": 181.55,
+          "word": " 3.",
+          "probability": 0.4708429276943207
+        },
+        {
+          "start": 182.17,
+          "end": 182.19,
+          "word": " The",
+          "probability": 0.9518189430236816
+        },
+        {
+          "start": 182.19,
+          "end": 182.43,
+          "word": " payout",
+          "probability": 0.8871099948883057
+        },
+        {
+          "start": 182.43,
+          "end": 182.75,
+          "word": " on",
+          "probability": 0.9966135621070862
+        },
+        {
+          "start": 182.75,
+          "end": 182.97,
+          "word": " base.",
+          "probability": 0.9874963760375977
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 184.57,
+      "end": 190.61,
+      "text": " And the telegraph answers Steady buys can settle in USDC on Monad. Here's one, red straight from Monad Testnet.",
+      "avg_logprob": -0.13369279796326602,
+      "no_speech_prob": 0.06669794768095016,
+      "words": [
+        {
+          "start": 184.57,
+          "end": 184.77,
+          "word": " And",
+          "probability": 0.9440857768058777
+        },
+        {
+          "start": 184.77,
+          "end": 184.87,
+          "word": " the",
+          "probability": 0.9685578942298889
+        },
+        {
+          "start": 184.87,
+          "end": 185.21,
+          "word": " telegraph",
+          "probability": 0.8667097985744476
+        },
+        {
+          "start": 185.21,
+          "end": 185.65,
+          "word": " answers",
+          "probability": 0.8434358239173889
+        },
+        {
+          "start": 185.65,
+          "end": 186.11,
+          "word": " Steady",
+          "probability": 0.8366171717643738
+        },
+        {
+          "start": 186.11,
+          "end": 186.27,
+          "word": " buys",
+          "probability": 0.31335559487342834
+        },
+        {
+          "start": 186.27,
+          "end": 186.51,
+          "word": " can",
+          "probability": 0.6537220478057861
+        },
+        {
+          "start": 186.51,
+          "end": 186.79,
+          "word": " settle",
+          "probability": 0.9982703924179077
+        },
+        {
+          "start": 186.79,
+          "end": 186.97,
+          "word": " in",
+          "probability": 0.9962767958641052
+        },
+        {
+          "start": 186.97,
+          "end": 187.33,
+          "word": " USDC",
+          "probability": 0.982647031545639
+        },
+        {
+          "start": 187.33,
+          "end": 187.63,
+          "word": " on",
+          "probability": 0.9960021376609802
+        },
+        {
+          "start": 187.63,
+          "end": 187.97,
+          "word": " Monad.",
+          "probability": 0.5692319571971893
+        },
+        {
+          "start": 188.45,
+          "end": 188.69,
+          "word": " Here's",
+          "probability": 0.9898542761802673
+        },
+        {
+          "start": 188.69,
+          "end": 188.87,
+          "word": " one,",
+          "probability": 0.9474732875823975
+        },
+        {
+          "start": 189.43,
+          "end": 189.43,
+          "word": " red",
+          "probability": 0.3795873820781708
+        },
+        {
+          "start": 189.43,
+          "end": 189.61,
+          "word": " straight",
+          "probability": 0.8257482647895813
+        },
+        {
+          "start": 189.61,
+          "end": 189.87,
+          "word": " from",
+          "probability": 0.9871823787689209
+        },
+        {
+          "start": 189.87,
+          "end": 190.19,
+          "word": " Monad",
+          "probability": 0.9861059188842773
+        },
+        {
+          "start": 190.19,
+          "end": 190.61,
+          "word": " Testnet.",
+          "probability": 0.6283038258552551
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 191.89,
+      "end": 194.93,
+      "text": " Steady also makes calls about real positions before the outcome.",
+      "avg_logprob": -0.13369279796326602,
+      "no_speech_prob": 0.06669794768095016,
+      "words": [
+        {
+          "start": 191.89,
+          "end": 192.45,
+          "word": " Steady",
+          "probability": 0.9977202415466309
+        },
+        {
+          "start": 192.45,
+          "end": 192.61,
+          "word": " also",
+          "probability": 0.9972735047340393
+        },
+        {
+          "start": 192.61,
+          "end": 192.89,
+          "word": " makes",
+          "probability": 0.9443509578704834
+        },
+        {
+          "start": 192.89,
+          "end": 193.15,
+          "word": " calls",
+          "probability": 0.9990221261978149
+        },
+        {
+          "start": 193.15,
+          "end": 193.45,
+          "word": " about",
+          "probability": 0.9963940978050232
+        },
+        {
+          "start": 193.45,
+          "end": 193.63,
+          "word": " real",
+          "probability": 0.9866748452186584
+        },
+        {
+          "start": 193.63,
+          "end": 194.01,
+          "word": " positions",
+          "probability": 0.9917843341827393
+        },
+        {
+          "start": 194.01,
+          "end": 194.43,
+          "word": " before",
+          "probability": 0.998814582824707
+        },
+        {
+          "start": 194.43,
+          "end": 194.63,
+          "word": " the",
+          "probability": 0.9988208413124084
+        },
+        {
+          "start": 194.63,
+          "end": 194.93,
+          "word": " outcome.",
+          "probability": 0.9978366494178772
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 194.93,
+      "end": 199.03,
+      "text": " It signs them, writes them on chain first, and lets the chain settle them later.",
+      "avg_logprob": -0.06451408332640972,
+      "no_speech_prob": 0.030186325311660767,
+      "words": [
+        {
+          "start": 194.93,
+          "end": 195.57,
+          "word": " It",
+          "probability": 0.46416258811950684
+        },
+        {
+          "start": 195.57,
+          "end": 195.81,
+          "word": " signs",
+          "probability": 0.8161700367927551
+        },
+        {
+          "start": 195.81,
+          "end": 196.11,
+          "word": " them,",
+          "probability": 0.9979375600814819
+        },
+        {
+          "start": 196.37,
+          "end": 196.53,
+          "word": " writes",
+          "probability": 0.9799142479896545
+        },
+        {
+          "start": 196.53,
+          "end": 196.73,
+          "word": " them",
+          "probability": 0.9983514547348022
+        },
+        {
+          "start": 196.73,
+          "end": 196.83,
+          "word": " on",
+          "probability": 0.9929060935974121
+        },
+        {
+          "start": 196.83,
+          "end": 197.03,
+          "word": " chain",
+          "probability": 0.8688216209411621
+        },
+        {
+          "start": 197.03,
+          "end": 197.35,
+          "word": " first,",
+          "probability": 0.89402836561203
+        },
+        {
+          "start": 197.75,
+          "end": 197.83,
+          "word": " and",
+          "probability": 0.9953727126121521
+        },
+        {
+          "start": 197.83,
+          "end": 197.97,
+          "word": " lets",
+          "probability": 0.9654264450073242
+        },
+        {
+          "start": 197.97,
+          "end": 198.15,
+          "word": " the",
+          "probability": 0.9960561990737915
+        },
+        {
+          "start": 198.15,
+          "end": 198.37,
+          "word": " chain",
+          "probability": 0.9269689917564392
+        },
+        {
+          "start": 198.37,
+          "end": 198.63,
+          "word": " settle",
+          "probability": 0.9983172416687012
+        },
+        {
+          "start": 198.63,
+          "end": 198.79,
+          "word": " them",
+          "probability": 0.9937375783920288
+        },
+        {
+          "start": 198.79,
+          "end": 199.03,
+          "word": " later.",
+          "probability": 0.9986737966537476
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 200.63,
+      "end": 204.07,
+      "text": " On the numbers, Steady lands closer to what happened than a plain AI does.",
+      "avg_logprob": -0.06451408332640972,
+      "no_speech_prob": 0.030186325311660767,
+      "words": [
+        {
+          "start": 200.63,
+          "end": 200.73,
+          "word": " On",
+          "probability": 0.7087376117706299
+        },
+        {
+          "start": 200.73,
+          "end": 200.81,
+          "word": " the",
+          "probability": 0.9983716607093811
+        },
+        {
+          "start": 200.81,
+          "end": 201.05,
+          "word": " numbers,",
+          "probability": 0.992192804813385
+        },
+        {
+          "start": 201.49,
+          "end": 201.77,
+          "word": " Steady",
+          "probability": 0.6078192442655563
+        },
+        {
+          "start": 201.77,
+          "end": 201.99,
+          "word": " lands",
+          "probability": 0.979742705821991
+        },
+        {
+          "start": 201.99,
+          "end": 202.27,
+          "word": " closer",
+          "probability": 0.9970044493675232
+        },
+        {
+          "start": 202.27,
+          "end": 202.61,
+          "word": " to",
+          "probability": 0.9982524514198303
+        },
+        {
+          "start": 202.61,
+          "end": 202.75,
+          "word": " what",
+          "probability": 0.9970082640647888
+        },
+        {
+          "start": 202.75,
+          "end": 203.05,
+          "word": " happened",
+          "probability": 0.9701245427131653
+        },
+        {
+          "start": 203.05,
+          "end": 203.19,
+          "word": " than",
+          "probability": 0.9655789136886597
+        },
+        {
+          "start": 203.19,
+          "end": 203.25,
+          "word": " a",
+          "probability": 0.9898523688316345
+        },
+        {
+          "start": 203.25,
+          "end": 203.49,
+          "word": " plain",
+          "probability": 0.6932030320167542
+        },
+        {
+          "start": 203.49,
+          "end": 203.77,
+          "word": " AI",
+          "probability": 0.9602233171463013
+        },
+        {
+          "start": 203.77,
+          "end": 204.07,
+          "word": " does.",
+          "probability": 0.9935512542724609
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 205.37,
+      "end": 210.37,
+      "text": " Under the hood, telegraph does the real work. Three price miners decide when a guard fires.",
+      "avg_logprob": -0.06451408332640972,
+      "no_speech_prob": 0.030186325311660767,
+      "words": [
+        {
+          "start": 205.37,
+          "end": 205.85,
+          "word": " Under",
+          "probability": 0.976410448551178
+        },
+        {
+          "start": 205.85,
+          "end": 205.99,
+          "word": " the",
+          "probability": 0.9882235527038574
+        },
+        {
+          "start": 205.99,
+          "end": 206.19,
+          "word": " hood,",
+          "probability": 0.9770193696022034
+        },
+        {
+          "start": 206.63,
+          "end": 206.93,
+          "word": " telegraph",
+          "probability": 0.6038083881139755
+        },
+        {
+          "start": 206.93,
+          "end": 207.31,
+          "word": " does",
+          "probability": 0.9920327663421631
+        },
+        {
+          "start": 207.31,
+          "end": 207.47,
+          "word": " the",
+          "probability": 0.9970608353614807
+        },
+        {
+          "start": 207.47,
+          "end": 207.61,
+          "word": " real",
+          "probability": 0.9649218320846558
+        },
+        {
+          "start": 207.61,
+          "end": 207.91,
+          "word": " work.",
+          "probability": 0.9891887903213501
+        },
+        {
+          "start": 208.59,
+          "end": 208.61,
+          "word": " Three",
+          "probability": 0.8605498671531677
+        },
+        {
+          "start": 208.61,
+          "end": 208.85,
+          "word": " price",
+          "probability": 0.657127857208252
+        },
+        {
+          "start": 208.85,
+          "end": 209.13,
+          "word": " miners",
+          "probability": 0.9551212191581726
+        },
+        {
+          "start": 209.13,
+          "end": 209.55,
+          "word": " decide",
+          "probability": 0.9981021285057068
+        },
+        {
+          "start": 209.55,
+          "end": 209.87,
+          "word": " when",
+          "probability": 0.9976171851158142
+        },
+        {
+          "start": 209.87,
+          "end": 209.95,
+          "word": " a",
+          "probability": 0.9951238036155701
+        },
+        {
+          "start": 209.95,
+          "end": 210.11,
+          "word": " guard",
+          "probability": 0.9936832189559937
+        },
+        {
+          "start": 210.11,
+          "end": 210.37,
+          "word": " fires.",
+          "probability": 0.9966326355934143
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 211.17,
+      "end": 218.41,
+      "text": " A second miner confirms each rescue landed. News, sanctions, and rates are bought per answer over X402, and sealed in a signed memo.",
+      "avg_logprob": -0.06451408332640972,
+      "no_speech_prob": 0.030186325311660767,
+      "words": [
+        {
+          "start": 211.17,
+          "end": 211.23,
+          "word": " A",
+          "probability": 0.9946526288986206
+        },
+        {
+          "start": 211.23,
+          "end": 211.47,
+          "word": " second",
+          "probability": 0.9930150508880615
+        },
+        {
+          "start": 211.47,
+          "end": 211.69,
+          "word": " miner",
+          "probability": 0.9148766398429871
+        },
+        {
+          "start": 211.69,
+          "end": 212.15,
+          "word": " confirms",
+          "probability": 0.9894189834594727
+        },
+        {
+          "start": 212.15,
+          "end": 212.45,
+          "word": " each",
+          "probability": 0.9978895783424377
+        },
+        {
+          "start": 212.45,
+          "end": 212.77,
+          "word": " rescue",
+          "probability": 0.9472321271896362
+        },
+        {
+          "start": 212.77,
+          "end": 213.01,
+          "word": " landed.",
+          "probability": 0.9737663865089417
+        },
+        {
+          "start": 213.71,
+          "end": 213.77,
+          "word": " News,",
+          "probability": 0.9536877870559692
+        },
+        {
+          "start": 214.55,
+          "end": 214.55,
+          "word": " sanctions,",
+          "probability": 0.9578273892402649
+        },
+        {
+          "start": 214.79,
+          "end": 214.87,
+          "word": " and",
+          "probability": 0.9964990615844727
+        },
+        {
+          "start": 214.87,
+          "end": 215.05,
+          "word": " rates",
+          "probability": 0.4330205023288727
+        },
+        {
+          "start": 215.05,
+          "end": 215.33,
+          "word": " are",
+          "probability": 0.9979299306869507
+        },
+        {
+          "start": 215.33,
+          "end": 215.49,
+          "word": " bought",
+          "probability": 0.9752658605575562
+        },
+        {
+          "start": 215.49,
+          "end": 215.67,
+          "word": " per",
+          "probability": 0.9748409986495972
+        },
+        {
+          "start": 215.67,
+          "end": 215.93,
+          "word": " answer",
+          "probability": 0.9881961345672607
+        },
+        {
+          "start": 215.93,
+          "end": 216.25,
+          "word": " over",
+          "probability": 0.9960280656814575
+        },
+        {
+          "start": 216.25,
+          "end": 216.73,
+          "word": " X402,",
+          "probability": 0.7451237440109253
+        },
+        {
+          "start": 217.47,
+          "end": 217.55,
+          "word": " and",
+          "probability": 0.9956049919128418
+        },
+        {
+          "start": 217.55,
+          "end": 217.75,
+          "word": " sealed",
+          "probability": 0.994532585144043
+        },
+        {
+          "start": 217.75,
+          "end": 217.93,
+          "word": " in",
+          "probability": 0.7367993593215942
+        },
+        {
+          "start": 217.93,
+          "end": 217.99,
+          "word": " a",
+          "probability": 0.9294843077659607
+        },
+        {
+          "start": 217.99,
+          "end": 218.21,
+          "word": " signed",
+          "probability": 0.9468646049499512
+        },
+        {
+          "start": 218.21,
+          "end": 218.41,
+          "word": " memo.",
+          "probability": 0.9853823184967041
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 219.07,
+      "end": 221.49,
+      "text": " And Steady runs its own miner for Solana pool liquidity.",
+      "avg_logprob": -0.06451408332640972,
+      "no_speech_prob": 0.030186325311660767,
+      "words": [
+        {
+          "start": 219.07,
+          "end": 219.11,
+          "word": " And",
+          "probability": 0.916238009929657
+        },
+        {
+          "start": 219.11,
+          "end": 219.37,
+          "word": " Steady",
+          "probability": 0.996929943561554
+        },
+        {
+          "start": 219.37,
+          "end": 219.53,
+          "word": " runs",
+          "probability": 0.9953536987304688
+        },
+        {
+          "start": 219.53,
+          "end": 219.69,
+          "word": " its",
+          "probability": 0.8391103744506836
+        },
+        {
+          "start": 219.69,
+          "end": 219.91,
+          "word": " own",
+          "probability": 0.9967018961906433
+        },
+        {
+          "start": 219.91,
+          "end": 220.13,
+          "word": " miner",
+          "probability": 0.9767772555351257
+        },
+        {
+          "start": 220.13,
+          "end": 220.53,
+          "word": " for",
+          "probability": 0.9802525043487549
+        },
+        {
+          "start": 220.53,
+          "end": 220.89,
+          "word": " Solana",
+          "probability": 0.862453818321228
+        },
+        {
+          "start": 220.89,
+          "end": 221.11,
+          "word": " pool",
+          "probability": 0.46671217679977417
+        },
+        {
+          "start": 221.11,
+          "end": 221.49,
+          "word": " liquidity.",
+          "probability": 0.9791350364685059
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 222.91,
+      "end": 230.45,
+      "text": " Steady. It watches your wallet, and acts before it hurts. Try it at Steady.Dollar.site, and follow along at $7.82.",
+      "avg_logprob": -0.25972421427030823,
+      "no_speech_prob": 0.2180444747209549,
+      "words": [
+        {
+          "start": 222.91,
+          "end": 223.49,
+          "word": " Steady.",
+          "probability": 0.5615790225565434
+        },
+        {
+          "start": 224.01,
+          "end": 224.01,
+          "word": " It",
+          "probability": 0.9879004955291748
+        },
+        {
+          "start": 224.01,
+          "end": 224.13,
+          "word": " watches",
+          "probability": 0.993757963180542
+        },
+        {
+          "start": 224.13,
+          "end": 224.39,
+          "word": " your",
+          "probability": 0.9950957298278809
+        },
+        {
+          "start": 224.39,
+          "end": 224.65,
+          "word": " wallet,",
+          "probability": 0.9983762502670288
+        },
+        {
+          "start": 224.95,
+          "end": 225.11,
+          "word": " and",
+          "probability": 0.9852514266967773
+        },
+        {
+          "start": 225.11,
+          "end": 225.27,
+          "word": " acts",
+          "probability": 0.9922958612442017
+        },
+        {
+          "start": 225.27,
+          "end": 225.59,
+          "word": " before",
+          "probability": 0.9970846772193909
+        },
+        {
+          "start": 225.59,
+          "end": 225.81,
+          "word": " it",
+          "probability": 0.9971152544021606
+        },
+        {
+          "start": 225.81,
+          "end": 225.97,
+          "word": " hurts.",
+          "probability": 0.9848682880401611
+        },
+        {
+          "start": 226.69,
+          "end": 226.79,
+          "word": " Try",
+          "probability": 0.9894030094146729
+        },
+        {
+          "start": 226.79,
+          "end": 226.97,
+          "word": " it",
+          "probability": 0.9816607236862183
+        },
+        {
+          "start": 226.97,
+          "end": 227.01,
+          "word": " at",
+          "probability": 0.9917969703674316
+        },
+        {
+          "start": 227.01,
+          "end": 227.29,
+          "word": " Steady",
+          "probability": 0.7843614518642426
+        },
+        {
+          "start": 227.29,
+          "end": 227.77,
+          "word": ".Dollar",
+          "probability": 0.3157842606306076
+        },
+        {
+          "start": 227.77,
+          "end": 228.27,
+          "word": ".site,",
+          "probability": 0.700739786028862
+        },
+        {
+          "start": 228.59,
+          "end": 228.91,
+          "word": " and",
+          "probability": 0.9879557490348816
+        },
+        {
+          "start": 228.91,
+          "end": 229.17,
+          "word": " follow",
+          "probability": 0.9876663684844971
+        },
+        {
+          "start": 229.17,
+          "end": 229.47,
+          "word": " along",
+          "probability": 0.998286783695221
+        },
+        {
+          "start": 229.47,
+          "end": 229.63,
+          "word": " at",
+          "probability": 0.9876742959022522
+        },
+        {
+          "start": 229.63,
+          "end": 230.01,
+          "word": " $7",
+          "probability": 0.36652439646422863
+        },
+        {
+          "start": 230.01,
+          "end": 230.45,
+          "word": ".82.",
+          "probability": 0.8154428005218506
+        }
+      ]
+    }
+  ],
+  "model": "faster-whisper base.en int8"
+}

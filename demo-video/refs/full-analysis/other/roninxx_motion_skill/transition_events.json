@@ -1,0 +1,77 @@
+[
+  {
+    "event": 1,
+    "peak_s": 4.016667,
+    "scene_score": 0.967678,
+    "times_s": [
+      3.416667,
+      3.616667,
+      3.816667,
+      4.016667,
+      4.216667,
+      4.416667,
+      4.616667
+    ],
+    "dir": "/tmp/refs-other-analysis/roninxx_motion_skill/dense_transitions/event_001_0004.017s"
+  },
+  {
+    "event": 2,
+    "peak_s": 21.45,
+    "scene_score": 0.066146,
+    "times_s": [
+      20.849999999999998,
+      21.05,
+      21.25,
+      21.45,
+      21.65,
+      21.849999999999998,
+      22.05
+    ],
+    "dir": "/tmp/refs-other-analysis/roninxx_motion_skill/dense_transitions/event_002_0021.450s"
+  },
+  {
+    "event": 3,
+    "peak_s": 33.65,
+    "scene_score": 0.998896,
+    "times_s": [
+      33.05,
+      33.25,
+      33.449999999999996,
+      33.65,
+      33.85,
+      34.05,
+      34.25
+    ],
+    "dir": "/tmp/refs-other-analysis/roninxx_motion_skill/dense_transitions/event_003_0033.650s"
+  },
+  {
+    "event": 4,
+    "peak_s": 46.4,
+    "scene_score": 0.136426,
+    "times_s": [
+      45.8,
+      46.0,
+      46.199999999999996,
+      46.4,
+      46.6,
+      46.8,
+      47.0
+    ],
+    "dir": "/tmp/refs-other-analysis/roninxx_motion_skill/dense_transitions/event_004_0046.400s"
+  },
+  {
+    "event": 5,
+    "peak_s": 52.366667,
+    "scene_score": 0.963222,
+    "times_s": [
+      51.766667,
+      51.966667,
+      52.166667,
+      52.366667,
+      52.566667,
+      52.766667,
+      52.966667
+    ],
+    "dir": "/tmp/refs-other-analysis/roninxx_motion_skill/dense_transitions/event_005_0052.367s"
+  }
+]

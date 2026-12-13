@@ -1,0 +1,2804 @@
+{
+  "language": "en",
+  "language_probability": 1,
+  "duration": 175.937625,
+  "duration_after_vad": 174.353625,
+  "text": "My mom asked the POS agent for 20,000 Naira. He typed 25,000 on a screen she could not see. So I built Cecil. No card, no pin, no screen. She just calls and says the amount. Nigerian banks lost 52 billion Naira to fraud in 2024 and POS was a quarter of it. Agent Cash works the same in Kenya, Ghana and India. We proved it in Nigeria. Here is how it works. First, I set up mom's account. Her name and a pin she will type on her keypad. Cecil creates her own account on Solana that only I control with money in it and want POS agent I trust. The POS agent registers once. He picks his bank and types his account number. Cecil reads back the real name on that account and gives him his Cecil code. The call is an 11-labs voice agent. It listens, speaks and uses our tools to find the agent quote and pay. It never decides. Listen. Hello, I want 20,000 Naira Cash. The agent code is M-U-S-A. Good mama, thank you. Let me check that agent for you. Good news mama. This agent is Musa Ibrahim at Test Bank. You also want to approve this agent. Now let me price your 20,000 Naira. Perfect mama. Here is. Yes, that is correct. I have typed my pin. Thank you mama. Let me process that now. Excellent mama. Payment. Hello, I want 20,000 Naira Cash. The agent code is M-U-S-A. Mama, we already did this transaction just now. We paid 20,000 Naira to Musa Ibrahim and you should have counted that cash all. That was a real 11-labs call. Its record shows all three tools code and success. If mom asks for an agent I have never approved Cecil refuses to pay and sends him to my phone. One tap approves him on Solana. Now she can use him. And we hand you our own server key to attack her account. Send to an attacker or empty the vault. Solana refuses everyone with the transaction to prove it. Under the hood. Moms U-S-D-C sits in a squad account her son owns. The only spender is our Solana program. It checks the agent is approved, the limit, and that this call never paid. Then the agent's Naira goes out through P-A-J. This is that payment on Solana Mainnet. Cecil. She says the amount the agent gets exactly that. Try it now, no wallet needed.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.11,
+      "end": 29.25,
+      "text": " My mom asked the POS agent for 20,000 Naira. He typed 25,000 on a screen she could not see. So I built Cecil. No card, no pin, no screen. She just calls and says the amount. Nigerian banks lost 52 billion Naira to fraud in 2024 and POS was a quarter of it. Agent Cash works the same in Kenya, Ghana and India. We proved it in Nigeria.",
+      "avg_logprob": -0.16975853741168975,
+      "no_speech_prob": 0.018880734220147133,
+      "words": [
+        {
+          "start": 0.11,
+          "end": 0.63,
+          "word": " My",
+          "probability": 0.8886095285415649
+        },
+        {
+          "start": 0.63,
+          "end": 0.81,
+          "word": " mom",
+          "probability": 0.9027437567710876
+        },
+        {
+          "start": 0.81,
+          "end": 1.11,
+          "word": " asked",
+          "probability": 0.9806851148605347
+        },
+        {
+          "start": 1.11,
+          "end": 1.29,
+          "word": " the",
+          "probability": 0.5862148404121399
+        },
+        {
+          "start": 1.29,
+          "end": 1.55,
+          "word": " POS",
+          "probability": 0.8408499956130981
+        },
+        {
+          "start": 1.55,
+          "end": 1.89,
+          "word": " agent",
+          "probability": 0.9449917674064636
+        },
+        {
+          "start": 1.89,
+          "end": 2.21,
+          "word": " for",
+          "probability": 0.996260404586792
+        },
+        {
+          "start": 2.21,
+          "end": 2.51,
+          "word": " 20",
+          "probability": 0.6891346573829651
+        },
+        {
+          "start": 2.51,
+          "end": 3.01,
+          "word": ",000",
+          "probability": 0.9695926010608673
+        },
+        {
+          "start": 3.01,
+          "end": 3.39,
+          "word": " Naira.",
+          "probability": 0.5244534512360891
+        },
+        {
+          "start": 4.19,
+          "end": 4.49,
+          "word": " He",
+          "probability": 0.9828221201896667
+        },
+        {
+          "start": 4.49,
+          "end": 4.65,
+          "word": " typed",
+          "probability": 0.9701179265975952
+        },
+        {
+          "start": 4.65,
+          "end": 5.23,
+          "word": " 25",
+          "probability": 0.9087598919868469
+        },
+        {
+          "start": 5.23,
+          "end": 5.83,
+          "word": ",000",
+          "probability": 0.9856771528720856
+        },
+        {
+          "start": 5.83,
+          "end": 6.29,
+          "word": " on",
+          "probability": 0.7664579749107361
+        },
+        {
+          "start": 6.29,
+          "end": 6.41,
+          "word": " a",
+          "probability": 0.9777058959007263
+        },
+        {
+          "start": 6.41,
+          "end": 6.65,
+          "word": " screen",
+          "probability": 0.9969381093978882
+        },
+        {
+          "start": 6.65,
+          "end": 6.85,
+          "word": " she",
+          "probability": 0.9812823534011841
+        },
+        {
+          "start": 6.85,
+          "end": 7.03,
+          "word": " could",
+          "probability": 0.9898768067359924
+        },
+        {
+          "start": 7.03,
+          "end": 7.23,
+          "word": " not",
+          "probability": 0.9978463649749756
+        },
+        {
+          "start": 7.23,
+          "end": 7.51,
+          "word": " see.",
+          "probability": 0.9991536140441895
+        },
+        {
+          "start": 9.03,
+          "end": 9.43,
+          "word": " So",
+          "probability": 0.960762083530426
+        },
+        {
+          "start": 9.43,
+          "end": 9.59,
+          "word": " I",
+          "probability": 0.8614711165428162
+        },
+        {
+          "start": 9.59,
+          "end": 9.79,
+          "word": " built",
+          "probability": 0.9556675553321838
+        },
+        {
+          "start": 9.79,
+          "end": 10.01,
+          "word": " Cecil.",
+          "probability": 0.6741435527801514
+        },
+        {
+          "start": 11.11,
+          "end": 11.37,
+          "word": " No",
+          "probability": 0.8084805011749268
+        },
+        {
+          "start": 11.37,
+          "end": 11.61,
+          "word": " card,",
+          "probability": 0.9133445024490356
+        },
+        {
+          "start": 12.13,
+          "end": 12.23,
+          "word": " no",
+          "probability": 0.9678738117218018
+        },
+        {
+          "start": 12.23,
+          "end": 12.47,
+          "word": " pin,",
+          "probability": 0.7402074933052063
+        },
+        {
+          "start": 12.95,
+          "end": 12.97,
+          "word": " no",
+          "probability": 0.996033251285553
+        },
+        {
+          "start": 12.97,
+          "end": 13.19,
+          "word": " screen.",
+          "probability": 0.9945785999298096
+        },
+        {
+          "start": 14.27,
+          "end": 14.45,
+          "word": " She",
+          "probability": 0.9884234070777893
+        },
+        {
+          "start": 14.45,
+          "end": 14.67,
+          "word": " just",
+          "probability": 0.9952473044395447
+        },
+        {
+          "start": 14.67,
+          "end": 14.93,
+          "word": " calls",
+          "probability": 0.9857357144355774
+        },
+        {
+          "start": 14.93,
+          "end": 15.49,
+          "word": " and",
+          "probability": 0.8892723917961121
+        },
+        {
+          "start": 15.49,
+          "end": 15.69,
+          "word": " says",
+          "probability": 0.964126467704773
+        },
+        {
+          "start": 15.69,
+          "end": 15.89,
+          "word": " the",
+          "probability": 0.8183259963989258
+        },
+        {
+          "start": 15.89,
+          "end": 16.07,
+          "word": " amount.",
+          "probability": 0.9934960603713989
+        },
+        {
+          "start": 17.85,
+          "end": 18.37,
+          "word": " Nigerian",
+          "probability": 0.9562247395515442
+        },
+        {
+          "start": 18.37,
+          "end": 18.67,
+          "word": " banks",
+          "probability": 0.34415102005004883
+        },
+        {
+          "start": 18.67,
+          "end": 18.97,
+          "word": " lost",
+          "probability": 0.990410566329956
+        },
+        {
+          "start": 18.97,
+          "end": 19.47,
+          "word": " 52",
+          "probability": 0.9199597835540771
+        },
+        {
+          "start": 19.47,
+          "end": 19.81,
+          "word": " billion",
+          "probability": 0.9405523538589478
+        },
+        {
+          "start": 19.81,
+          "end": 20.19,
+          "word": " Naira",
+          "probability": 0.9912190834681193
+        },
+        {
+          "start": 20.19,
+          "end": 20.33,
+          "word": " to",
+          "probability": 0.9944925308227539
+        },
+        {
+          "start": 20.33,
+          "end": 20.51,
+          "word": " fraud",
+          "probability": 0.9838150143623352
+        },
+        {
+          "start": 20.51,
+          "end": 20.77,
+          "word": " in",
+          "probability": 0.9959982633590698
+        },
+        {
+          "start": 20.77,
+          "end": 21.49,
+          "word": " 2024",
+          "probability": 0.9939936995506287
+        },
+        {
+          "start": 21.49,
+          "end": 22.11,
+          "word": " and",
+          "probability": 0.5093549489974976
+        },
+        {
+          "start": 22.11,
+          "end": 22.39,
+          "word": " POS",
+          "probability": 0.9937638640403748
+        },
+        {
+          "start": 22.39,
+          "end": 22.67,
+          "word": " was",
+          "probability": 0.9975460171699524
+        },
+        {
+          "start": 22.67,
+          "end": 22.79,
+          "word": " a",
+          "probability": 0.9719175696372986
+        },
+        {
+          "start": 22.79,
+          "end": 22.97,
+          "word": " quarter",
+          "probability": 0.6629910469055176
+        },
+        {
+          "start": 22.97,
+          "end": 23.23,
+          "word": " of",
+          "probability": 0.9725881814956665
+        },
+        {
+          "start": 23.23,
+          "end": 23.39,
+          "word": " it.",
+          "probability": 0.9978838562965393
+        },
+        {
+          "start": 24.37,
+          "end": 24.61,
+          "word": " Agent",
+          "probability": 0.9013345241546631
+        },
+        {
+          "start": 24.61,
+          "end": 24.85,
+          "word": " Cash",
+          "probability": 0.7096990346908569
+        },
+        {
+          "start": 24.85,
+          "end": 25.13,
+          "word": " works",
+          "probability": 0.6357156038284302
+        },
+        {
+          "start": 25.13,
+          "end": 25.35,
+          "word": " the",
+          "probability": 0.9972892999649048
+        },
+        {
+          "start": 25.35,
+          "end": 25.59,
+          "word": " same",
+          "probability": 0.9996175765991211
+        },
+        {
+          "start": 25.59,
+          "end": 25.71,
+          "word": " in",
+          "probability": 0.9966956377029419
+        },
+        {
+          "start": 25.71,
+          "end": 25.95,
+          "word": " Kenya,",
+          "probability": 0.9989333748817444
+        },
+        {
+          "start": 26.43,
+          "end": 26.53,
+          "word": " Ghana",
+          "probability": 0.9920382499694824
+        },
+        {
+          "start": 26.53,
+          "end": 26.95,
+          "word": " and",
+          "probability": 0.7936257719993591
+        },
+        {
+          "start": 26.95,
+          "end": 27.23,
+          "word": " India.",
+          "probability": 0.9990967512130737
+        },
+        {
+          "start": 28.27,
+          "end": 28.41,
+          "word": " We",
+          "probability": 0.9948786497116089
+        },
+        {
+          "start": 28.41,
+          "end": 28.61,
+          "word": " proved",
+          "probability": 0.9897195100784302
+        },
+        {
+          "start": 28.61,
+          "end": 28.85,
+          "word": " it",
+          "probability": 0.997063934803009
+        },
+        {
+          "start": 28.85,
+          "end": 29.05,
+          "word": " in",
+          "probability": 0.9982576966285706
+        },
+        {
+          "start": 29.05,
+          "end": 29.25,
+          "word": " Nigeria.",
+          "probability": 0.9908615350723267
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 30.91,
+      "end": 46.35,
+      "text": " Here is how it works. First, I set up mom's account. Her name and a pin she will type on her keypad. Cecil creates her own account on Solana that only I control with money in it and want POS agent I trust.",
+      "avg_logprob": -0.15176833211705926,
+      "no_speech_prob": 0.01157992985099554,
+      "words": [
+        {
+          "start": 30.91,
+          "end": 31.43,
+          "word": " Here",
+          "probability": 0.7329197525978088
+        },
+        {
+          "start": 31.43,
+          "end": 31.57,
+          "word": " is",
+          "probability": 0.9542333483695984
+        },
+        {
+          "start": 31.57,
+          "end": 31.73,
+          "word": " how",
+          "probability": 0.9982838034629822
+        },
+        {
+          "start": 31.73,
+          "end": 31.89,
+          "word": " it",
+          "probability": 0.9965230226516724
+        },
+        {
+          "start": 31.89,
+          "end": 32.13,
+          "word": " works.",
+          "probability": 0.9954915642738342
+        },
+        {
+          "start": 33.27,
+          "end": 33.69,
+          "word": " First,",
+          "probability": 0.9581723213195801
+        },
+        {
+          "start": 34.07,
+          "end": 34.25,
+          "word": " I",
+          "probability": 0.9840555191040039
+        },
+        {
+          "start": 34.25,
+          "end": 34.45,
+          "word": " set",
+          "probability": 0.8962283730506897
+        },
+        {
+          "start": 34.45,
+          "end": 34.63,
+          "word": " up",
+          "probability": 0.9928547739982605
+        },
+        {
+          "start": 34.63,
+          "end": 34.97,
+          "word": " mom's",
+          "probability": 0.7297870069742203
+        },
+        {
+          "start": 34.97,
+          "end": 35.23,
+          "word": " account.",
+          "probability": 0.9968518614768982
+        },
+        {
+          "start": 36.51,
+          "end": 36.67,
+          "word": " Her",
+          "probability": 0.9825484752655029
+        },
+        {
+          "start": 36.67,
+          "end": 36.87,
+          "word": " name",
+          "probability": 0.9974702596664429
+        },
+        {
+          "start": 36.87,
+          "end": 37.33,
+          "word": " and",
+          "probability": 0.300548255443573
+        },
+        {
+          "start": 37.33,
+          "end": 37.43,
+          "word": " a",
+          "probability": 0.5425487756729126
+        },
+        {
+          "start": 37.43,
+          "end": 37.61,
+          "word": " pin",
+          "probability": 0.04728736728429794
+        },
+        {
+          "start": 37.61,
+          "end": 37.79,
+          "word": " she",
+          "probability": 0.9067617654800415
+        },
+        {
+          "start": 37.79,
+          "end": 37.97,
+          "word": " will",
+          "probability": 0.9321237802505493
+        },
+        {
+          "start": 37.97,
+          "end": 38.19,
+          "word": " type",
+          "probability": 0.998346209526062
+        },
+        {
+          "start": 38.19,
+          "end": 38.41,
+          "word": " on",
+          "probability": 0.9840549826622009
+        },
+        {
+          "start": 38.41,
+          "end": 38.53,
+          "word": " her",
+          "probability": 0.5281037092208862
+        },
+        {
+          "start": 38.53,
+          "end": 38.97,
+          "word": " keypad.",
+          "probability": 0.9496211111545563
+        },
+        {
+          "start": 40.05,
+          "end": 40.27,
+          "word": " Cecil",
+          "probability": 0.3455880582332611
+        },
+        {
+          "start": 40.27,
+          "end": 40.67,
+          "word": " creates",
+          "probability": 0.9812357425689697
+        },
+        {
+          "start": 40.67,
+          "end": 40.93,
+          "word": " her",
+          "probability": 0.9679257869720459
+        },
+        {
+          "start": 40.93,
+          "end": 41.11,
+          "word": " own",
+          "probability": 0.9962671399116516
+        },
+        {
+          "start": 41.11,
+          "end": 41.43,
+          "word": " account",
+          "probability": 0.9976977705955505
+        },
+        {
+          "start": 41.43,
+          "end": 41.69,
+          "word": " on",
+          "probability": 0.9920549392700195
+        },
+        {
+          "start": 41.69,
+          "end": 41.99,
+          "word": " Solana",
+          "probability": 0.6616720855236053
+        },
+        {
+          "start": 41.99,
+          "end": 42.55,
+          "word": " that",
+          "probability": 0.7537716031074524
+        },
+        {
+          "start": 42.55,
+          "end": 42.83,
+          "word": " only",
+          "probability": 0.9909630417823792
+        },
+        {
+          "start": 42.83,
+          "end": 43.03,
+          "word": " I",
+          "probability": 0.8782466650009155
+        },
+        {
+          "start": 43.03,
+          "end": 43.29,
+          "word": " control",
+          "probability": 0.985615611076355
+        },
+        {
+          "start": 43.29,
+          "end": 43.89,
+          "word": " with",
+          "probability": 0.8611176013946533
+        },
+        {
+          "start": 43.89,
+          "end": 44.11,
+          "word": " money",
+          "probability": 0.9056907296180725
+        },
+        {
+          "start": 44.11,
+          "end": 44.37,
+          "word": " in",
+          "probability": 0.9724828600883484
+        },
+        {
+          "start": 44.37,
+          "end": 44.59,
+          "word": " it",
+          "probability": 0.9973384737968445
+        },
+        {
+          "start": 44.59,
+          "end": 44.99,
+          "word": " and",
+          "probability": 0.9142929911613464
+        },
+        {
+          "start": 44.99,
+          "end": 45.17,
+          "word": " want",
+          "probability": 0.5501059293746948
+        },
+        {
+          "start": 45.17,
+          "end": 45.41,
+          "word": " POS",
+          "probability": 0.6166821122169495
+        },
+        {
+          "start": 45.41,
+          "end": 45.79,
+          "word": " agent",
+          "probability": 0.6723620295524597
+        },
+        {
+          "start": 45.79,
+          "end": 46.09,
+          "word": " I",
+          "probability": 0.9590733647346497
+        },
+        {
+          "start": 46.09,
+          "end": 46.35,
+          "word": " trust.",
+          "probability": 0.9916797280311584
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 48.25,
+      "end": 58.71,
+      "text": " The POS agent registers once. He picks his bank and types his account number. Cecil reads back the real name on that account and gives him his Cecil code.",
+      "avg_logprob": -0.15176833211705926,
+      "no_speech_prob": 0.01157992985099554,
+      "words": [
+        {
+          "start": 48.25,
+          "end": 48.47,
+          "word": " The",
+          "probability": 0.9689248204231262
+        },
+        {
+          "start": 48.47,
+          "end": 48.79,
+          "word": " POS",
+          "probability": 0.9944255352020264
+        },
+        {
+          "start": 48.79,
+          "end": 49.29,
+          "word": " agent",
+          "probability": 0.9852091670036316
+        },
+        {
+          "start": 49.29,
+          "end": 49.59,
+          "word": " registers",
+          "probability": 0.9848989844322205
+        },
+        {
+          "start": 49.59,
+          "end": 50.11,
+          "word": " once.",
+          "probability": 0.9967435002326965
+        },
+        {
+          "start": 51.45,
+          "end": 51.57,
+          "word": " He",
+          "probability": 0.9925566911697388
+        },
+        {
+          "start": 51.57,
+          "end": 51.75,
+          "word": " picks",
+          "probability": 0.9912241697311401
+        },
+        {
+          "start": 51.75,
+          "end": 51.99,
+          "word": " his",
+          "probability": 0.9878891110420227
+        },
+        {
+          "start": 51.99,
+          "end": 52.21,
+          "word": " bank",
+          "probability": 0.9809065461158752
+        },
+        {
+          "start": 52.21,
+          "end": 52.45,
+          "word": " and",
+          "probability": 0.9964112639427185
+        },
+        {
+          "start": 52.45,
+          "end": 52.67,
+          "word": " types",
+          "probability": 0.9282269477844238
+        },
+        {
+          "start": 52.67,
+          "end": 52.91,
+          "word": " his",
+          "probability": 0.9968177080154419
+        },
+        {
+          "start": 52.91,
+          "end": 53.17,
+          "word": " account",
+          "probability": 0.997052788734436
+        },
+        {
+          "start": 53.17,
+          "end": 53.61,
+          "word": " number.",
+          "probability": 0.9924224019050598
+        },
+        {
+          "start": 54.45,
+          "end": 54.91,
+          "word": " Cecil",
+          "probability": 0.9941391944885254
+        },
+        {
+          "start": 54.91,
+          "end": 55.27,
+          "word": " reads",
+          "probability": 0.9932531714439392
+        },
+        {
+          "start": 55.27,
+          "end": 55.53,
+          "word": " back",
+          "probability": 0.9950828552246094
+        },
+        {
+          "start": 55.53,
+          "end": 55.73,
+          "word": " the",
+          "probability": 0.9982220530509949
+        },
+        {
+          "start": 55.73,
+          "end": 55.91,
+          "word": " real",
+          "probability": 0.99601811170578
+        },
+        {
+          "start": 55.91,
+          "end": 56.19,
+          "word": " name",
+          "probability": 0.9992539286613464
+        },
+        {
+          "start": 56.19,
+          "end": 56.35,
+          "word": " on",
+          "probability": 0.9957626461982727
+        },
+        {
+          "start": 56.35,
+          "end": 56.53,
+          "word": " that",
+          "probability": 0.9962695837020874
+        },
+        {
+          "start": 56.53,
+          "end": 56.89,
+          "word": " account",
+          "probability": 0.9986095428466797
+        },
+        {
+          "start": 56.89,
+          "end": 57.53,
+          "word": " and",
+          "probability": 0.9042237997055054
+        },
+        {
+          "start": 57.53,
+          "end": 57.75,
+          "word": " gives",
+          "probability": 0.9959474205970764
+        },
+        {
+          "start": 57.75,
+          "end": 58.05,
+          "word": " him",
+          "probability": 0.9935775399208069
+        },
+        {
+          "start": 58.05,
+          "end": 58.15,
+          "word": " his",
+          "probability": 0.989832878112793
+        },
+        {
+          "start": 58.15,
+          "end": 58.43,
+          "word": " Cecil",
+          "probability": 0.8619728684425354
+        },
+        {
+          "start": 58.43,
+          "end": 58.71,
+          "word": " code.",
+          "probability": 0.9041092991828918
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 60.15,
+      "end": 71.11,
+      "text": " The call is an 11-labs voice agent. It listens, speaks and uses our tools to find the agent quote and pay. It never decides. Listen.",
+      "avg_logprob": -0.2696894586664959,
+      "no_speech_prob": 0.0062612807378172874,
+      "words": [
+        {
+          "start": 60.15,
+          "end": 60.67,
+          "word": " The",
+          "probability": 0.22397522628307343
+        },
+        {
+          "start": 60.67,
+          "end": 60.89,
+          "word": " call",
+          "probability": 0.861829400062561
+        },
+        {
+          "start": 60.89,
+          "end": 61.07,
+          "word": " is",
+          "probability": 0.9916191101074219
+        },
+        {
+          "start": 61.07,
+          "end": 61.15,
+          "word": " an",
+          "probability": 0.964279294013977
+        },
+        {
+          "start": 61.15,
+          "end": 61.39,
+          "word": " 11",
+          "probability": 0.9668096303939819
+        },
+        {
+          "start": 61.39,
+          "end": 61.67,
+          "word": "-labs",
+          "probability": 0.590377022822698
+        },
+        {
+          "start": 61.67,
+          "end": 61.95,
+          "word": " voice",
+          "probability": 0.8644266724586487
+        },
+        {
+          "start": 61.95,
+          "end": 62.21,
+          "word": " agent.",
+          "probability": 0.9871158003807068
+        },
+        {
+          "start": 63.45,
+          "end": 63.59,
+          "word": " It",
+          "probability": 0.8947696089744568
+        },
+        {
+          "start": 63.59,
+          "end": 63.79,
+          "word": " listens,",
+          "probability": 0.992786705493927
+        },
+        {
+          "start": 64.29,
+          "end": 64.59,
+          "word": " speaks",
+          "probability": 0.9696322083473206
+        },
+        {
+          "start": 64.59,
+          "end": 65.19,
+          "word": " and",
+          "probability": 0.22681038081645966
+        },
+        {
+          "start": 65.19,
+          "end": 65.39,
+          "word": " uses",
+          "probability": 0.9939457774162292
+        },
+        {
+          "start": 65.39,
+          "end": 65.65,
+          "word": " our",
+          "probability": 0.985519528388977
+        },
+        {
+          "start": 65.65,
+          "end": 65.85,
+          "word": " tools",
+          "probability": 0.9882821440696716
+        },
+        {
+          "start": 65.85,
+          "end": 66.13,
+          "word": " to",
+          "probability": 0.9968491196632385
+        },
+        {
+          "start": 66.13,
+          "end": 66.37,
+          "word": " find",
+          "probability": 0.9951999187469482
+        },
+        {
+          "start": 66.37,
+          "end": 66.53,
+          "word": " the",
+          "probability": 0.9875463843345642
+        },
+        {
+          "start": 66.53,
+          "end": 66.85,
+          "word": " agent",
+          "probability": 0.9866927266120911
+        },
+        {
+          "start": 66.85,
+          "end": 67.37,
+          "word": " quote",
+          "probability": 0.22952857613563538
+        },
+        {
+          "start": 67.37,
+          "end": 67.77,
+          "word": " and",
+          "probability": 0.7967847585678101
+        },
+        {
+          "start": 67.77,
+          "end": 67.99,
+          "word": " pay.",
+          "probability": 0.5198652744293213
+        },
+        {
+          "start": 68.89,
+          "end": 69.11,
+          "word": " It",
+          "probability": 0.970551073551178
+        },
+        {
+          "start": 69.11,
+          "end": 69.31,
+          "word": " never",
+          "probability": 0.9980738162994385
+        },
+        {
+          "start": 69.31,
+          "end": 69.79,
+          "word": " decides.",
+          "probability": 0.97939532995224
+        },
+        {
+          "start": 70.87,
+          "end": 71.11,
+          "word": " Listen.",
+          "probability": 0.9794394373893738
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 72.63,
+      "end": 77.67,
+      "text": " Hello, I want 20,000 Naira Cash. The agent code is M-U-S-A.",
+      "avg_logprob": -0.2696894586664959,
+      "no_speech_prob": 0.0062612807378172874,
+      "words": [
+        {
+          "start": 72.63,
+          "end": 73.15,
+          "word": " Hello,",
+          "probability": 0.3095840513706207
+        },
+        {
+          "start": 73.63,
+          "end": 73.79,
+          "word": " I",
+          "probability": 0.9921689629554749
+        },
+        {
+          "start": 73.79,
+          "end": 73.95,
+          "word": " want",
+          "probability": 0.9948830604553223
+        },
+        {
+          "start": 73.95,
+          "end": 74.17,
+          "word": " 20",
+          "probability": 0.8011120557785034
+        },
+        {
+          "start": 74.17,
+          "end": 74.57,
+          "word": ",000",
+          "probability": 0.9651964902877808
+        },
+        {
+          "start": 74.57,
+          "end": 74.89,
+          "word": " Naira",
+          "probability": 0.5516475737094879
+        },
+        {
+          "start": 74.89,
+          "end": 75.01,
+          "word": " Cash.",
+          "probability": 0.14798593521118164
+        },
+        {
+          "start": 75.69,
+          "end": 75.73,
+          "word": " The",
+          "probability": 0.9878485202789307
+        },
+        {
+          "start": 75.73,
+          "end": 75.95,
+          "word": " agent",
+          "probability": 0.8680718541145325
+        },
+        {
+          "start": 75.95,
+          "end": 76.33,
+          "word": " code",
+          "probability": 0.9931880235671997
+        },
+        {
+          "start": 76.33,
+          "end": 76.61,
+          "word": " is",
+          "probability": 0.9908834099769592
+        },
+        {
+          "start": 76.61,
+          "end": 76.85,
+          "word": " M",
+          "probability": 0.49505746364593506
+        },
+        {
+          "start": 76.85,
+          "end": 77.09,
+          "word": "-U",
+          "probability": 0.8620936274528503
+        },
+        {
+          "start": 77.09,
+          "end": 77.39,
+          "word": "-S",
+          "probability": 0.9979400932788849
+        },
+        {
+          "start": 77.39,
+          "end": 77.67,
+          "word": "-A.",
+          "probability": 0.9971312582492828
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 78.57,
+      "end": 87.19,
+      "text": " Good mama, thank you. Let me check that agent for you. Good news mama. This agent is Musa Ibrahim at Test Bank. You also want to approve this agent.",
+      "avg_logprob": -0.2696894586664959,
+      "no_speech_prob": 0.0062612807378172874,
+      "words": [
+        {
+          "start": 78.57,
+          "end": 79.09,
+          "word": " Good",
+          "probability": 0.900329053401947
+        },
+        {
+          "start": 79.09,
+          "end": 79.31,
+          "word": " mama,",
+          "probability": 0.7050828039646149
+        },
+        {
+          "start": 79.59,
+          "end": 79.67,
+          "word": " thank",
+          "probability": 0.9808685779571533
+        },
+        {
+          "start": 79.67,
+          "end": 80.01,
+          "word": " you.",
+          "probability": 0.9965369701385498
+        },
+        {
+          "start": 80.41,
+          "end": 80.53,
+          "word": " Let",
+          "probability": 0.9853256344795227
+        },
+        {
+          "start": 80.53,
+          "end": 80.63,
+          "word": " me",
+          "probability": 0.9974731802940369
+        },
+        {
+          "start": 80.63,
+          "end": 80.81,
+          "word": " check",
+          "probability": 0.9949190020561218
+        },
+        {
+          "start": 80.81,
+          "end": 80.97,
+          "word": " that",
+          "probability": 0.9934985637664795
+        },
+        {
+          "start": 80.97,
+          "end": 81.25,
+          "word": " agent",
+          "probability": 0.9952483773231506
+        },
+        {
+          "start": 81.25,
+          "end": 81.55,
+          "word": " for",
+          "probability": 0.998239278793335
+        },
+        {
+          "start": 81.55,
+          "end": 81.79,
+          "word": " you.",
+          "probability": 0.9990099668502808
+        },
+        {
+          "start": 82.25,
+          "end": 82.25,
+          "word": " Good",
+          "probability": 0.9915243983268738
+        },
+        {
+          "start": 82.25,
+          "end": 82.43,
+          "word": " news",
+          "probability": 0.977830708026886
+        },
+        {
+          "start": 82.43,
+          "end": 82.81,
+          "word": " mama.",
+          "probability": 0.7908223271369934
+        },
+        {
+          "start": 83.31,
+          "end": 83.37,
+          "word": " This",
+          "probability": 0.9855663776397705
+        },
+        {
+          "start": 83.37,
+          "end": 83.79,
+          "word": " agent",
+          "probability": 0.9989221096038818
+        },
+        {
+          "start": 83.79,
+          "end": 84.05,
+          "word": " is",
+          "probability": 0.9939247965812683
+        },
+        {
+          "start": 84.05,
+          "end": 84.41,
+          "word": " Musa",
+          "probability": 0.788176566362381
+        },
+        {
+          "start": 84.41,
+          "end": 84.57,
+          "word": " Ibrahim",
+          "probability": 0.7503449320793152
+        },
+        {
+          "start": 84.57,
+          "end": 84.93,
+          "word": " at",
+          "probability": 0.5551190972328186
+        },
+        {
+          "start": 84.93,
+          "end": 85.13,
+          "word": " Test",
+          "probability": 0.6855655908584595
+        },
+        {
+          "start": 85.13,
+          "end": 85.39,
+          "word": " Bank.",
+          "probability": 0.7907102108001709
+        },
+        {
+          "start": 85.93,
+          "end": 86.03,
+          "word": " You",
+          "probability": 0.947163462638855
+        },
+        {
+          "start": 86.03,
+          "end": 86.17,
+          "word": " also",
+          "probability": 0.7368305325508118
+        },
+        {
+          "start": 86.17,
+          "end": 86.17,
+          "word": " want",
+          "probability": 0.2016289234161377
+        },
+        {
+          "start": 86.17,
+          "end": 86.43,
+          "word": " to",
+          "probability": 0.9966009855270386
+        },
+        {
+          "start": 86.43,
+          "end": 86.63,
+          "word": " approve",
+          "probability": 0.9797757863998413
+        },
+        {
+          "start": 86.63,
+          "end": 86.83,
+          "word": " this",
+          "probability": 0.993831992149353
+        },
+        {
+          "start": 86.83,
+          "end": 87.19,
+          "word": " agent.",
+          "probability": 0.997912585735321
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 87.19,
+      "end": 93.73,
+      "text": " Now let me price your 20,000 Naira. Perfect mama. Here is. Yes, that is correct. I have typed my pin.",
+      "avg_logprob": -0.15381646578290822,
+      "no_speech_prob": 0.062418434768915176,
+      "words": [
+        {
+          "start": 87.19,
+          "end": 87.89,
+          "word": " Now",
+          "probability": 0.03368516266345978
+        },
+        {
+          "start": 87.89,
+          "end": 88.11,
+          "word": " let",
+          "probability": 0.7129420638084412
+        },
+        {
+          "start": 88.11,
+          "end": 88.23,
+          "word": " me",
+          "probability": 0.9960758090019226
+        },
+        {
+          "start": 88.23,
+          "end": 88.43,
+          "word": " price",
+          "probability": 0.7984288930892944
+        },
+        {
+          "start": 88.43,
+          "end": 88.67,
+          "word": " your",
+          "probability": 0.8455170392990112
+        },
+        {
+          "start": 88.67,
+          "end": 88.89,
+          "word": " 20",
+          "probability": 0.7398223280906677
+        },
+        {
+          "start": 88.89,
+          "end": 89.45,
+          "word": ",000",
+          "probability": 0.9326432943344116
+        },
+        {
+          "start": 89.45,
+          "end": 89.89,
+          "word": " Naira.",
+          "probability": 0.6281961301962534
+        },
+        {
+          "start": 90.21,
+          "end": 90.47,
+          "word": " Perfect",
+          "probability": 0.9341371059417725
+        },
+        {
+          "start": 90.47,
+          "end": 90.89,
+          "word": " mama.",
+          "probability": 0.7538082897663116
+        },
+        {
+          "start": 91.25,
+          "end": 91.47,
+          "word": " Here",
+          "probability": 0.7945706844329834
+        },
+        {
+          "start": 91.47,
+          "end": 91.59,
+          "word": " is.",
+          "probability": 0.7291783690452576
+        },
+        {
+          "start": 91.73,
+          "end": 92.09,
+          "word": " Yes,",
+          "probability": 0.8332821130752563
+        },
+        {
+          "start": 92.11,
+          "end": 92.35,
+          "word": " that",
+          "probability": 0.9793545007705688
+        },
+        {
+          "start": 92.35,
+          "end": 92.45,
+          "word": " is",
+          "probability": 0.988014280796051
+        },
+        {
+          "start": 92.45,
+          "end": 92.61,
+          "word": " correct.",
+          "probability": 0.996782660484314
+        },
+        {
+          "start": 92.91,
+          "end": 92.95,
+          "word": " I",
+          "probability": 0.9974973797798157
+        },
+        {
+          "start": 92.95,
+          "end": 93.05,
+          "word": " have",
+          "probability": 0.9858013987541199
+        },
+        {
+          "start": 93.05,
+          "end": 93.21,
+          "word": " typed",
+          "probability": 0.9929348826408386
+        },
+        {
+          "start": 93.21,
+          "end": 93.45,
+          "word": " my",
+          "probability": 0.9834352135658264
+        },
+        {
+          "start": 93.45,
+          "end": 93.73,
+          "word": " pin.",
+          "probability": 0.795276939868927
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 95.94,
+      "end": 101.5,
+      "text": " Thank you mama. Let me process that now. Excellent mama. Payment.",
+      "avg_logprob": -0.15381646578290822,
+      "no_speech_prob": 0.062418434768915176,
+      "words": [
+        {
+          "start": 95.94,
+          "end": 96.44,
+          "word": " Thank",
+          "probability": 0.9822427034378052
+        },
+        {
+          "start": 96.44,
+          "end": 96.66,
+          "word": " you",
+          "probability": 0.9839283227920532
+        },
+        {
+          "start": 96.66,
+          "end": 96.98,
+          "word": " mama.",
+          "probability": 0.707888200879097
+        },
+        {
+          "start": 97.28,
+          "end": 97.48,
+          "word": " Let",
+          "probability": 0.9908561706542969
+        },
+        {
+          "start": 97.48,
+          "end": 97.6,
+          "word": " me",
+          "probability": 0.9980541467666626
+        },
+        {
+          "start": 97.6,
+          "end": 97.86,
+          "word": " process",
+          "probability": 0.9749853014945984
+        },
+        {
+          "start": 97.86,
+          "end": 98.18,
+          "word": " that",
+          "probability": 0.991193950176239
+        },
+        {
+          "start": 98.18,
+          "end": 98.52,
+          "word": " now.",
+          "probability": 0.9704189300537109
+        },
+        {
+          "start": 99.86,
+          "end": 100.42,
+          "word": " Excellent",
+          "probability": 0.9890764951705933
+        },
+        {
+          "start": 100.42,
+          "end": 100.88,
+          "word": " mama.",
+          "probability": 0.9329613447189331
+        },
+        {
+          "start": 101.32,
+          "end": 101.5,
+          "word": " Payment.",
+          "probability": 0.5324205756187439
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 102.26,
+      "end": 107.42,
+      "text": " Hello, I want 20,000 Naira Cash. The agent code is M-U-S-A.",
+      "avg_logprob": -0.15381646578290822,
+      "no_speech_prob": 0.062418434768915176,
+      "words": [
+        {
+          "start": 102.26,
+          "end": 102.82,
+          "word": " Hello,",
+          "probability": 0.9179390668869019
+        },
+        {
+          "start": 103.24,
+          "end": 103.54,
+          "word": " I",
+          "probability": 0.9878694415092468
+        },
+        {
+          "start": 103.54,
+          "end": 103.68,
+          "word": " want",
+          "probability": 0.9950138926506042
+        },
+        {
+          "start": 103.68,
+          "end": 103.9,
+          "word": " 20",
+          "probability": 0.944180428981781
+        },
+        {
+          "start": 103.9,
+          "end": 104.3,
+          "word": ",000",
+          "probability": 0.9895959496498108
+        },
+        {
+          "start": 104.3,
+          "end": 104.62,
+          "word": " Naira",
+          "probability": 0.9561737378438314
+        },
+        {
+          "start": 104.62,
+          "end": 104.76,
+          "word": " Cash.",
+          "probability": 0.2911565899848938
+        },
+        {
+          "start": 105.42,
+          "end": 105.46,
+          "word": " The",
+          "probability": 0.9917882084846497
+        },
+        {
+          "start": 105.46,
+          "end": 105.68,
+          "word": " agent",
+          "probability": 0.795636773109436
+        },
+        {
+          "start": 105.68,
+          "end": 106.04,
+          "word": " code",
+          "probability": 0.9956187605857849
+        },
+        {
+          "start": 106.04,
+          "end": 106.34,
+          "word": " is",
+          "probability": 0.9905812740325928
+        },
+        {
+          "start": 106.34,
+          "end": 106.6,
+          "word": " M",
+          "probability": 0.4765712022781372
+        },
+        {
+          "start": 106.6,
+          "end": 106.82,
+          "word": "-U",
+          "probability": 0.8021560907363892
+        },
+        {
+          "start": 106.82,
+          "end": 107.12,
+          "word": "-S",
+          "probability": 0.9959315061569214
+        },
+        {
+          "start": 107.12,
+          "end": 107.42,
+          "word": "-A.",
+          "probability": 0.9962104260921478
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 108.28,
+      "end": 115.54,
+      "text": " Mama, we already did this transaction just now. We paid 20,000 Naira to Musa Ibrahim and you should have counted that cash all.",
+      "avg_logprob": -0.15381646578290822,
+      "no_speech_prob": 0.062418434768915176,
+      "words": [
+        {
+          "start": 108.28,
+          "end": 108.84,
+          "word": " Mama,",
+          "probability": 0.6066285967826843
+        },
+        {
+          "start": 108.98,
+          "end": 109.12,
+          "word": " we",
+          "probability": 0.9914302229881287
+        },
+        {
+          "start": 109.12,
+          "end": 109.34,
+          "word": " already",
+          "probability": 0.9985634684562683
+        },
+        {
+          "start": 109.34,
+          "end": 109.74,
+          "word": " did",
+          "probability": 0.9957386255264282
+        },
+        {
+          "start": 109.74,
+          "end": 109.96,
+          "word": " this",
+          "probability": 0.9836561679840088
+        },
+        {
+          "start": 109.96,
+          "end": 110.22,
+          "word": " transaction",
+          "probability": 0.993035614490509
+        },
+        {
+          "start": 110.22,
+          "end": 110.8,
+          "word": " just",
+          "probability": 0.966518223285675
+        },
+        {
+          "start": 110.8,
+          "end": 111.1,
+          "word": " now.",
+          "probability": 0.9978098273277283
+        },
+        {
+          "start": 111.44,
+          "end": 111.6,
+          "word": " We",
+          "probability": 0.995465099811554
+        },
+        {
+          "start": 111.6,
+          "end": 111.78,
+          "word": " paid",
+          "probability": 0.9167312383651733
+        },
+        {
+          "start": 111.78,
+          "end": 112.06,
+          "word": " 20",
+          "probability": 0.9668883085250854
+        },
+        {
+          "start": 112.06,
+          "end": 112.56,
+          "word": ",000",
+          "probability": 0.994450032711029
+        },
+        {
+          "start": 112.56,
+          "end": 112.92,
+          "word": " Naira",
+          "probability": 0.9905894796053568
+        },
+        {
+          "start": 112.92,
+          "end": 113.04,
+          "word": " to",
+          "probability": 0.9949579834938049
+        },
+        {
+          "start": 113.04,
+          "end": 113.34,
+          "word": " Musa",
+          "probability": 0.8296393156051636
+        },
+        {
+          "start": 113.34,
+          "end": 113.42,
+          "word": " Ibrahim",
+          "probability": 0.7619808912277222
+        },
+        {
+          "start": 113.42,
+          "end": 113.94,
+          "word": " and",
+          "probability": 0.5325543880462646
+        },
+        {
+          "start": 113.94,
+          "end": 114.08,
+          "word": " you",
+          "probability": 0.9953717589378357
+        },
+        {
+          "start": 114.08,
+          "end": 114.26,
+          "word": " should",
+          "probability": 0.9969913959503174
+        },
+        {
+          "start": 114.26,
+          "end": 114.36,
+          "word": " have",
+          "probability": 0.9490535259246826
+        },
+        {
+          "start": 114.36,
+          "end": 114.66,
+          "word": " counted",
+          "probability": 0.9970999956130981
+        },
+        {
+          "start": 114.66,
+          "end": 115.0,
+          "word": " that",
+          "probability": 0.9916480779647827
+        },
+        {
+          "start": 115.0,
+          "end": 115.32,
+          "word": " cash",
+          "probability": 0.8824889063835144
+        },
+        {
+          "start": 115.32,
+          "end": 115.54,
+          "word": " all.",
+          "probability": 0.5858160853385925
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 115.54,
+      "end": 121.12,
+      "text": " That was a real 11-labs call. Its record shows all three tools code and success.",
+      "avg_logprob": -0.13404244047471847,
+      "no_speech_prob": 0.001836236217059195,
+      "words": [
+        {
+          "start": 115.54,
+          "end": 116.18,
+          "word": " That",
+          "probability": 0.4435655176639557
+        },
+        {
+          "start": 116.18,
+          "end": 116.42,
+          "word": " was",
+          "probability": 0.9823740720748901
+        },
+        {
+          "start": 116.42,
+          "end": 116.54,
+          "word": " a",
+          "probability": 0.9761901497840881
+        },
+        {
+          "start": 116.54,
+          "end": 116.74,
+          "word": " real",
+          "probability": 0.556239128112793
+        },
+        {
+          "start": 116.74,
+          "end": 116.96,
+          "word": " 11",
+          "probability": 0.8030164837837219
+        },
+        {
+          "start": 116.96,
+          "end": 117.3,
+          "word": "-labs",
+          "probability": 0.38745734840631485
+        },
+        {
+          "start": 117.3,
+          "end": 117.56,
+          "word": " call.",
+          "probability": 0.6917923092842102
+        },
+        {
+          "start": 118.66,
+          "end": 118.78,
+          "word": " Its",
+          "probability": 0.5866454839706421
+        },
+        {
+          "start": 118.78,
+          "end": 118.96,
+          "word": " record",
+          "probability": 0.9717579483985901
+        },
+        {
+          "start": 118.96,
+          "end": 119.34,
+          "word": " shows",
+          "probability": 0.9908639788627625
+        },
+        {
+          "start": 119.34,
+          "end": 119.64,
+          "word": " all",
+          "probability": 0.9794033169746399
+        },
+        {
+          "start": 119.64,
+          "end": 119.9,
+          "word": " three",
+          "probability": 0.5792126059532166
+        },
+        {
+          "start": 119.9,
+          "end": 120.14,
+          "word": " tools",
+          "probability": 0.9534258842468262
+        },
+        {
+          "start": 120.14,
+          "end": 120.42,
+          "word": " code",
+          "probability": 0.10468500107526779
+        },
+        {
+          "start": 120.42,
+          "end": 120.92,
+          "word": " and",
+          "probability": 0.8120436072349548
+        },
+        {
+          "start": 120.92,
+          "end": 121.12,
+          "word": " success.",
+          "probability": 0.9867428541183472
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 123.18,
+      "end": 128.72,
+      "text": " If mom asks for an agent I have never approved Cecil refuses to pay and sends him to my phone.",
+      "avg_logprob": -0.13404244047471847,
+      "no_speech_prob": 0.001836236217059195,
+      "words": [
+        {
+          "start": 123.18,
+          "end": 123.46,
+          "word": " If",
+          "probability": 0.8443073630332947
+        },
+        {
+          "start": 123.46,
+          "end": 123.62,
+          "word": " mom",
+          "probability": 0.40769219398498535
+        },
+        {
+          "start": 123.62,
+          "end": 123.96,
+          "word": " asks",
+          "probability": 0.845572292804718
+        },
+        {
+          "start": 123.96,
+          "end": 124.18,
+          "word": " for",
+          "probability": 0.9940162897109985
+        },
+        {
+          "start": 124.18,
+          "end": 124.3,
+          "word": " an",
+          "probability": 0.9859536290168762
+        },
+        {
+          "start": 124.3,
+          "end": 124.46,
+          "word": " agent",
+          "probability": 0.9982774257659912
+        },
+        {
+          "start": 124.46,
+          "end": 124.72,
+          "word": " I",
+          "probability": 0.9152038097381592
+        },
+        {
+          "start": 124.72,
+          "end": 124.88,
+          "word": " have",
+          "probability": 0.9867497086524963
+        },
+        {
+          "start": 124.88,
+          "end": 125.22,
+          "word": " never",
+          "probability": 0.9980633854866028
+        },
+        {
+          "start": 125.22,
+          "end": 125.62,
+          "word": " approved",
+          "probability": 0.9909880757331848
+        },
+        {
+          "start": 125.62,
+          "end": 126.14,
+          "word": " Cecil",
+          "probability": 0.16014012694358826
+        },
+        {
+          "start": 126.14,
+          "end": 126.56,
+          "word": " refuses",
+          "probability": 0.889731764793396
+        },
+        {
+          "start": 126.56,
+          "end": 126.96,
+          "word": " to",
+          "probability": 0.997552216053009
+        },
+        {
+          "start": 126.96,
+          "end": 127.18,
+          "word": " pay",
+          "probability": 0.9962949156761169
+        },
+        {
+          "start": 127.18,
+          "end": 127.66,
+          "word": " and",
+          "probability": 0.9029132723808289
+        },
+        {
+          "start": 127.66,
+          "end": 127.86,
+          "word": " sends",
+          "probability": 0.9770958423614502
+        },
+        {
+          "start": 127.86,
+          "end": 128.14,
+          "word": " him",
+          "probability": 0.9979013204574585
+        },
+        {
+          "start": 128.14,
+          "end": 128.34,
+          "word": " to",
+          "probability": 0.9978620409965515
+        },
+        {
+          "start": 128.34,
+          "end": 128.48,
+          "word": " my",
+          "probability": 0.9976493716239929
+        },
+        {
+          "start": 128.48,
+          "end": 128.72,
+          "word": " phone.",
+          "probability": 0.9986697435379028
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 129.84,
+      "end": 133.48,
+      "text": " One tap approves him on Solana. Now she can use him.",
+      "avg_logprob": -0.13404244047471847,
+      "no_speech_prob": 0.001836236217059195,
+      "words": [
+        {
+          "start": 129.84,
+          "end": 129.98,
+          "word": " One",
+          "probability": 0.9005634188652039
+        },
+        {
+          "start": 129.98,
+          "end": 130.2,
+          "word": " tap",
+          "probability": 0.5738865733146667
+        },
+        {
+          "start": 130.2,
+          "end": 130.56,
+          "word": " approves",
+          "probability": 0.9752691388130188
+        },
+        {
+          "start": 130.56,
+          "end": 130.8,
+          "word": " him",
+          "probability": 0.9883105754852295
+        },
+        {
+          "start": 130.8,
+          "end": 130.94,
+          "word": " on",
+          "probability": 0.9777350425720215
+        },
+        {
+          "start": 130.94,
+          "end": 131.3,
+          "word": " Solana.",
+          "probability": 0.6492346525192261
+        },
+        {
+          "start": 132.1,
+          "end": 132.62,
+          "word": " Now",
+          "probability": 0.9847384691238403
+        },
+        {
+          "start": 132.62,
+          "end": 132.82,
+          "word": " she",
+          "probability": 0.9676264524459839
+        },
+        {
+          "start": 132.82,
+          "end": 133.02,
+          "word": " can",
+          "probability": 0.9993752837181091
+        },
+        {
+          "start": 133.02,
+          "end": 133.2,
+          "word": " use",
+          "probability": 0.99637371301651
+        },
+        {
+          "start": 133.2,
+          "end": 133.48,
+          "word": " him.",
+          "probability": 0.9979965090751648
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 135.26,
+      "end": 141.32,
+      "text": " And we hand you our own server key to attack her account. Send to an attacker or empty the vault.",
+      "avg_logprob": -0.13404244047471847,
+      "no_speech_prob": 0.001836236217059195,
+      "words": [
+        {
+          "start": 135.26,
+          "end": 135.38,
+          "word": " And",
+          "probability": 0.9063820838928223
+        },
+        {
+          "start": 135.38,
+          "end": 135.52,
+          "word": " we",
+          "probability": 0.9911137223243713
+        },
+        {
+          "start": 135.52,
+          "end": 135.72,
+          "word": " hand",
+          "probability": 0.9786542057991028
+        },
+        {
+          "start": 135.72,
+          "end": 135.92,
+          "word": " you",
+          "probability": 0.9953704476356506
+        },
+        {
+          "start": 135.92,
+          "end": 136.1,
+          "word": " our",
+          "probability": 0.9660543203353882
+        },
+        {
+          "start": 136.1,
+          "end": 136.36,
+          "word": " own",
+          "probability": 0.9961822628974915
+        },
+        {
+          "start": 136.36,
+          "end": 136.58,
+          "word": " server",
+          "probability": 0.4856013059616089
+        },
+        {
+          "start": 136.58,
+          "end": 136.88,
+          "word": " key",
+          "probability": 0.9851799011230469
+        },
+        {
+          "start": 136.88,
+          "end": 137.04,
+          "word": " to",
+          "probability": 0.9965910911560059
+        },
+        {
+          "start": 137.04,
+          "end": 137.34,
+          "word": " attack",
+          "probability": 0.981355607509613
+        },
+        {
+          "start": 137.34,
+          "end": 137.54,
+          "word": " her",
+          "probability": 0.9954788684844971
+        },
+        {
+          "start": 137.54,
+          "end": 137.9,
+          "word": " account.",
+          "probability": 0.9843053221702576
+        },
+        {
+          "start": 138.9,
+          "end": 139.3,
+          "word": " Send",
+          "probability": 0.8881770968437195
+        },
+        {
+          "start": 139.3,
+          "end": 139.52,
+          "word": " to",
+          "probability": 0.9907578229904175
+        },
+        {
+          "start": 139.52,
+          "end": 139.64,
+          "word": " an",
+          "probability": 0.9863393306732178
+        },
+        {
+          "start": 139.64,
+          "end": 139.9,
+          "word": " attacker",
+          "probability": 0.9988190531730652
+        },
+        {
+          "start": 139.9,
+          "end": 140.56,
+          "word": " or",
+          "probability": 0.7475571632385254
+        },
+        {
+          "start": 140.56,
+          "end": 140.82,
+          "word": " empty",
+          "probability": 0.9938271641731262
+        },
+        {
+          "start": 140.82,
+          "end": 141.1,
+          "word": " the",
+          "probability": 0.986088216304779
+        },
+        {
+          "start": 141.1,
+          "end": 141.32,
+          "word": " vault.",
+          "probability": 0.9153430461883545
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 142.44,
+      "end": 145.7,
+      "text": " Solana refuses everyone with the transaction to prove it.",
+      "avg_logprob": -0.29951339453458786,
+      "no_speech_prob": 0.0051312753930687904,
+      "words": [
+        {
+          "start": 142.44,
+          "end": 142.9,
+          "word": " Solana",
+          "probability": 0.1718981838785112
+        },
+        {
+          "start": 142.9,
+          "end": 143.2,
+          "word": " refuses",
+          "probability": 0.9833359718322754
+        },
+        {
+          "start": 143.2,
+          "end": 144.02,
+          "word": " everyone",
+          "probability": 0.9504500031471252
+        },
+        {
+          "start": 144.02,
+          "end": 144.46,
+          "word": " with",
+          "probability": 0.9229937195777893
+        },
+        {
+          "start": 144.46,
+          "end": 144.58,
+          "word": " the",
+          "probability": 0.8769693374633789
+        },
+        {
+          "start": 144.58,
+          "end": 144.92,
+          "word": " transaction",
+          "probability": 0.8948686718940735
+        },
+        {
+          "start": 144.92,
+          "end": 145.3,
+          "word": " to",
+          "probability": 0.9945439100265503
+        },
+        {
+          "start": 145.3,
+          "end": 145.52,
+          "word": " prove",
+          "probability": 0.9914542436599731
+        },
+        {
+          "start": 145.52,
+          "end": 145.7,
+          "word": " it.",
+          "probability": 0.998364269733429
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 147.6,
+      "end": 148.14,
+      "text": " Under the hood.",
+      "avg_logprob": -0.29951339453458786,
+      "no_speech_prob": 0.0051312753930687904,
+      "words": [
+        {
+          "start": 147.6,
+          "end": 147.74,
+          "word": " Under",
+          "probability": 0.6648262739181519
+        },
+        {
+          "start": 147.74,
+          "end": 147.96,
+          "word": " the",
+          "probability": 0.9893026947975159
+        },
+        {
+          "start": 147.96,
+          "end": 148.14,
+          "word": " hood.",
+          "probability": 0.9537432789802551
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 149.08,
+      "end": 151.88,
+      "text": " Moms U-S-D-C sits in a squad account her son owns.",
+      "avg_logprob": -0.29951339453458786,
+      "no_speech_prob": 0.0051312753930687904,
+      "words": [
+        {
+          "start": 149.08,
+          "end": 149.46,
+          "word": " Moms",
+          "probability": 0.6064566075801849
+        },
+        {
+          "start": 149.46,
+          "end": 149.64,
+          "word": " U",
+          "probability": 0.15808232128620148
+        },
+        {
+          "start": 149.64,
+          "end": 149.8,
+          "word": "-S",
+          "probability": 0.48053542897105217
+        },
+        {
+          "start": 149.8,
+          "end": 149.9,
+          "word": "-D",
+          "probability": 0.76876300573349
+        },
+        {
+          "start": 149.9,
+          "end": 150.04,
+          "word": "-C",
+          "probability": 0.9040663540363312
+        },
+        {
+          "start": 150.04,
+          "end": 150.34,
+          "word": " sits",
+          "probability": 0.6222662329673767
+        },
+        {
+          "start": 150.34,
+          "end": 150.54,
+          "word": " in",
+          "probability": 0.9948742985725403
+        },
+        {
+          "start": 150.54,
+          "end": 150.64,
+          "word": " a",
+          "probability": 0.9705829620361328
+        },
+        {
+          "start": 150.64,
+          "end": 150.86,
+          "word": " squad",
+          "probability": 0.7492987513542175
+        },
+        {
+          "start": 150.86,
+          "end": 151.24,
+          "word": " account",
+          "probability": 0.9592612385749817
+        },
+        {
+          "start": 151.24,
+          "end": 151.5,
+          "word": " her",
+          "probability": 0.13333866000175476
+        },
+        {
+          "start": 151.5,
+          "end": 151.74,
+          "word": " son",
+          "probability": 0.4898248314857483
+        },
+        {
+          "start": 151.74,
+          "end": 151.88,
+          "word": " owns.",
+          "probability": 0.9552522897720337
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 153.0,
+      "end": 154.78,
+      "text": " The only spender is our Solana program.",
+      "avg_logprob": -0.29951339453458786,
+      "no_speech_prob": 0.0051312753930687904,
+      "words": [
+        {
+          "start": 153.0,
+          "end": 153.24,
+          "word": " The",
+          "probability": 0.9527234435081482
+        },
+        {
+          "start": 153.24,
+          "end": 153.4,
+          "word": " only",
+          "probability": 0.9930424690246582
+        },
+        {
+          "start": 153.4,
+          "end": 153.74,
+          "word": " spender",
+          "probability": 0.8881116509437561
+        },
+        {
+          "start": 153.74,
+          "end": 154.02,
+          "word": " is",
+          "probability": 0.9953802824020386
+        },
+        {
+          "start": 154.02,
+          "end": 154.12,
+          "word": " our",
+          "probability": 0.6095471978187561
+        },
+        {
+          "start": 154.12,
+          "end": 154.48,
+          "word": " Solana",
+          "probability": 0.8990592062473297
+        },
+        {
+          "start": 154.48,
+          "end": 154.78,
+          "word": " program.",
+          "probability": 0.8168513178825378
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 155.92,
+      "end": 159.62,
+      "text": " It checks the agent is approved, the limit, and that this call never paid.",
+      "avg_logprob": -0.29951339453458786,
+      "no_speech_prob": 0.0051312753930687904,
+      "words": [
+        {
+          "start": 155.92,
+          "end": 156.02,
+          "word": " It",
+          "probability": 0.9391463398933411
+        },
+        {
+          "start": 156.02,
+          "end": 156.2,
+          "word": " checks",
+          "probability": 0.9944743514060974
+        },
+        {
+          "start": 156.2,
+          "end": 156.44,
+          "word": " the",
+          "probability": 0.9888467192649841
+        },
+        {
+          "start": 156.44,
+          "end": 156.68,
+          "word": " agent",
+          "probability": 0.9787449836730957
+        },
+        {
+          "start": 156.68,
+          "end": 156.94,
+          "word": " is",
+          "probability": 0.9933566451072693
+        },
+        {
+          "start": 156.94,
+          "end": 157.14,
+          "word": " approved,",
+          "probability": 0.9921546578407288
+        },
+        {
+          "start": 157.7,
+          "end": 157.76,
+          "word": " the",
+          "probability": 0.9913255572319031
+        },
+        {
+          "start": 157.76,
+          "end": 157.96,
+          "word": " limit,",
+          "probability": 0.9238038063049316
+        },
+        {
+          "start": 158.48,
+          "end": 158.52,
+          "word": " and",
+          "probability": 0.9602302312850952
+        },
+        {
+          "start": 158.52,
+          "end": 158.66,
+          "word": " that",
+          "probability": 0.4953598380088806
+        },
+        {
+          "start": 158.66,
+          "end": 158.82,
+          "word": " this",
+          "probability": 0.5052154660224915
+        },
+        {
+          "start": 158.82,
+          "end": 159.06,
+          "word": " call",
+          "probability": 0.91420978307724
+        },
+        {
+          "start": 159.06,
+          "end": 159.26,
+          "word": " never",
+          "probability": 0.9956746697425842
+        },
+        {
+          "start": 159.26,
+          "end": 159.62,
+          "word": " paid.",
+          "probability": 0.9981077909469604
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 160.68,
+      "end": 165.92,
+      "text": " Then the agent's Naira goes out through P-A-J. This is that payment on Solana Mainnet.",
+      "avg_logprob": -0.29951339453458786,
+      "no_speech_prob": 0.0051312753930687904,
+      "words": [
+        {
+          "start": 160.68,
+          "end": 160.84,
+          "word": " Then",
+          "probability": 0.9822598099708557
+        },
+        {
+          "start": 160.84,
+          "end": 161.0,
+          "word": " the",
+          "probability": 0.953553318977356
+        },
+        {
+          "start": 161.0,
+          "end": 161.46,
+          "word": " agent's",
+          "probability": 0.9009138941764832
+        },
+        {
+          "start": 161.46,
+          "end": 161.76,
+          "word": " Naira",
+          "probability": 0.38133759299914044
+        },
+        {
+          "start": 161.76,
+          "end": 161.96,
+          "word": " goes",
+          "probability": 0.9959138035774231
+        },
+        {
+          "start": 161.96,
+          "end": 162.12,
+          "word": " out",
+          "probability": 0.9066669940948486
+        },
+        {
+          "start": 162.12,
+          "end": 162.32,
+          "word": " through",
+          "probability": 0.953830897808075
+        },
+        {
+          "start": 162.32,
+          "end": 162.5,
+          "word": " P",
+          "probability": 0.2742159962654114
+        },
+        {
+          "start": 162.5,
+          "end": 162.6,
+          "word": "-A",
+          "probability": 0.6280886381864548
+        },
+        {
+          "start": 162.6,
+          "end": 162.72,
+          "word": "-J.",
+          "probability": 0.7700386941432953
+        },
+        {
+          "start": 163.72,
+          "end": 163.94,
+          "word": " This",
+          "probability": 0.9839498996734619
+        },
+        {
+          "start": 163.94,
+          "end": 164.1,
+          "word": " is",
+          "probability": 0.9978092312812805
+        },
+        {
+          "start": 164.1,
+          "end": 164.28,
+          "word": " that",
+          "probability": 0.9741070866584778
+        },
+        {
+          "start": 164.28,
+          "end": 164.56,
+          "word": " payment",
+          "probability": 0.9964134097099304
+        },
+        {
+          "start": 164.56,
+          "end": 165.14,
+          "word": " on",
+          "probability": 0.8869528770446777
+        },
+        {
+          "start": 165.14,
+          "end": 165.5,
+          "word": " Solana",
+          "probability": 0.989361047744751
+        },
+        {
+          "start": 165.5,
+          "end": 165.92,
+          "word": " Mainnet.",
+          "probability": 0.74574875831604
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 167.34,
+      "end": 171.84,
+      "text": " Cecil. She says the amount the agent gets exactly that.",
+      "avg_logprob": -0.3857448577880859,
+      "no_speech_prob": 0.015514968894422054,
+      "words": [
+        {
+          "start": 167.34,
+          "end": 167.92,
+          "word": " Cecil.",
+          "probability": 0.00015339777746703476
+        },
+        {
+          "start": 169.14,
+          "end": 169.3,
+          "word": " She",
+          "probability": 0.9234119057655334
+        },
+        {
+          "start": 169.3,
+          "end": 169.52,
+          "word": " says",
+          "probability": 0.9915590286254883
+        },
+        {
+          "start": 169.52,
+          "end": 169.7,
+          "word": " the",
+          "probability": 0.981613278388977
+        },
+        {
+          "start": 169.7,
+          "end": 169.9,
+          "word": " amount",
+          "probability": 0.992551326751709
+        },
+        {
+          "start": 169.9,
+          "end": 170.48,
+          "word": " the",
+          "probability": 0.39592528343200684
+        },
+        {
+          "start": 170.48,
+          "end": 170.74,
+          "word": " agent",
+          "probability": 0.9962659478187561
+        },
+        {
+          "start": 170.74,
+          "end": 171.02,
+          "word": " gets",
+          "probability": 0.9834697842597961
+        },
+        {
+          "start": 171.02,
+          "end": 171.44,
+          "word": " exactly",
+          "probability": 0.9952341914176941
+        },
+        {
+          "start": 171.44,
+          "end": 171.84,
+          "word": " that.",
+          "probability": 0.994621753692627
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 172.48,
+      "end": 174.46,
+      "text": " Try it now, no wallet needed.",
+      "avg_logprob": -0.3857448577880859,
+      "no_speech_prob": 0.015514968894422054,
+      "words": [
+        {
+          "start": 172.48,
+          "end": 173.06,
+          "word": " Try",
+          "probability": 0.9602924585342407
+        },
+        {
+          "start": 173.06,
+          "end": 173.24,
+          "word": " it",
+          "probability": 0.9947550296783447
+        },
+        {
+          "start": 173.24,
+          "end": 173.44,
+          "word": " now,",
+          "probability": 0.9881519675254822
+        },
+        {
+          "start": 173.84,
+          "end": 173.96,
+          "word": " no",
+          "probability": 0.7460475564002991
+        },
+        {
+          "start": 173.96,
+          "end": 174.16,
+          "word": " wallet",
+          "probability": 0.9563325643539429
+        },
+        {
+          "start": 174.16,
+          "end": 174.46,
+          "word": " needed.",
+          "probability": 0.9331491589546204
+        }
+      ]
+    }
+  ],
+  "model": "faster-whisper base.en int8"
+}

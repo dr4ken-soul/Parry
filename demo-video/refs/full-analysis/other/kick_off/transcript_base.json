@@ -1,0 +1,274 @@
+{
+  "slug": "kick_off",
+  "language": "en",
+  "language_probability": 0.9954370856285095,
+  "duration": 153.621375,
+  "duration_after_vad": 151.392,
+  "model": "faster-whisper-base-int8",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.21,
+      "end": 7.83,
+      "text": " X-Layer and TapeOut asked builders for projects that meet the real needs of Web2 and Web3 users.",
+      "avg_logprob": -0.2714719440864057,
+      "no_speech_prob": 0.08180152624845505
+    },
+    {
+      "id": 2,
+      "start": 7.83,
+      "end": 12.97,
+      "text": " So we decided to build KickOff, a free prediction game on real matches.",
+      "avg_logprob": -0.2714719440864057,
+      "no_speech_prob": 0.08180152624845505
+    },
+    {
+      "id": 3,
+      "start": 12.97,
+      "end": 16.93,
+      "text": " Every match week, friends predict scores in their group chats.",
+      "avg_logprob": -0.2714719440864057,
+      "no_speech_prob": 0.08180152624845505
+    },
+    {
+      "id": 4,
+      "start": 16.93,
+      "end": 23.89,
+      "text": " And every week, the same argument, who really said 2-1 and who changed their answer after the goal,",
+      "avg_logprob": -0.2714719440864057,
+      "no_speech_prob": 0.08180152624845505
+    },
+    {
+      "id": 5,
+      "start": 23.89,
+      "end": 27.25,
+      "text": " nobody can prove what they predicted, or when.",
+      "avg_logprob": -0.2714719440864057,
+      "no_speech_prob": 0.08180152624845505
+    },
+    {
+      "id": 6,
+      "start": 27.25,
+      "end": 33.57,
+      "text": " With KickOff, you start a group and share one code, or you play alone with solo prediction,",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 7,
+      "start": 33.57,
+      "end": 37.65,
+      "text": " no sign up, a wallet is optional, you can link one.",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 8,
+      "start": 37.65,
+      "end": 39.33,
+      "text": " You choose a real match.",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 9,
+      "start": 39.33,
+      "end": 46.13,
+      "text": " For football, you make 3 predictions, the result, whether both team score and the exact score,",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 10,
+      "start": 46.13,
+      "end": 47.41,
+      "text": " then you seal them.",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 11,
+      "start": 47.41,
+      "end": 50.61,
+      "text": " No other player can see your prediction before KickOff.",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 12,
+      "start": 50.61,
+      "end": 56.37,
+      "text": " 10 minutes before KickOff, predictions close, and everyone is locked on X-Layer.",
+      "avg_logprob": -0.17130416897790773,
+      "no_speech_prob": 0.005203427281230688
+    },
+    {
+      "id": 13,
+      "start": 56.37,
+      "end": 62.93,
+      "text": " From that moment, nothing can be added or changed, not by a player and not by us.",
+      "avg_logprob": -0.13045431958003478,
+      "no_speech_prob": 0.001557805691845715
+    },
+    {
+      "id": 14,
+      "start": 62.93,
+      "end": 69.89,
+      "text": " After the final whistle, KickOff opens every prediction by itself, scores it, and updates the leaderboard.",
+      "avg_logprob": -0.13045431958003478,
+      "no_speech_prob": 0.001557805691845715
+    },
+    {
+      "id": 15,
+      "start": 69.89,
+      "end": 72.88,
+      "text": " You don't have to come back and do anything.",
+      "avg_logprob": -0.13045431958003478,
+      "no_speech_prob": 0.001557805691845715
+    },
+    {
+      "id": 16,
+      "start": 72.88,
+      "end": 75.76,
+      "text": " This has already happened with real players.",
+      "avg_logprob": -0.13045431958003478,
+      "no_speech_prob": 0.001557805691845715
+    },
+    {
+      "id": 17,
+      "start": 75.76,
+      "end": 80.56,
+      "text": " On the 27th of November, they predicted Nottingham against Chelsea,",
+      "avg_logprob": -0.13045431958003478,
+      "no_speech_prob": 0.001557805691845715
+    },
+    {
+      "id": 18,
+      "start": 80.56,
+      "end": 85.84,
+      "text": " locked on X-Layer before KickOff, opened during the match, scored at full time,",
+      "avg_logprob": -0.13045431958003478,
+      "no_speech_prob": 0.001557805691845715
+    },
+    {
+      "id": 19,
+      "start": 85.84,
+      "end": 87.92,
+      "text": " nobody touched anything.",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 20,
+      "start": 87.92,
+      "end": 93.12,
+      "text": " KickOff is for football and basketball fans, and the group chats they already have.",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 21,
+      "start": 93.12,
+      "end": 95.12,
+      "text": " For them, it is free.",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 22,
+      "start": 95.12,
+      "end": 97.76,
+      "text": " The business is brands and communities.",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 23,
+      "start": 97.76,
+      "end": 104.24,
+      "text": " They run sponsored groups of up to 5,000 players, with a prize in USDT or USDC.",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 24,
+      "start": 104.24,
+      "end": 110.32,
+      "text": " In a brand's group, you link your OKX wallet, and your prize is paid straight into it on X-Layer,",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 25,
+      "start": 110.32,
+      "end": 112.8,
+      "text": " where anyone can check the payment.",
+      "avg_logprob": -0.11165486317928706,
+      "no_speech_prob": 0.0064157284796237946
+    },
+    {
+      "id": 26,
+      "start": 112.8,
+      "end": 117.68,
+      "text": " A group of 1,000 players cost about USDT $30 a month to run on X-Layer.",
+      "avg_logprob": -0.15371575386900652,
+      "no_speech_prob": 0.013934730552136898
+    },
+    {
+      "id": 27,
+      "start": 117.68,
+      "end": 120.72,
+      "text": " The proposed price is 120.",
+      "avg_logprob": -0.15371575386900652,
+      "no_speech_prob": 0.013934730552136898
+    },
+    {
+      "id": 28,
+      "start": 120.72,
+      "end": 125.28,
+      "text": " Everything you just saw runs on four parts of tape out, circuits.",
+      "avg_logprob": -0.15371575386900652,
+      "no_speech_prob": 0.013934730552136898
+    },
+    {
+      "id": 29,
+      "start": 125.28,
+      "end": 131.82,
+      "text": " Each scoring rule is its own circuit on X-Layer, so anyone can read the rule that gave them their points.",
+      "avg_logprob": -0.15371575386900652,
+      "no_speech_prob": 0.013934730552136898
+    },
+    {
+      "id": 30,
+      "start": 131.82,
+      "end": 136.82,
+      "text": " A container, the league's own account, which every record sits under.",
+      "avg_logprob": -0.15371575386900652,
+      "no_speech_prob": 0.013934730552136898
+    },
+    {
+      "id": 31,
+      "start": 136.82,
+      "end": 141.7,
+      "text": " Tape send, every lock and every result written with its time,",
+      "avg_logprob": -0.2556899503125983,
+      "no_speech_prob": 0.08545014262199402
+    },
+    {
+      "id": 32,
+      "start": 141.7,
+      "end": 147.46,
+      "text": " and D-web, the opened predictions, and the whole website, stored on X-Layer.",
+      "avg_logprob": -0.2556899503125983,
+      "no_speech_prob": 0.08545014262199402
+    },
+    {
+      "id": 33,
+      "start": 147.46,
+      "end": 151.7,
+      "text": " KickOff, our entry for X-Layer, tape out, accelerate.",
+      "avg_logprob": -0.2556899503125983,
+      "no_speech_prob": 0.08545014262199402
+    }
+  ]
+}

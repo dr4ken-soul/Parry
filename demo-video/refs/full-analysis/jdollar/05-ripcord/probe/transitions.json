@@ -1,0 +1,1027 @@
+{
+  "threshold": 0.05,
+  "min_separation_s": 0.8,
+  "offsets_s": [
+    -0.4,
+    -0.2,
+    0.0,
+    0.2,
+    0.4
+  ],
+  "events": [
+    {
+      "event": 0,
+      "detected_time": 0.0333333,
+      "score": 0.060023,
+      "sample_times": [
+        0.0,
+        0.0,
+        0.03333333333333333,
+        0.23333333333333334,
+        0.43333333333333335
+      ],
+      "sample_frames": [
+        0,
+        0,
+        1,
+        7,
+        13
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000001.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000001.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000002.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000003.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000004.jpg"
+      ]
+    },
+    {
+      "event": 1,
+      "detected_time": 10.533333,
+      "score": 0.585674,
+      "sample_times": [
+        10.133333333333333,
+        10.333333333333334,
+        10.533333333333333,
+        10.733333333333333,
+        10.933333333333334
+      ],
+      "sample_frames": [
+        304,
+        310,
+        316,
+        322,
+        328
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000005.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000006.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000007.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000008.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000009.jpg"
+      ]
+    },
+    {
+      "event": 2,
+      "detected_time": 19.666667,
+      "score": 0.26697,
+      "sample_times": [
+        19.266666666666666,
+        19.466666666666665,
+        19.666666666666668,
+        19.866666666666667,
+        20.066666666666666
+      ],
+      "sample_frames": [
+        578,
+        584,
+        590,
+        596,
+        602
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000010.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000011.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000012.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000013.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000014.jpg"
+      ]
+    },
+    {
+      "event": 3,
+      "detected_time": 39.566667,
+      "score": 0.729775,
+      "sample_times": [
+        39.166666666666664,
+        39.36666666666667,
+        39.56666666666667,
+        39.766666666666666,
+        39.96666666666667
+      ],
+      "sample_frames": [
+        1175,
+        1181,
+        1187,
+        1193,
+        1199
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000015.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000016.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000017.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000018.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000019.jpg"
+      ]
+    },
+    {
+      "event": 4,
+      "detected_time": 42.433333,
+      "score": 0.192501,
+      "sample_times": [
+        42.03333333333333,
+        42.233333333333334,
+        42.43333333333333,
+        42.63333333333333,
+        42.833333333333336
+      ],
+      "sample_frames": [
+        1261,
+        1267,
+        1273,
+        1279,
+        1285
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000020.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000021.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000022.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000023.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000024.jpg"
+      ]
+    },
+    {
+      "event": 5,
+      "detected_time": 43.3,
+      "score": 0.13768,
+      "sample_times": [
+        42.9,
+        43.1,
+        43.3,
+        43.5,
+        43.7
+      ],
+      "sample_frames": [
+        1287,
+        1293,
+        1299,
+        1305,
+        1311
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000025.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000026.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000027.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000028.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000029.jpg"
+      ]
+    },
+    {
+      "event": 6,
+      "detected_time": 44.166667,
+      "score": 0.177778,
+      "sample_times": [
+        43.766666666666666,
+        43.96666666666667,
+        44.166666666666664,
+        44.36666666666667,
+        44.56666666666667
+      ],
+      "sample_frames": [
+        1313,
+        1319,
+        1325,
+        1331,
+        1337
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000030.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000031.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000032.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000033.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000034.jpg"
+      ]
+    },
+    {
+      "event": 7,
+      "detected_time": 45.3,
+      "score": 0.118686,
+      "sample_times": [
+        44.9,
+        45.1,
+        45.3,
+        45.5,
+        45.7
+      ],
+      "sample_frames": [
+        1347,
+        1353,
+        1359,
+        1365,
+        1371
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000035.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000036.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000037.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000038.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000039.jpg"
+      ]
+    },
+    {
+      "event": 8,
+      "detected_time": 46.933333,
+      "score": 0.072862,
+      "sample_times": [
+        46.53333333333333,
+        46.733333333333334,
+        46.93333333333333,
+        47.13333333333333,
+        47.333333333333336
+      ],
+      "sample_frames": [
+        1396,
+        1402,
+        1408,
+        1414,
+        1420
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_00_000040.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000001.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000002.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000003.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000004.jpg"
+      ]
+    },
+    {
+      "event": 9,
+      "detected_time": 48.633333,
+      "score": 0.073579,
+      "sample_times": [
+        48.233333333333334,
+        48.43333333333333,
+        48.63333333333333,
+        48.833333333333336,
+        49.03333333333333
+      ],
+      "sample_frames": [
+        1447,
+        1453,
+        1459,
+        1465,
+        1471
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000005.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000006.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000007.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000008.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000009.jpg"
+      ]
+    },
+    {
+      "event": 10,
+      "detected_time": 50.666667,
+      "score": 0.101897,
+      "sample_times": [
+        50.266666666666666,
+        50.46666666666667,
+        50.666666666666664,
+        50.86666666666667,
+        51.06666666666667
+      ],
+      "sample_frames": [
+        1508,
+        1514,
+        1520,
+        1526,
+        1532
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000010.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000011.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000012.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000013.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000014.jpg"
+      ]
+    },
+    {
+      "event": 11,
+      "detected_time": 52.066667,
+      "score": 0.091456,
+      "sample_times": [
+        51.666666666666664,
+        51.86666666666667,
+        52.06666666666667,
+        52.266666666666666,
+        52.46666666666667
+      ],
+      "sample_frames": [
+        1550,
+        1556,
+        1562,
+        1568,
+        1574
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000015.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000016.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000017.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000018.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000019.jpg"
+      ]
+    },
+    {
+      "event": 12,
+      "detected_time": 52.966667,
+      "score": 0.078609,
+      "sample_times": [
+        52.56666666666667,
+        52.766666666666666,
+        52.96666666666667,
+        53.166666666666664,
+        53.36666666666667
+      ],
+      "sample_frames": [
+        1577,
+        1583,
+        1589,
+        1595,
+        1601
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000020.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000021.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000022.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000023.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000024.jpg"
+      ]
+    },
+    {
+      "event": 13,
+      "detected_time": 54.266667,
+      "score": 0.070047,
+      "sample_times": [
+        53.86666666666667,
+        54.06666666666667,
+        54.266666666666666,
+        54.46666666666667,
+        54.666666666666664
+      ],
+      "sample_frames": [
+        1616,
+        1622,
+        1628,
+        1634,
+        1640
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000025.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000026.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000027.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000028.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000029.jpg"
+      ]
+    },
+    {
+      "event": 14,
+      "detected_time": 55.333333,
+      "score": 0.064515,
+      "sample_times": [
+        54.93333333333333,
+        55.13333333333333,
+        55.333333333333336,
+        55.53333333333333,
+        55.733333333333334
+      ],
+      "sample_frames": [
+        1648,
+        1654,
+        1660,
+        1666,
+        1672
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000030.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000031.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000032.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000033.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000034.jpg"
+      ]
+    },
+    {
+      "event": 15,
+      "detected_time": 58.133333,
+      "score": 0.068741,
+      "sample_times": [
+        57.733333333333334,
+        57.93333333333333,
+        58.13333333333333,
+        58.333333333333336,
+        58.53333333333333
+      ],
+      "sample_frames": [
+        1732,
+        1738,
+        1744,
+        1750,
+        1756
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000035.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000036.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000037.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000038.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000039.jpg"
+      ]
+    },
+    {
+      "event": 16,
+      "detected_time": 59.133333,
+      "score": 0.089354,
+      "sample_times": [
+        58.733333333333334,
+        58.93333333333333,
+        59.13333333333333,
+        59.333333333333336,
+        59.53333333333333
+      ],
+      "sample_frames": [
+        1762,
+        1768,
+        1774,
+        1780,
+        1786
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_01_000040.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000001.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000002.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000003.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000004.jpg"
+      ]
+    },
+    {
+      "event": 17,
+      "detected_time": 60.133333,
+      "score": 0.087281,
+      "sample_times": [
+        59.733333333333334,
+        59.93333333333333,
+        60.13333333333333,
+        60.333333333333336,
+        60.53333333333333
+      ],
+      "sample_frames": [
+        1792,
+        1798,
+        1804,
+        1810,
+        1816
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000005.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000006.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000007.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000008.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000009.jpg"
+      ]
+    },
+    {
+      "event": 18,
+      "detected_time": 61.033333,
+      "score": 0.066212,
+      "sample_times": [
+        60.63333333333333,
+        60.833333333333336,
+        61.03333333333333,
+        61.233333333333334,
+        61.43333333333333
+      ],
+      "sample_frames": [
+        1819,
+        1825,
+        1831,
+        1837,
+        1843
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000010.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000011.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000012.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000013.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000014.jpg"
+      ]
+    },
+    {
+      "event": 19,
+      "detected_time": 61.933333,
+      "score": 0.101127,
+      "sample_times": [
+        61.53333333333333,
+        61.733333333333334,
+        61.93333333333333,
+        62.13333333333333,
+        62.333333333333336
+      ],
+      "sample_frames": [
+        1846,
+        1852,
+        1858,
+        1864,
+        1870
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000015.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000016.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000017.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000018.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000019.jpg"
+      ]
+    },
+    {
+      "event": 20,
+      "detected_time": 67.9,
+      "score": 0.518649,
+      "sample_times": [
+        67.5,
+        67.7,
+        67.9,
+        68.1,
+        68.3
+      ],
+      "sample_frames": [
+        2025,
+        2031,
+        2037,
+        2043,
+        2049
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000020.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000021.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000022.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000023.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000024.jpg"
+      ]
+    },
+    {
+      "event": 21,
+      "detected_time": 72.433333,
+      "score": 0.170921,
+      "sample_times": [
+        72.03333333333333,
+        72.23333333333333,
+        72.43333333333334,
+        72.63333333333334,
+        72.83333333333333
+      ],
+      "sample_frames": [
+        2161,
+        2167,
+        2173,
+        2179,
+        2185
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000025.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000026.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000027.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000028.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000029.jpg"
+      ]
+    },
+    {
+      "event": 22,
+      "detected_time": 73.833333,
+      "score": 0.187255,
+      "sample_times": [
+        73.43333333333334,
+        73.63333333333334,
+        73.83333333333333,
+        74.03333333333333,
+        74.23333333333333
+      ],
+      "sample_frames": [
+        2203,
+        2209,
+        2215,
+        2221,
+        2227
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000030.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000031.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000032.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000033.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000034.jpg"
+      ]
+    },
+    {
+      "event": 23,
+      "detected_time": 74.833333,
+      "score": 0.179677,
+      "sample_times": [
+        74.43333333333334,
+        74.63333333333334,
+        74.83333333333333,
+        75.03333333333333,
+        75.23333333333333
+      ],
+      "sample_frames": [
+        2233,
+        2239,
+        2245,
+        2251,
+        2257
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000035.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000036.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000037.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000038.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000039.jpg"
+      ]
+    },
+    {
+      "event": 24,
+      "detected_time": 76.233333,
+      "score": 0.123394,
+      "sample_times": [
+        75.83333333333333,
+        76.03333333333333,
+        76.23333333333333,
+        76.43333333333334,
+        76.63333333333334
+      ],
+      "sample_frames": [
+        2275,
+        2281,
+        2287,
+        2293,
+        2299
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_02_000040.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000001.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000002.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000003.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000004.jpg"
+      ]
+    },
+    {
+      "event": 25,
+      "detected_time": 79.0,
+      "score": 0.161726,
+      "sample_times": [
+        78.6,
+        78.8,
+        79.0,
+        79.2,
+        79.4
+      ],
+      "sample_frames": [
+        2358,
+        2364,
+        2370,
+        2376,
+        2382
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000005.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000006.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000007.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000008.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000009.jpg"
+      ]
+    },
+    {
+      "event": 26,
+      "detected_time": 80.433333,
+      "score": 0.164047,
+      "sample_times": [
+        80.03333333333333,
+        80.23333333333333,
+        80.43333333333334,
+        80.63333333333334,
+        80.83333333333333
+      ],
+      "sample_frames": [
+        2401,
+        2407,
+        2413,
+        2419,
+        2425
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000010.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000011.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000012.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000013.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000014.jpg"
+      ]
+    },
+    {
+      "event": 27,
+      "detected_time": 82.0,
+      "score": 0.138686,
+      "sample_times": [
+        81.6,
+        81.8,
+        82.0,
+        82.2,
+        82.4
+      ],
+      "sample_frames": [
+        2448,
+        2454,
+        2460,
+        2466,
+        2472
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000015.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000016.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000017.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000018.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000019.jpg"
+      ]
+    },
+    {
+      "event": 28,
+      "detected_time": 82.933333,
+      "score": 0.143429,
+      "sample_times": [
+        82.53333333333333,
+        82.73333333333333,
+        82.93333333333334,
+        83.13333333333334,
+        83.33333333333333
+      ],
+      "sample_frames": [
+        2476,
+        2482,
+        2488,
+        2494,
+        2500
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000020.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000021.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000022.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000023.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000024.jpg"
+      ]
+    },
+    {
+      "event": 29,
+      "detected_time": 84.066667,
+      "score": 0.160697,
+      "sample_times": [
+        83.66666666666667,
+        83.86666666666666,
+        84.06666666666666,
+        84.26666666666667,
+        84.46666666666667
+      ],
+      "sample_frames": [
+        2510,
+        2516,
+        2522,
+        2528,
+        2534
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000025.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000026.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000027.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000028.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000029.jpg"
+      ]
+    },
+    {
+      "event": 30,
+      "detected_time": 84.933333,
+      "score": 0.146813,
+      "sample_times": [
+        84.53333333333333,
+        84.73333333333333,
+        84.93333333333334,
+        85.13333333333334,
+        85.33333333333333
+      ],
+      "sample_frames": [
+        2536,
+        2542,
+        2548,
+        2554,
+        2560
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000030.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000031.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000032.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000033.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000034.jpg"
+      ]
+    },
+    {
+      "event": 31,
+      "detected_time": 86.0,
+      "score": 0.075097,
+      "sample_times": [
+        85.6,
+        85.8,
+        86.0,
+        86.2,
+        86.4
+      ],
+      "sample_frames": [
+        2568,
+        2574,
+        2580,
+        2586,
+        2592
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000035.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000036.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000037.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000038.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000039.jpg"
+      ]
+    },
+    {
+      "event": 32,
+      "detected_time": 91.033333,
+      "score": 1.0,
+      "sample_times": [
+        90.63333333333334,
+        90.83333333333333,
+        91.03333333333333,
+        91.23333333333333,
+        91.43333333333334
+      ],
+      "sample_frames": [
+        2719,
+        2725,
+        2731,
+        2737,
+        2743
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_03_000040.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000001.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000002.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000003.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000004.jpg"
+      ]
+    },
+    {
+      "event": 33,
+      "detected_time": 91.9,
+      "score": 0.094805,
+      "sample_times": [
+        91.5,
+        91.7,
+        91.9,
+        92.1,
+        92.3
+      ],
+      "sample_frames": [
+        2745,
+        2751,
+        2757,
+        2763,
+        2769
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000005.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000006.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000007.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000008.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000009.jpg"
+      ]
+    },
+    {
+      "event": 34,
+      "detected_time": 105.033333,
+      "score": 0.250868,
+      "sample_times": [
+        104.63333333333334,
+        104.83333333333333,
+        105.03333333333333,
+        105.23333333333333,
+        105.43333333333334
+      ],
+      "sample_frames": [
+        3139,
+        3145,
+        3151,
+        3157,
+        3163
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000010.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000011.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000012.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000013.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000014.jpg"
+      ]
+    },
+    {
+      "event": 35,
+      "detected_time": 121.033333,
+      "score": 0.246403,
+      "sample_times": [
+        120.63333333333334,
+        120.83333333333333,
+        121.03333333333333,
+        121.23333333333333,
+        121.43333333333334
+      ],
+      "sample_frames": [
+        3619,
+        3625,
+        3631,
+        3637,
+        3643
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000015.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000016.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000017.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000018.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000019.jpg"
+      ]
+    },
+    {
+      "event": 36,
+      "detected_time": 127.033333,
+      "score": 0.086901,
+      "sample_times": [
+        126.63333333333334,
+        126.83333333333333,
+        127.03333333333333,
+        127.23333333333333,
+        127.43333333333334
+      ],
+      "sample_frames": [
+        3799,
+        3805,
+        3811,
+        3817,
+        3823
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000020.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000021.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000022.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000023.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000024.jpg"
+      ]
+    },
+    {
+      "event": 37,
+      "detected_time": 139.733333,
+      "score": 0.319479,
+      "sample_times": [
+        139.33333333333334,
+        139.53333333333333,
+        139.73333333333332,
+        139.93333333333334,
+        140.13333333333333
+      ],
+      "sample_frames": [
+        4180,
+        4186,
+        4192,
+        4198,
+        4204
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000025.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000026.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000027.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000028.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000029.jpg"
+      ]
+    },
+    {
+      "event": 38,
+      "detected_time": 170.4,
+      "score": 0.428923,
+      "sample_times": [
+        170.0,
+        170.2,
+        170.4,
+        170.6,
+        170.8
+      ],
+      "sample_frames": [
+        5100,
+        5106,
+        5112,
+        5118,
+        5124
+      ],
+      "sample_paths": [
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000030.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000031.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000032.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000033.jpg",
+        "/tmp/refs-jdollar/05-ripcord/frames/transitions/chunk_04_000034.jpg"
+      ]
+    }
+  ]
+}
