@@ -166,7 +166,7 @@ margin, persists across the shot). `STEP` = persistent step indicator, top-right
 9. **Transition** — The console frame holds 8 frames, then cuts on a bar line to the target
    evidence.
 
-## S6 — ON THE TARGET: measured on QNX 8.0 · 01:22.000 → 01:44.000 (22.0s)
+## S6 — ON THE TARGET: measured on QNX 8.0 · 01:22.000 → 01:47.000 (25.0s)
 
 1. **Purpose** — Move the proof from "works" to "measured, on the real target". This is the
    film's strongest evidence and must be labelled precisely.
@@ -185,24 +185,27 @@ margin, persists across the shot). `STEP` = persistent step indicator, top-right
    26px: `qnx-8.0-qemu-x86_64 · ClockCycles · 10,000 samples · 2026-12-12`.
 5. **Camera** — Locked on the terminal; the data beat replaces it with a 12-frame vertical
    wipe that keeps the ground colour identical (one argument, one ground).
-6. **Voice-over** — "These numbers were measured on the QNX eight target itself, with the
-   QNX clock. Nine point eight microseconds at the median, seventeen point two at the
-   ninety ninth percentile, over ten thousand samples. The worst single sample was one point
-   five three milliseconds. We report that too."
+6. **Voice-over** — "These numbers were measured on QNX eight, in QEMU, with the QNX clock.
+   Nine point eight microseconds at the median, seventeen point two at the ninety ninth
+   percentile, exactly ten thousand samples. The worst single sample was one point five
+   three milliseconds. We report that too."
 7. **Audio** — Score thins to the pulse and a sub. A single low hit on the `stats: PASS`
    line; a higher click as each bar lands.
-8. **Timing** — 22.0s. Terminal typing 01:23.0–01:31.0; data beat 01:32.0–01:41.0.
+8. **Timing** — 25.0s. Terminal typing 01:23.0–01:31.0; data beat 01:32.0–01:41.0.
 9. **Transition** — The bars collapse to a single horizontal line that becomes the rule of the
    architecture diagram.
 
-## S7 — ARCHITECTURE AND HONEST SCOPE · 01:44.000 → 02:10.000 (26.0s)
+## S7 — ARCHITECTURE AND HONEST SCOPE · 01:47.000 → 02:14.000 (27.0s)
 
 1. **Purpose** — Show how it is built, then state plainly what it does not claim. This is
    the credibility beat and must not be rushed.
 2. **Composition** — (a) Three-node system diagram: `CONTROLLER → /dev/parry (resmgr, iofunc,
    devctl) → PLANT`, with `ClockCycles()` timing and `slog2` logging noted on the guard node.
-   (b) A restraint panel, set like a specification sheet, three rows: what Parry uses, what
-   Parry does not claim, what is measured where.
+   (b) A restraint panel, set like a specification sheet, four rows: what Parry uses, what it
+   is not, what is measured where, and where to check. The measured row also names the host
+   Linux baseline (p50 0.2 µs, p99 0.3 µs, max 17.4 µs) and the QNX scheduling-stress run
+   (p50 9.3 µs, p99 37.2 µs, p99.9 89.3 µs, max 1.50 ms), so the target numbers never look
+   like an uncontextualised promise.
 3. **Animation** — (a) Nodes draw on, connectors draw on, labels type on; the `resmgr` node
    gets a hairline bracket. (b) Rows reveal one at a time, 16 frames apart, each a 12-frame
    rise; the accent highlights only the phrase `not adaptive partitioning` — the one claim
@@ -210,14 +213,14 @@ margin, persists across the shot). `STEP` = persistent step indicator, top-right
 4. **Typography** — Diagram 34px mono; panel keys 30px mono in `--ink-muted`, values 34px in
    ink. One emphasised phrase per panel.
 5. **Camera** — Locked. The panel is a still frame with motion in the rows only.
-6. **Voice-over** — "Under the hood it is a QNX resource manager: attach, write, dev control,
-   with the guard scheduled sporadically at priority sixty. And to be clear about the limits:
-   QNX OS eight does not provide adaptive partitioning, so this is a priority scheduling
-   result, measured on the target. The hundred microsecond figure is a design budget, not a
-   safety certification."
+6. **Voice-over** — "Under the hood it is a QNX resource manager: attach, write, and the
+   device control call, with the guard scheduled sporadically at priority sixty. And to be
+   clear about the limits: QNX OS eight does not provide adaptive partitioning, so this is a
+   priority scheduling result, measured on the target. The hundred microsecond figure is a
+   design budget, not a safety certification."
 7. **Audio** — Score is at its lowest here — pulse and pad only — so the qualifications are
    completely intelligible.
-8. **Timing** — 26.0s. Diagram 01:45.0–01:54.0; panel rows 01:55.0–02:06.0.
+8. **Timing** — 27.0s. Diagram 01:47.0–01:55.0; panel rows 01:55.0–02:06.0.
 9. **Transition** — The panel's last row wipes down to a single rule; the score resolves to
    its final chord.
 

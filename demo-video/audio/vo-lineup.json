@@ -13,27 +13,27 @@
   },
   "S2": {
     "file": "audio/vo/S2.wav",
-    "text": "A robot arm will happily execute a command that should never have been sent. One hundred microseconds is the budget Parry holds itself to.",
-    "duration_s": 7.477,
+    "text": "A robot arm will happily execute a command that should never have been sent. One hundred microseconds is the design budget Parry holds itself to.",
+    "duration_s": 8.081,
     "start_s": 8.6,
-    "end_s": 16.077,
-    "words": 24,
-    "wpm": 192.6,
+    "end_s": 16.681,
+    "words": 25,
+    "wpm": 185.6,
     "scene_end_s": 22.0,
     "fits_scene": true,
-    "headroom_s": 5.923
+    "headroom_s": 5.319
   },
   "S3": {
     "file": "audio/vo/S3.wav",
-    "text": "Parry is a device class guard on the robot's own path. It answers pass, limit, or veto, and it always tells you why.",
-    "duration_s": 7.454,
+    "text": "Parry is a device class guard on the robot's own path. It answers pass, limit, or veto, and it tells you why when it refuses.",
+    "duration_s": 8.893,
     "start_s": 22.4,
-    "end_s": 29.854,
-    "words": 23,
-    "wpm": 185.1,
+    "end_s": 31.293,
+    "words": 25,
+    "wpm": 168.7,
     "scene_end_s": 32.0,
     "fits_scene": true,
-    "headroom_s": 2.146
+    "headroom_s": 0.707
   },
   "S4": {
     "file": "audio/vo/S4.wav",
@@ -49,27 +49,27 @@
   },
   "S5": {
     "file": "audio/vo/S5.wav",
-    "text": "A joint that would exceed its range is clamped, not refused. A safe command is forwarded byte for byte.",
-    "duration_s": 6.084,
+    "text": "A joint that would exceed its range is clamped, not refused. On the device path, a safe command is forwarded byte for byte.",
+    "duration_s": 8.034,
     "start_s": 55.9,
-    "end_s": 61.984,
-    "words": 19,
-    "wpm": 187.4,
+    "end_s": 63.934,
+    "words": 23,
+    "wpm": 171.8,
     "scene_end_s": 82.0,
     "fits_scene": true,
-    "headroom_s": 20.016
+    "headroom_s": 18.066
   },
   "S6": {
     "file": "audio/vo/S6.wav",
-    "text": "These numbers were measured on the Q N X eight target itself, with the Q N X clock. Nine point eight microseconds at the median. Seventeen point two at the ninety ninth percentile. Over ten thousand samples. The worst single sample was one point five three milliseconds. We report that too.",
-    "duration_s": 17.74,
+    "text": "These numbers were measured on Q N X eight, in Q E M U, with the Q N X clock. Nine point eight microseconds at the median. Seventeen point two at the ninety ninth percentile. Exactly ten thousand samples. The worst single sample was one point five three milliseconds. We report that too.",
+    "duration_s": 18.541,
     "start_s": 82.6,
-    "end_s": 100.34,
-    "words": 51,
-    "wpm": 172.5,
+    "end_s": 101.141,
+    "words": 53,
+    "wpm": 171.5,
     "scene_end_s": 107.0,
     "fits_scene": true,
-    "headroom_s": 6.66
+    "headroom_s": 5.859
   },
   "S7": {
     "file": "audio/vo/S7.wav",
@@ -85,14 +85,14 @@
   },
   "S8": {
     "file": "audio/vo/S8.wav",
-    "text": "Parry. A motion safety guard that runs on the device path, answers in microseconds, and tells you why. The code and the target evidence are in the repository. Thank you.",
-    "duration_s": 11.134,
+    "text": "Parry. A motion safety guard that runs on the device path, answers in microseconds, and reports the worst sample. The code and the target evidence are in the repository. Thank you.",
+    "duration_s": 11.169,
     "start_s": 134.4,
-    "end_s": 145.534,
-    "words": 30,
-    "wpm": 161.7,
+    "end_s": 145.569,
+    "words": 31,
+    "wpm": 166.5,
     "scene_end_s": 154.0,
     "fits_scene": true,
-    "headroom_s": 8.466
+    "headroom_s": 8.431
   }
 }

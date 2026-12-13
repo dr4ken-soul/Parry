@@ -67,9 +67,13 @@ Authoritative repository figures used in the film, from `bench/results-qnx.json`
 - maximum: 1.53 ms
 - scheduling: `priority-scheduling-not-aps`
 
-The film also shows the exact `ClockCycles()` wording, the committed target log, and the
-CI-built QNX binaries. The 100 µs figure is described as a design budget, not a safety
-certification. No planned feature is presented as shipped.
+The film also shows the exact `ClockCycles()` wording, the target log, and the CI-built QNX
+binaries. It names the CI run for the target output rather than calling an untracked log
+"committed". The host baseline and QNX scheduling-stress figures are named in the storyboard
+so the target measurements are not read as an uncontextualised promise. The 100 µs figure is
+described as a design budget, not a safety certification. Pass results are correctly described
+without implying that every pass carries a reason code. No planned feature is presented as
+shipped.
 
 ## 6. Scene plan
 

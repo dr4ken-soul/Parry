@@ -17,8 +17,8 @@ Style: Plate,IBM Plex Mono,25,&H00F4F0EA,&H000000FF,&H00100D0A,&H00100D0A,0,0,0,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.10,0:00:07.90,Step,,0,0,0,,{\fad(180,180)}01 HOOK
 Dialogue: 0,0:00:00.20,0:00:07.90,Evidence,,0,0,0,,{\fad(180,180)}ILLUSTRATED COMMAND PATH
-Dialogue: 0,0:00:00.35,0:00:07.85,Plate,,0,0,0,,{\fad(160,160)}EVERY COMMAND PASSES ONE GATE
-Dialogue: 0,0:00:00.35,0:00:07.80,Title,,0,0,0,,{\fad(180,180)}Every command meets the gate.
+Dialogue: 0,0:00:00.35,0:00:07.85,Plate,,0,0,0,,{\fad(160,160)}STRUCTURED COMMANDS MEET ONE GATE
+Dialogue: 0,0:00:00.35,0:00:07.80,Title,,0,0,0,,{\fad(180,180)}Structured commands meet the gate.
 Dialogue: 0,0:00:08.10,0:00:21.90,Step,,0,0,0,,{\fad(180,180)}02 THE RISK
 Dialogue: 0,0:00:08.20,0:00:21.90,Evidence,,0,0,0,,{\fad(180,180)}DESIGN CONSTRAINT
 Dialogue: 0,0:00:08.35,0:00:21.85,Plate,,0,0,0,,{\fad(160,160)}100 µs IS A DESIGN BUDGET
@@ -28,15 +28,15 @@ Dialogue: 0,0:00:22.20,0:00:31.90,Evidence,,0,0,0,,{\fad(180,180)}VERIFIED ARCHI
 Dialogue: 0,0:00:22.35,0:00:31.85,Plate,,0,0,0,,{\fad(160,160)}PASS · LIMIT · VETO
 Dialogue: 0,0:00:22.35,0:00:31.80,Title,,0,0,0,,{\fad(180,180)}One device. Three answers.
 Dialogue: 0,0:00:32.10,0:00:55.40,Step,,0,0,0,,{\fad(180,180)}04 LIVE VETO
-Dialogue: 0,0:00:32.20,0:00:55.40,Evidence,,0,0,0,,{\fad(180,180)}SERVER LIVE · HOST SIMULATOR · NOT QNX
+Dialogue: 0,0:00:32.20,0:00:55.40,Evidence,,0,0,0,,{\fad(180,180)}LOCAL LIVE · HOST SIMULATOR · NOT QNX
 Dialogue: 0,0:00:32.35,0:00:55.35,Plate,,0,0,0,,{\fad(160,160)}NATIVE C GUARD · HOST TELEMETRY
 Dialogue: 0,0:00:32.35,0:00:55.30,Title,,0,0,0,,{\fad(180,180)}A collision is refused.
 Dialogue: 0,0:00:55.60,0:01:21.90,Step,,0,0,0,,{\fad(180,180)}05 LIMIT · PASS
-Dialogue: 0,0:00:55.70,0:01:21.90,Evidence,,0,0,0,,{\fad(180,180)}SERVER LIVE · HOST SIMULATOR · NOT QNX
+Dialogue: 0,0:00:55.70,0:01:21.90,Evidence,,0,0,0,,{\fad(180,180)}LOCAL LIVE · HOST SIMULATOR · NOT QNX
 Dialogue: 0,0:00:55.85,0:01:21.85,Plate,,0,0,0,,{\fad(160,160)}LIMIT CLAMPS · PASS PRESERVES BYTES
 Dialogue: 0,0:00:55.85,0:01:21.80,Title,,0,0,0,,{\fad(180,180)}Limit, then pass.
 Dialogue: 0,0:01:22.10,0:01:29.90,Step,,0,0,0,,{\fad(180,180)}06 ON TARGET
-Dialogue: 0,0:01:22.20,0:01:29.90,Evidence,,0,0,0,,{\fad(180,180)}QNX TARGET · COMMITTED CI OUTPUT
+Dialogue: 0,0:01:22.20,0:01:29.90,Evidence,,0,0,0,,{\fad(180,180)}TARGET RUN · CI 48895785547
 Dialogue: 0,0:01:22.35,0:01:29.85,Plate,,0,0,0,,{\fad(160,160)}SELECTED TARGET OUTPUT · VALUES VERBATIM
 Dialogue: 0,0:01:22.35,0:01:29.80,Title,,0,0,0,,{\fad(180,180)}The device path passes on QNX.
 Dialogue: 0,0:01:30.10,0:01:37.90,Step,,0,0,0,,{\fad(180,180)}06 ON TARGET

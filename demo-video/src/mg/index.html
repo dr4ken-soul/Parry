@@ -12,7 +12,7 @@
   @font-face { font-family:'Instrument Sans'; src:url('../assets/fonts/instrument-sans-latin-600-normal.woff2') format('woff2'); font-weight:600; }
 
   :root{
-    --bg:#0A0D10; --surface:#0E1318; --ink:#EAF0F4; --soft:#A7B2BB; --muted:#74838D;
+    --bg:#0A0D10; --surface:#0E1318; --ink:#EAF0F4; --soft:#A7B2BB;    --muted:#6D7A84;
     --pass:#3DDC84; --limit:#F2B33D; --veto:#FF5C5C;
     --line:rgba(234,240,244,0.10); --line-strong:rgba(234,240,244,0.26);
     --field:rgba(234,240,244,0.04);
@@ -104,8 +104,8 @@
       <rect id="hook-flash" x="1462" y="330" width="16" height="280" fill="#EAF0F4" opacity="0"/>
     </svg>
     <div class="hero" id="hook-type">
-      <div class="dim">Every joint command</div>
-      <div class="dim">passes <span class="em">one gate</span></div>
+      <div class="dim">Structured commands</div>
+      <div class="dim">meet <span class="em">one gate</span></div>
       <div class="dim">before the actuator.</div>
     </div>
     <div class="vignette"></div>
@@ -191,7 +191,7 @@
     <div class="row" id="scope-r3"><div class="k">What is measured</div><div class="v">
       the target's own clock: p50 9.8 µs, p99 17.2 µs, p99.9 66.1 µs · the worst sample was 1.53 ms</div></div>
     <div class="row" id="scope-r4"><div class="k">Where to check</div><div class="v">
-      the repository: CI builds six QNX binaries, boots the target, and commits its own measurements</div></div>
+      the repository: CI builds six QNX binaries, boots the target, and uploads the measurements</div></div>
     <div class="vignette"></div>
   </div>
 
