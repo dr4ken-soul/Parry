@@ -325,7 +325,9 @@ measurements, which are stored in `bench/results-qnx.json` and `bench/results-qn
 - the devctl client exercises `/dev/parry` on the target and reports
   `raw passthrough, safe pass, exact limit, veto, stats: PASS` — the raw passthrough bytes,
   the exact clamp, the veto that forwards nothing, and the statistics counters;
-- the raw console output of that target run is committed at `artifacts/qnx-target-console.log`.
+- the raw console output of that target run is uploaded as a CI workflow artefact
+  (`qnx/build/qemu-target/console.log`), and the committed measurements are in
+  `bench/results-qnx.json`.
 
 Two defects only the real toolchain could reveal are fixed in this repository: the target
 build used `-std=c11`, which hides QNX's POSIX and extension declarations, and the
@@ -393,7 +395,7 @@ it, and the console switches to the local target automatically.
 
 This is the reader's checklist, so it is left unticked in the tutorial. The build in this
 repository satisfies every line: the native C tests, the browser suites and the QNX 8.0 target
-run back each item, and `artifacts/qnx-target-console.log` is the target's own output.
+run back each item, and `bench/results-qnx.json` holds the target's own measurements.
 
 - [ ] Raw passthrough is byte-identical.
 - [ ] Safe commands pass, limits are exact, and vetoes forward nothing.

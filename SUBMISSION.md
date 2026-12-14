@@ -70,8 +70,9 @@ kernel.
 **The whole build is reproducible.** One workflow installs the licensed QNX SDP 8.0
 headlessly, verifies QNX's published installer checksum, activates the licence, builds every
 binary with `qcc`, generates a QEMU x86_64 image containing the Parry binaries, boots it and
-captures the measurements the target prints. The raw target console is committed to the
-repository.
+captures the measurements the target prints. The committed measurements are in
+`bench/results-qnx.json` and `bench/results-qnx-sched.json`; the raw target console is uploaded as
+a CI workflow artefact (`qnx/build/qemu-target/console.log`).
 
 **The product around it.** A Node bridge relays the target's JSONL telemetry over SSE to a
 Next.js console: live decision feed, evidence drawer with per-decision latency and the exact
@@ -110,7 +111,7 @@ bash scripts/qnx-target-run.sh       # boot it and capture the target's measurem
 - **Live demo:** https://parry-xi.vercel.app — `/console` runs live scenarios; `/benchmarks`
   publishes the measured QNX and host results with their clock and source
 - **Codelab (Best Codelab/Tutorial entry):** https://github.com/dr4ken-soul/Parry/blob/main/codelab/README.md
-- **Demo video:** *(YouTube URL — add after upload; must be public and under 3 minutes)*
+- **Demo video:** https://youtu.be/KjAqP_Woa80 (public, 2 min 34 s, under the 3-minute limit)
 
 ## Prize entries to tick
 

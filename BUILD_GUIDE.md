@@ -3,8 +3,8 @@
 > **BUILT AND VERIFIED 2026-12-12.** This file is now the build and verification record, not
 > a plan. The application, the native C target, the QNX 8.0 build and target run, the hosted
 > deployment and the documentation are all built and evidenced in this repository; see §5 and
-> `AUDIT.md` for what is verified and what still needs the account owner (the demo video and
-> the submission form).
+> `AUDIT.md` for what is verified and what still needs the account owner (the submission form;
+> the demo video is published at https://youtu.be/KjAqP_Woa80).
 
 ## 0. Complete implementation rule
 

@@ -3,8 +3,7 @@
 > **IMPLEMENTED SPECIFICATION — BUILT AND AUDITED 2026-12-12.** Companion to
 > `FRONTEND_SPEC.md`; decisions and their status live in `GATE_DECISIONS.md`. Every criterion in
 > §10 has been checked against the running build, the QNX 8.0 target and the committed evidence.
-> The only items still open are the demo video and the submission form, both of which need the
-> account owner's action.
+> The demo video is published (https://youtu.be/KjAqP_Woa80, 2:34). The only item still open is the submission form.
 
 ## 1. Blueprint status and source of truth
 

@@ -1,8 +1,8 @@
 # Parry demo recording
 
-The submitted demo video is produced by the project owner **after the build is final**, as
-planned. The repository deliberately contains no pre-made MP4, and Git ignores the recording
-outputs (see `.gitignore`). The recorder is retained and reproducible so the final video can be
+The submitted demo video is published: **https://youtu.be/KjAqP_Woa80**, 2 min 34 s, public.
+The repository deliberately contains no pre-made MP4, and Git ignores the recording
+outputs (see `.gitignore`). The recorder and the production notes are retained so the film can be
 produced the same way every time.
 
 ## How to record
@@ -21,10 +21,12 @@ must not mix host and QNX figures.
 
 It drives the production Next.js build through the real Node bridge to the native simulator: live landing, 3D pipeline, live console, collision scenario with automatic veto evidence, scenario stop, stress request controls, benchmarks, docs and footer.
 
-Raw WebM and per-run directories are ignored by Git; the finished MP4 is ignored until it is deliberately committed for submission.
+Raw WebM and per-run directories are ignored by Git; the finished MP4 stays out of the repository. The published file is the YouTube upload.
 
-## Requirements for the final video
+## What was delivered
 
-- Under three minutes.
-- Public YouTube upload after the final build.
+- 2 min 34 s, under the three-minute limit.
+- Public YouTube upload: https://youtu.be/KjAqP_Woa80
 - No invented measurements: the QNX figures shown are from a real SDP build and QEMU target run, and the host figures are from a real host run. The two are never mixed.
+- The live console in the film is the server target and is labelled `SERVER LIVE, not a QNX target` on screen. The QNX figures are presented separately as target measurements.
+- Captions on every shot, so the film works muted.

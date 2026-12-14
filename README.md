@@ -49,6 +49,16 @@ Control POST → Next.js /api/control → bridge → TCP 9701 → local scenario
 
 A public deployment cannot reach a developer's `127.0.0.1` bridge. Hosted pages therefore demonstrate the UI with **REPLAY**, not a live QNX target.
 
+## Demo video
+
+https://youtu.be/KjAqP_Woa80 - 2 min 34 s, published for the QNX Global Hackathon.
+
+The film shows the interception line, the device path, a live veto and an exact limit from the real
+console, the QNX 8.0 target measurements and how they were produced, then the architecture and an
+honest scope. Every on-screen number comes from `bench/results-qnx.json`. The live console in the
+film is the **server target**, labelled `SERVER LIVE, not a QNX target` on screen; the QNX figures
+are shown separately as target measurements.
+
 ## Try it online (public)
 
 The deployed site is publicly reachable with **no login or password**:
@@ -177,8 +187,9 @@ with the QNX `ClockCycles()` counter. They are stored verbatim in `bench/results
   with the same risk values as the host build.
 - The device path works on the target: the resource manager attaches `/dev/parry` (a QNX
   character device), applies `SCHED_SPORADIC` at priority 60, and the devctl client reports
-  `raw passthrough, safe pass, exact limit, veto, stats: PASS`. The raw target console is
-  committed at `artifacts/qnx-target-console.log`.
+  `raw passthrough, safe pass, exact limit, veto, stats: PASS`. The raw target console is captured
+  by the CI run and uploaded as a workflow artefact (`qnx/build/qemu-target/console.log`); the
+  committed measurements are in `bench/results-qnx.json`.
 
 Host numbers live in `bench/results.json` and use `CLOCK_MONOTONIC`; they are a Linux
 baseline and are never presented as QNX results.
@@ -263,7 +274,7 @@ The current source has been checked with:
 - A native C guard/model benchmark with 10,000 guard samples and all four scenarios.
 - A separate 10,000-sample scheduling stress run at `artifacts/sched-stress-host.json`; it uses best-effort Linux scheduling and a `nice 19` hog, explicitly not QNX or APS evidence.
 - A full Blender rebuild (2m39s) and `npm run scene:audit`: 31 meshes, 3 lights, 3 labels, one orthographic camera, Cycles 1920×1080 at 128 samples.
-- A demo recording script at `scripts/record-demo.mjs` and reproduction steps in [`DEMO.md`](DEMO.md). The final MP4 is deliberately not committed yet; it will be recorded properly once the build is final.
+- A demo recording script at `scripts/record-demo.mjs` and reproduction steps in [`DEMO.md`](DEMO.md). The finished film is published on YouTube (https://youtu.be/KjAqP_Woa80, 2:34) and is deliberately not committed to the repository.
 
 The real 3D assets are also present:
 
@@ -282,11 +293,11 @@ No QNX target result is implied by this list. Run `make -C qnx qnx` and the code
 | I/O and devctl | `iofunc_func_init()`, `io_write`, `PARRY_DEVCTL_GUARD`, `PARRY_DEVCTL_GET_STATS` |
 | Message passing | QNX resmgr dispatch path; no invented hand-written MsgSend/MsgReceive claim |
 | Timing | `ClockCycles()` on QNX; `clock_gettime(CLOCK_MONOTONIC)` on Linux |
-| Scheduling | Optional `SCHED_SPORADIC` in the resource manager; `parry_sched_stress` provides the QNX 8.0 sporadic/priority stress benchmark, target run pending |
+| Scheduling | Optional `SCHED_SPORADIC` in the resource manager; `parry_sched_stress` provides the QNX 8.0 sporadic/priority stress benchmark, run on the target (`bench/results-qnx-sched.json`) |
 | Adaptive partitioning | **Unsupported by QNX OS 8.0; no APS evidence claimed** |
 | Logging | `slog2_register()` and decision logging in the target resource manager |
 | Networking | BSD sockets for SDP 8.0's **io-sock** stack; no io-pkt claim |
-| Toolchain/target | qcc and QEMU x86_64 build files; actual build/boot pending SDP installation |
+| Toolchain/target | qcc and QEMU x86_64 build files; the actual build and boot run in CI with the licensed SDP (`.github/workflows/qnx-build.yml`) |
 
 Primary references:
 
@@ -302,6 +313,8 @@ Primary references:
 
 The user-supplied A1–A4 imagery and Parry brand files live in `assets/` with the canonical names from `FRONTEND_SPEC.md`. They are atmosphere, illustration, or brand assets—not product proof. The product does not regenerate or substitute them.
 
+`media/` holds 16:9 screenshots of the live site and the project used for the submission gallery, indexed in `media/INDEX.md`.
+
 A5/A6 are original Blender outputs authored for this project. A7 is a derived social card. Favicon files are simple resizes of the supplied mark. Third-party packages, fonts, QNX SDP, QEMU, and user-supplied imagery retain their own terms.
 
 ## Submission notes
@@ -310,8 +323,8 @@ A5/A6 are original Blender outputs authored for this project. A7 is a derived so
   reliability is critical" — which is what Parry is; see `SUBMISSION.md` for the rationale and
   the form text.
 - Required codelab: [`codelab/README.md`](codelab/README.md), titled **Build a device-class safety guard on QNX 8.0**.
-- Demo plan: [`DEMO.md`](DEMO.md). The final public MP4 and YouTube URL are deliberately deferred until after the build is complete; the recorder script and verification steps are ready.
-- Before submission, install QNX SDP 8.0 and capture a real qcc build, QNX boot, devctl run, target telemetry and latency artifact, or label those items pending.
+- Demo video: https://youtu.be/KjAqP_Woa80 (2:34, public). Production notes in [`DEMO.md`](DEMO.md); the recorder script and verification steps are kept so the film can be reproduced.
+- The qcc build, the QNX boot, the devctl run, the target telemetry and the latency artefacts are captured by the licensed-SDP CI run; the measurements are committed in `bench/`.
 - Do not claim adaptive partitioning or io-pkt on QNX 8.0.
 - A replay veto is a UI demonstration, not a live safety demonstration. Do not use fixture latency as a QNX histogram.
 - Keep the MIT licence visible and use no copyrighted music in the demo.

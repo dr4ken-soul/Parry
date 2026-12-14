@@ -6,12 +6,12 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 
 1. **QNX SDP 8.0 is installed and the project is built and run on the target.** `qcc` compiles every binary for `gcc_ntox86_64`; a QEMU x86_64 image containing the Parry binaries boots and reports `QNX noname 8.0.0 ... x86pc x86_64`; the target produces its own `ClockCycles()` measurements, stored in `bench/results-qnx.json` and `bench/results-qnx-sched.json`. The build and the run are reproduced by `.github/workflows/qnx-build.yml`. Two real defects were found and fixed by this target build: the QNX build used `-std=c11`, which hides QNX's POSIX and extension declarations, and the resource-manager handlers used the pre-8.0 `iofunc_ocb_t` signature.
 2. **QNX OS 8.0 does not support adaptive partitioning.** The requested APS demonstration cannot be truthfully marked complete on the mandated OS version. Host CPU-hog start/stop works, but no QNX 8.0 APS claim is made.
-3. **Public YouTube upload requires account authorization.** A real 106.4-second MP4 exists, but no public URL has been created.
+3. **The demo video is published.** The final film is 154 seconds and public at https://youtu.be/KjAqP_Woa80. It was recorded and published by the project owner after the build was final, as planned.
 4. **Imagery:** the canonical A1–A4 images live in `assets/` and are used by the app; there is no separate candidates archive folder.
 
 ## Acceptance criteria
 
-- **QNX passthrough byte-identical — PASS on host and target.** Native host tests compare raw command bytes on pass and prove veto writes do not reach the plant. On the booted QNX target the resource manager attaches `/dev/parry` as a character device, applies `SCHED_SPORADIC` at priority 60, and the devctl client reports `raw passthrough, safe pass, exact limit, veto, stats: PASS` — the raw passthrough bytes, the exact clamp, the veto that forwards nothing, and the counters all check out on the target. The target's own simulator produced the collision veto followed by passes with the same risk values as the host build. The raw target console is committed at `artifacts/qnx-target-console.log`.
+- **QNX passthrough byte-identical — PASS on host and target.** Native host tests compare raw command bytes on pass and prove veto writes do not reach the plant. On the booted QNX target the resource manager attaches `/dev/parry` as a character device, applies `SCHED_SPORADIC` at priority 60, and the devctl client reports `raw passthrough, safe pass, exact limit, veto, stats: PASS` — the raw passthrough bytes, the exact clamp, the veto that forwards nothing, and the counters all check out on the target. The target's own simulator produced the collision veto followed by passes with the same risk values as the host build. The raw target console is uploaded as a CI workflow artefact (`qnx/build/qemu-target/console.log`); the committed measurements are in `bench/results-qnx.json`.
 - **Every decision has reason and latency — PASS on implemented paths.** Native decision records include reason, decision, original/applied commands, sequence and measured latency. Replay uses the same contract.
 - **Feed is honest about live and replay — PASS.** `fixture_only` and `run_date` are validated; the UI displays REPLAY and disables target controls. Live host telemetry uses `fixture_only: false`. The hosted server target names the engine that is running (`host-simulator (native C guard)` or `server-guard (TypeScript port of the native C guard)`) and states that it is not a QNX target.
 - **Public live demo target — PASS.** Two paths, both verified: (1) the hosted app runs the guard itself — the compiled native `parry_sim` when the platform can execute it, otherwise the TypeScript port in `lib/native-guard.ts`, which `tests/guard-parity.test.ts` proves identical to the C guard across all four scenarios. The engine is chosen by an execution probe, not file presence; on Vercel the function runtime cannot execute the binary, so the port engine runs and `GET /api/demo` returns real measured decisions (verified in production: collision veto then passes with the same risk values as the native guard); (2) `demo/Dockerfile` runs the native simulator behind the Node bridge for self-hosting. `scripts/browser-server-target.mjs` verifies the visitor journey end to end: REPLAY by default, switch to the server target, run `collision`, get a real veto, toggle CPU stress. The engine is always named and never called QNX.
@@ -29,7 +29,7 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - **Benchmark transparency — PASS.** The host and QNX artifacts each identify workload, clock, design budget and scenario counts. `/benchmarks` refuses to invent figures for any target that has not been measured.
 - **Docs and codelab — PASS.** `codelab/README.md` has the required title and target workflow. `/docs` exposes build/run, API, integration, benchmark and codelab content.
 - **MIT licence — PASS.** `LICENSE` is present.
-- **Demo under three minutes — DEFERRED to the project owner.** The build is final and the recorder script is committed and reproducible; the final MP4 and public YouTube URL are produced by the owner after the build, as planned.
+- **Demo under three minutes — PASS.** The final film is 154 seconds and public at https://youtu.be/KjAqP_Woa80. The recorder script and production notes stay committed and reproducible.
 - **Production build — PASS.** Next.js typecheck and optimized production build succeed for all four pages and three API routes.
 - **Secret hygiene — PASS.** `.env` and credential patterns are ignored; `.env.example` remains trackable. No secret values are printed or committed intentionally.
 
@@ -45,15 +45,14 @@ Audited: 2026-12-10. This is an implementation and evidence audit, not a safety 
 - Actual native Linux guard/model benchmark with 10,000 samples and all four scenarios.
 - Actual 10,000-sample host scheduling stress artifact, explicitly labelled best-effort Linux rather than QNX/APS.
 - Actual Blender GLB, poster, editable `.blend`, and social card; full rebuild plus a 38-object source audit passed.
-- Actual 106.4-second application recording produced and verified during development, then removed from the repository per user instruction; the recorder script remains for the final redo.
+- The final 154-second film was produced, published to YouTube and left out of the repository per user instruction; the recorder script and production notes remain for a redo.
 
-## Remaining work before a complete QNX submission claim
+## Submission state
 
-1. Create/deploy the free myQNX licence, supply the four installer inputs in ignored `.env`, and run `npm run qnx:setup`; or install QNX SDP 8.0 manually. Supply an x86_64 QEMU image.
-2. Build with `make -C qnx qnx`, boot QNX, run the codelab's devctl and byte-capture checks, capture target telemetry, and run `parry_sched_stress` on the target.
-3. The QNX benchmark entries are now measured target results (`bench/results-qnx.json`, `bench/results-qnx-sched.json`), published on `/benchmarks`.
-4. Resolve the APS contradiction explicitly: either obtain an approved QNX 7.1 APS target or remove that acceptance claim for QNX 8.0. The repository now states the limitation and makes no APS claim.
-5. Record the final demo video (`npm run demo:record`, then `npm run demo:encode`), upload it to
-   YouTube, and add the public URL to the submission.
+1. The licensed SDP install, the qcc build, the QNX boot, the devctl run, the target telemetry and the `parry_sched_stress` run all executed in the licensed-SDP CI workflow. The measurements are committed in `bench/`.
+2. The QNX benchmark entries are measured target results (`bench/results-qnx.json`, `bench/results-qnx-sched.json`), published on `/benchmarks`.
+3. The APS contradiction is resolved by stating the limitation: QNX OS 8.0 has no adaptive partitioning, and the repository makes no APS claim.
+4. The demo video is recorded and published: https://youtu.be/KjAqP_Woa80 (2:34, public).
+5. The public YouTube URL is in `SUBMISSION.md` and `README.md`.
 
-The web and host-native deliverables are implemented and verified. The repository must not be described as QNX-target verified until items 1–3 are actually run.
+The web, host-native and QNX-target deliverables are implemented and verified. The only remaining step is submitting the form.
