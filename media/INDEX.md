@@ -6,7 +6,7 @@ https://parry-xi.vercel.app on 14 dec 2026. all images are 1920x1080 unless note
 | file | what it shows |
 | --- | --- |
 | `01-landing-hero.png` | landing hero, "every command gets one last look", with the live command stream panel |
-| `02-interception-line-3d.png` | the 3d interception line, controller to `/dev/parry` to actuators |
+| `02-interception-line-3d.png` | the 3d machine line poster from the site, controller to `/dev/parry` to actuators |
 | `03-console-replay.png` | console in replay mode, verdict feed plus the evidence drawer for a veto |
 | `04-console-server-live.png` | console with the server target running live, labelled honestly as not a qnx target |
 | `05-benchmarks-qnx.png` | benchmark page with the qnx 8.0 target numbers |
